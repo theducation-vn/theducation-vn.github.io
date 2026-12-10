@@ -2083,6 +2083,105 @@
 ]
 ]
 },
+"10-KT01": {
+"ten": "Đề kiểm tra chương 1. Mệnh đề và tập hợp",
+"ds": [
+[
+"Phần I · Câu 1",
+"10-KT01-P1-01"
+],
+[
+"Phần I · Câu 2",
+"10-KT01-P1-02"
+],
+[
+"Phần I · Câu 3",
+"10-KT01-P1-03"
+],
+[
+"Phần I · Câu 4",
+"10-KT01-P1-04"
+],
+[
+"Phần I · Câu 5",
+"10-KT01-P1-05"
+],
+[
+"Phần I · Câu 6",
+"10-KT01-P1-06"
+],
+[
+"Phần I · Câu 7",
+"10-KT01-P1-07"
+],
+[
+"Phần I · Câu 8",
+"10-KT01-P1-08"
+],
+[
+"Phần II · Câu 1",
+"10-KT01-P2-01"
+],
+[
+"Phần II · Câu 2",
+"10-KT01-P2-02"
+],
+[
+"Phần III · Câu 1",
+"10-KT01-P3-01"
+],
+[
+"Phần III · Câu 2",
+"10-KT01-P3-02"
+],
+[
+"Phần III · Câu 3",
+"10-KT01-P3-03"
+],
+[
+"Phần III · Câu 4",
+"10-KT01-P3-04"
+],
+[
+"Phần IV · Câu 1",
+"10-KT01-P4-01"
+],
+[
+"Phần IV · Câu 2",
+"10-KT01-P4-02"
+],
+[
+"Phần IV · Câu 3",
+"10-KT01-P4-03"
+]
+]
+},
+"10-KT01-P1-01": "a56ICGJeTiU@26",
+"10-KT01-P1-02": "a56ICGJeTiU@44",
+"10-KT01-P1-03": "a56ICGJeTiU@74",
+"10-KT01-P1-04": "a56ICGJeTiU@111",
+"10-KT01-P1-05": "a56ICGJeTiU@129",
+"10-KT01-P1-06": "a56ICGJeTiU@144",
+"10-KT01-P1-07": "a56ICGJeTiU@155",
+"10-KT01-P1-08": "a56ICGJeTiU@165",
+"10-KT01-P2-01": "a56ICGJeTiU@187",
+"10-KT01-P2-01B": "a56ICGJeTiU@206",
+"10-KT01-P2-01C": "a56ICGJeTiU@215",
+"10-KT01-P2-01D": "a56ICGJeTiU@223",
+"10-KT01-P2-02": "a56ICGJeTiU@235",
+"10-KT01-P2-02B": "a56ICGJeTiU@249",
+"10-KT01-P2-02C": "a56ICGJeTiU@252",
+"10-KT01-P2-02D": "a56ICGJeTiU@260",
+"10-KT01-P3-01": "a56ICGJeTiU@271",
+"10-KT01-P3-02": "a56ICGJeTiU@282",
+"10-KT01-P3-03": "a56ICGJeTiU@296",
+"10-KT01-P3-04": "a56ICGJeTiU@320",
+"10-KT01-P4-01": "a56ICGJeTiU@343",
+"10-KT01-P4-01B": "a56ICGJeTiU@362",
+"10-KT01-P4-02": "a56ICGJeTiU@376",
+"10-KT01-P4-02B": "a56ICGJeTiU@404",
+"10-KT01-P4-03": "a56ICGJeTiU@412",
+"10-KT01-P4-03B": "a56ICGJeTiU@463",
 "12-01-01": "lGtQ-vLkNPA@33",
 "12-01-01B": "lGtQ-vLkNPA@60",
 "12-01-01C": "lGtQ-vLkNPA@69",
