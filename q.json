@@ -1943,6 +1943,146 @@
 ]
 ]
 },
+"10-DC2-01": "tXeNGWb5GGI@27",
+"10-DC2-02": "tXeNGWb5GGI@44",
+"10-DC2-03": "tXeNGWb5GGI@69",
+"10-DC2-03B": "tXeNGWb5GGI@94",
+"10-DC2-03C": "tXeNGWb5GGI@100",
+"10-DC2-03D": "tXeNGWb5GGI@112",
+"10-DC2-04": "tXeNGWb5GGI@116",
+"10-DC2-05": "tXeNGWb5GGI@143",
+"10-DC2-06": "tXeNGWb5GGI@162",
+"10-DC2-07": "tXeNGWb5GGI@186",
+"10-DC2-07B": "tXeNGWb5GGI@201",
+"10-DC2-07C": "tXeNGWb5GGI@214",
+"10-DC2-07D": "tXeNGWb5GGI@227",
+"10-DC2-08": "tXeNGWb5GGI@236",
+"10-DC2-09": "tXeNGWb5GGI@272",
+"10-DC2-10": "tXeNGWb5GGI@293",
+"10-DC2-10B": "tXeNGWb5GGI@303",
+"10-DC2-10C": "tXeNGWb5GGI@312",
+"10-DC2-10D": "tXeNGWb5GGI@319",
+"10-DC2-11": "tXeNGWb5GGI@325",
+"10-DC2-12": "tXeNGWb5GGI@379",
+"10-DC2-13": "tXeNGWb5GGI@401",
+"10-DC2-14": "tXeNGWb5GGI@416",
+"10-DC2-14B": "tXeNGWb5GGI@438",
+"10-DC2-14C": "tXeNGWb5GGI@445",
+"10-DC2-14D": "tXeNGWb5GGI@451",
+"10-DC2-15": "tXeNGWb5GGI@459",
+"10-DC2-16": "tXeNGWb5GGI@477",
+"10-DC2-17": "tXeNGWb5GGI@499",
+"10-DC2-18": "tXeNGWb5GGI@519",
+"10-DC2-19": "tXeNGWb5GGI@539",
+"10-DC2-19B": "tXeNGWb5GGI@553",
+"10-DC2-19C": "tXeNGWb5GGI@563",
+"10-DC2-19D": "tXeNGWb5GGI@570",
+"10-DC2-20": "tXeNGWb5GGI@588",
+"10-DC2-D1": {
+"ten": "Chủ đề 1. Hàm số và hàm số bậc hai",
+"ds": [
+[
+"Bài 1",
+"10-DC2-01"
+],
+[
+"Bài 2",
+"10-DC2-02"
+],
+[
+"Bài 3",
+"10-DC2-03"
+],
+[
+"Bài 4",
+"10-DC2-04"
+]
+]
+},
+"10-DC2-D2": {
+"ten": "Chủ đề 2. Dấu của tam thức bậc hai, bất phương trình bậc hai",
+"ds": [
+[
+"Bài 5",
+"10-DC2-05"
+],
+[
+"Bài 6",
+"10-DC2-06"
+],
+[
+"Bài 7",
+"10-DC2-07"
+],
+[
+"Bài 8",
+"10-DC2-08"
+]
+]
+},
+"10-DC2-D3": {
+"ten": "Chủ đề 3. Phương trình quy về phương trình bậc hai",
+"ds": [
+[
+"Bài 9",
+"10-DC2-09"
+],
+[
+"Bài 10",
+"10-DC2-10"
+],
+[
+"Bài 11",
+"10-DC2-11"
+]
+]
+},
+"10-DC2-D4": {
+"ten": "Chủ đề 4. Quy tắc đếm, hoán vị, chỉnh hợp, tổ hợp, nhị thức Newton",
+"ds": [
+[
+"Bài 12",
+"10-DC2-12"
+],
+[
+"Bài 13",
+"10-DC2-13"
+],
+[
+"Bài 14",
+"10-DC2-14"
+],
+[
+"Bài 15",
+"10-DC2-15"
+],
+[
+"Bài 16",
+"10-DC2-16"
+]
+]
+},
+"10-DC2-D5": {
+"ten": "Chủ đề 5. Xác suất cổ điển",
+"ds": [
+[
+"Bài 17",
+"10-DC2-17"
+],
+[
+"Bài 18",
+"10-DC2-18"
+],
+[
+"Bài 19",
+"10-DC2-19"
+],
+[
+"Bài 20",
+"10-DC2-20"
+]
+]
+},
 "12-01-01": "lGtQ-vLkNPA@33",
 "12-01-01B": "lGtQ-vLkNPA@60",
 "12-01-01C": "lGtQ-vLkNPA@69",
