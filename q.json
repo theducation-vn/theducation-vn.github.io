@@ -6025,5 +6025,1118 @@
 "9-CD4-35"
 ]
 ]
+},
+"9-D11": {
+"ten": "Đề ôn tập HK1 - Đề số 1",
+"ds": [
+[
+"Bài 1",
+"9-D11-01"
+],
+[
+"Bài 2",
+"9-D11-02"
+],
+[
+"Bài 3",
+"9-D11-03"
+],
+[
+"Bài 4",
+"9-D11-04"
+],
+[
+"Bài 5",
+"9-D11-05"
+]
+]
+},
+"9-D11-01": "cMM9vtj0Ozc@23",
+"9-D11-02": "cMM9vtj0Ozc@105",
+"9-D11-03": "cMM9vtj0Ozc@195",
+"9-D11-04": "cMM9vtj0Ozc@228",
+"9-D11-05": "cMM9vtj0Ozc@352",
+"9-D12": {
+"ten": "Đề ôn tập HK1 - Đề số 2",
+"ds": [
+[
+"Bài 1",
+"9-D12-01"
+],
+[
+"Bài 2",
+"9-D12-02"
+],
+[
+"Bài 3",
+"9-D12-03"
+],
+[
+"Bài 4",
+"9-D12-04"
+],
+[
+"Bài 5",
+"9-D12-05"
+]
+]
+},
+"9-D12-01": "bb25eKtQQ5U@21",
+"9-D12-02": "bb25eKtQQ5U@93",
+"9-D12-03": "bb25eKtQQ5U@163",
+"9-D12-04": "bb25eKtQQ5U@202",
+"9-D12-05": "bb25eKtQQ5U@318",
+"9-D21": {
+"ten": "Đề ôn tập HK2 - Đề số 1",
+"ds": [
+[
+"Bài 1",
+"9-D21-01"
+],
+[
+"Bài 2",
+"9-D21-02"
+],
+[
+"Bài 3",
+"9-D21-03"
+],
+[
+"Bài 4",
+"9-D21-04"
+],
+[
+"Bài 5",
+"9-D21-05"
+]
+]
+},
+"9-D21-01": "PDWih2SjqHk@21",
+"9-D21-02": "PDWih2SjqHk@61",
+"9-D21-03": "PDWih2SjqHk@123",
+"9-D21-04": "PDWih2SjqHk@192",
+"9-D21-05": "PDWih2SjqHk@302",
+"9-D22": {
+"ten": "Đề ôn tập HK2 - Đề số 2",
+"ds": [
+[
+"Bài 1",
+"9-D22-01"
+],
+[
+"Bài 2",
+"9-D22-02"
+],
+[
+"Bài 3",
+"9-D22-03"
+],
+[
+"Bài 4",
+"9-D22-04"
+],
+[
+"Bài 5",
+"9-D22-05"
+]
+]
+},
+"9-D22-01": "adhag_LTsoI@21",
+"9-D22-02": "adhag_LTsoI@68",
+"9-D22-03": "adhag_LTsoI@133",
+"9-D22-04": "adhag_LTsoI@218",
+"9-D22-05": "adhag_LTsoI@297",
+"9-DC1-01": "iyAswo5GdDU@29",
+"9-DC1-01B": "iyAswo5GdDU@42",
+"9-DC1-02": "iyAswo5GdDU@61",
+"9-DC1-03": "iyAswo5GdDU@77",
+"9-DC1-04": "iyAswo5GdDU@117",
+"9-DC1-05": "iyAswo5GdDU@168",
+"9-DC1-06": "iyAswo5GdDU@217",
+"9-DC1-06B": "iyAswo5GdDU@225",
+"9-DC1-07": "iyAswo5GdDU@237",
+"9-DC1-08": "iyAswo5GdDU@263",
+"9-DC1-09": "iyAswo5GdDU@281",
+"9-DC1-10": "iyAswo5GdDU@308",
+"9-DC1-11": "iyAswo5GdDU@338",
+"9-DC1-11B": "iyAswo5GdDU@347",
+"9-DC1-11C": "iyAswo5GdDU@358",
+"9-DC1-11D": "iyAswo5GdDU@363",
+"9-DC1-12": "iyAswo5GdDU@367",
+"9-DC1-13": "iyAswo5GdDU@388",
+"9-DC1-13B": "iyAswo5GdDU@407",
+"9-DC1-13C": "iyAswo5GdDU@421",
+"9-DC1-14": "iyAswo5GdDU@432",
+"9-DC1-14B": "iyAswo5GdDU@444",
+"9-DC1-14C": "iyAswo5GdDU@451",
+"9-DC1-15": "iyAswo5GdDU@463",
+"9-DC1-16": "iyAswo5GdDU@504",
+"9-DC1-17": "iyAswo5GdDU@534",
+"9-DC1-18": "iyAswo5GdDU@569",
+"9-DC1-19": "iyAswo5GdDU@593",
+"9-DC1-20": "iyAswo5GdDU@614",
+"9-DC1-21": "iyAswo5GdDU@654",
+"9-DC1-22": "iyAswo5GdDU@689",
+"9-DC1-23": "iyAswo5GdDU@724",
+"9-DC1-24": "iyAswo5GdDU@755",
+"9-DC1-25": "iyAswo5GdDU@798",
+"9-DC1-25B": "iyAswo5GdDU@825",
+"9-DC1-25C": "iyAswo5GdDU@840",
+"9-DC1-26": "iyAswo5GdDU@890",
+"9-DC1-27": "iyAswo5GdDU@907",
+"9-DC1-28": "iyAswo5GdDU@953",
+"9-DC1-D1": {
+"ten": "Chủ đề 1. Hệ phương trình và giải bài toán bằng cách lập hệ phương trình",
+"ds": [
+[
+"Bài 1",
+"9-DC1-01"
+],
+[
+"Bài 2",
+"9-DC1-02"
+],
+[
+"Bài 3",
+"9-DC1-03"
+],
+[
+"Bài 4",
+"9-DC1-04"
+],
+[
+"Bài 5",
+"9-DC1-05"
+]
+]
+},
+"9-DC1-D2": {
+"ten": "Chủ đề 2. Phương trình quy về bậc nhất, bất phương trình bậc nhất",
+"ds": [
+[
+"Bài 6",
+"9-DC1-06"
+],
+[
+"Bài 7",
+"9-DC1-07"
+],
+[
+"Bài 8",
+"9-DC1-08"
+],
+[
+"Bài 9",
+"9-DC1-09"
+],
+[
+"Bài 10",
+"9-DC1-10"
+]
+]
+},
+"9-DC1-D3": {
+"ten": "Chủ đề 3. Căn bậc hai, căn bậc ba và rút gọn biểu thức",
+"ds": [
+[
+"Bài 11",
+"9-DC1-11"
+],
+[
+"Bài 12",
+"9-DC1-12"
+],
+[
+"Bài 13",
+"9-DC1-13"
+],
+[
+"Bài 14",
+"9-DC1-14"
+],
+[
+"Bài 15",
+"9-DC1-15"
+]
+]
+},
+"9-DC1-D4": {
+"ten": "Chủ đề 4. Hệ thức lượng trong tam giác vuông",
+"ds": [
+[
+"Bài 16",
+"9-DC1-16"
+],
+[
+"Bài 17",
+"9-DC1-17"
+],
+[
+"Bài 18",
+"9-DC1-18"
+],
+[
+"Bài 19",
+"9-DC1-19"
+]
+]
+},
+"9-DC1-D5": {
+"ten": "Chủ đề 5. Đường tròn, tiếp tuyến",
+"ds": [
+[
+"Bài 20",
+"9-DC1-20"
+],
+[
+"Bài 21",
+"9-DC1-21"
+],
+[
+"Bài 22",
+"9-DC1-22"
+],
+[
+"Bài 23",
+"9-DC1-23"
+],
+[
+"Bài 24",
+"9-DC1-24"
+],
+[
+"Bài 25",
+"9-DC1-25"
+]
+]
+},
+"9-DC1-D6": {
+"ten": "Chủ đề 6. Bài toán thực tế tối ưu, bất đẳng thức (bài 0,5 điểm)",
+"ds": [
+[
+"Bài 26",
+"9-DC1-26"
+],
+[
+"Bài 27",
+"9-DC1-27"
+],
+[
+"Bài 28",
+"9-DC1-28"
+]
+]
+},
+"9-DC2-01": "PANPQqQHtbM@29",
+"9-DC2-02": "PANPQqQHtbM@49",
+"9-DC2-02B": "PANPQqQHtbM@59",
+"9-DC2-02C": "PANPQqQHtbM@65",
+"9-DC2-02D": "PANPQqQHtbM@71",
+"9-DC2-03": "PANPQqQHtbM@82",
+"9-DC2-04": "PANPQqQHtbM@103",
+"9-DC2-05": "PANPQqQHtbM@129",
+"9-DC2-06": "PANPQqQHtbM@164",
+"9-DC2-07": "PANPQqQHtbM@176",
+"9-DC2-08": "PANPQqQHtbM@209",
+"9-DC2-09": "PANPQqQHtbM@235",
+"9-DC2-10": "PANPQqQHtbM@265",
+"9-DC2-11": "PANPQqQHtbM@293",
+"9-DC2-12": "PANPQqQHtbM@328",
+"9-DC2-13": "PANPQqQHtbM@366",
+"9-DC2-14": "PANPQqQHtbM@406",
+"9-DC2-15": "PANPQqQHtbM@432",
+"9-DC2-16": "PANPQqQHtbM@461",
+"9-DC2-17": "PANPQqQHtbM@487",
+"9-DC2-18": "PANPQqQHtbM@514",
+"9-DC2-19": "PANPQqQHtbM@542",
+"9-DC2-20": "PANPQqQHtbM@568",
+"9-DC2-20B": "PANPQqQHtbM@593",
+"9-DC2-20C": "PANPQqQHtbM@613",
+"9-DC2-21": "PANPQqQHtbM@624",
+"9-DC2-21B": "PANPQqQHtbM@644",
+"9-DC2-21C": "PANPQqQHtbM@679",
+"9-DC2-22": "PANPQqQHtbM@703",
+"9-DC2-23": "PANPQqQHtbM@726",
+"9-DC2-24": "PANPQqQHtbM@747",
+"9-DC2-25": "PANPQqQHtbM@770",
+"9-DC2-D1": {
+"ten": "Chủ đề 1. Hàm số y = ax² và phương trình bậc hai một ẩn",
+"ds": [
+[
+"Bài 1",
+"9-DC2-01"
+],
+[
+"Bài 2",
+"9-DC2-02"
+],
+[
+"Bài 3",
+"9-DC2-03"
+],
+[
+"Bài 4",
+"9-DC2-04"
+]
+]
+},
+"9-DC2-D2": {
+"ten": "Chủ đề 2. Định lí Viète và ứng dụng",
+"ds": [
+[
+"Bài 5",
+"9-DC2-05"
+],
+[
+"Bài 6",
+"9-DC2-06"
+],
+[
+"Bài 7",
+"9-DC2-07"
+],
+[
+"Bài 8",
+"9-DC2-08"
+],
+[
+"Bài 9",
+"9-DC2-09"
+]
+]
+},
+"9-DC2-D3": {
+"ten": "Chủ đề 3. Giải bài toán bằng cách lập phương trình",
+"ds": [
+[
+"Bài 10",
+"9-DC2-10"
+],
+[
+"Bài 11",
+"9-DC2-11"
+],
+[
+"Bài 12",
+"9-DC2-12"
+],
+[
+"Bài 13",
+"9-DC2-13"
+]
+]
+},
+"9-DC2-D4": {
+"ten": "Chủ đề 4. Tần số, tần số tương đối và xác suất",
+"ds": [
+[
+"Bài 14",
+"9-DC2-14"
+],
+[
+"Bài 15",
+"9-DC2-15"
+],
+[
+"Bài 16",
+"9-DC2-16"
+],
+[
+"Bài 17",
+"9-DC2-17"
+]
+]
+},
+"9-DC2-D5": {
+"ten": "Chủ đề 5. Góc nội tiếp, tứ giác nội tiếp",
+"ds": [
+[
+"Bài 18",
+"9-DC2-18"
+],
+[
+"Bài 19",
+"9-DC2-19"
+],
+[
+"Bài 20",
+"9-DC2-20"
+],
+[
+"Bài 21",
+"9-DC2-21"
+]
+]
+},
+"9-DC2-D6": {
+"ten": "Chủ đề 6. Đa giác đều, hình trụ, hình nón, hình cầu",
+"ds": [
+[
+"Bài 22",
+"9-DC2-22"
+],
+[
+"Bài 23",
+"9-DC2-23"
+],
+[
+"Bài 24",
+"9-DC2-24"
+],
+[
+"Bài 25",
+"9-DC2-25"
+]
+]
+},
+"9-KT01": {
+"ten": "Đề kiểm tra chương 1. Hệ hai phương trình bậc nhất hai ẩn",
+"ds": [
+[
+"Bài 1",
+"9-KT01-01"
+],
+[
+"Bài 2",
+"9-KT01-02"
+],
+[
+"Bài 3",
+"9-KT01-03"
+],
+[
+"Bài 4",
+"9-KT01-04"
+],
+[
+"Bài 5",
+"9-KT01-05"
+]
+]
+},
+"9-KT01-01": "R5H6I6Wn-hQ@23",
+"9-KT01-01B": "R5H6I6Wn-hQ@44",
+"9-KT01-01C": "R5H6I6Wn-hQ@63",
+"9-KT01-02": "R5H6I6Wn-hQ@87",
+"9-KT01-03": "R5H6I6Wn-hQ@133",
+"9-KT01-04": "R5H6I6Wn-hQ@159",
+"9-KT01-05": "R5H6I6Wn-hQ@233",
+"9-KT02": {
+"ten": "Đề kiểm tra chương 2. Phương trình, bất phương trình bậc nhất",
+"ds": [
+[
+"Bài 1",
+"9-KT02-01"
+],
+[
+"Bài 2",
+"9-KT02-02"
+],
+[
+"Bài 3",
+"9-KT02-03"
+],
+[
+"Bài 4",
+"9-KT02-04"
+],
+[
+"Bài 5",
+"9-KT02-05"
+]
+]
+},
+"9-KT02-01": "K-B69H3Iqf0@23",
+"9-KT02-01B": "K-B69H3Iqf0@41",
+"9-KT02-01C": "K-B69H3Iqf0@72",
+"9-KT02-02": "K-B69H3Iqf0@101",
+"9-KT02-02B": "K-B69H3Iqf0@116",
+"9-KT02-02C": "K-B69H3Iqf0@135",
+"9-KT02-03": "K-B69H3Iqf0@149",
+"9-KT02-04": "K-B69H3Iqf0@209",
+"9-KT02-05": "K-B69H3Iqf0@266",
+"9-KT03": {
+"ten": "Đề kiểm tra chương 3. Căn bậc hai và căn bậc ba",
+"ds": [
+[
+"Bài 1",
+"9-KT03-01"
+],
+[
+"Bài 2",
+"9-KT03-02"
+],
+[
+"Bài 3",
+"9-KT03-03"
+],
+[
+"Bài 4",
+"9-KT03-04"
+],
+[
+"Bài 5",
+"9-KT03-05"
+]
+]
+},
+"9-KT03-01": "LugA4K9YQjI@22",
+"9-KT03-01B": "LugA4K9YQjI@43",
+"9-KT03-01C": "LugA4K9YQjI@54",
+"9-KT03-01D": "LugA4K9YQjI@72",
+"9-KT03-02": "LugA4K9YQjI@87",
+"9-KT03-02B": "LugA4K9YQjI@97",
+"9-KT03-02C": "LugA4K9YQjI@107",
+"9-KT03-03": "LugA4K9YQjI@113",
+"9-KT03-04": "LugA4K9YQjI@208",
+"9-KT03-04B": "LugA4K9YQjI@230",
+"9-KT03-05": "LugA4K9YQjI@243",
+"9-KT04": {
+"ten": "Đề kiểm tra chương 4. Hệ thức lượng trong tam giác vuông",
+"ds": [
+[
+"Bài 1",
+"9-KT04-01"
+],
+[
+"Bài 2",
+"9-KT04-02"
+],
+[
+"Bài 3",
+"9-KT04-03"
+],
+[
+"Bài 4",
+"9-KT04-04"
+],
+[
+"Bài 5",
+"9-KT04-05"
+]
+]
+},
+"9-KT04-01": "SgWNxnSR1oM@23",
+"9-KT04-02": "SgWNxnSR1oM@70",
+"9-KT04-02B": "SgWNxnSR1oM@90",
+"9-KT04-03": "SgWNxnSR1oM@115",
+"9-KT04-04": "SgWNxnSR1oM@142",
+"9-KT04-04B": "SgWNxnSR1oM@172",
+"9-KT04-04C": "SgWNxnSR1oM@183",
+"9-KT04-05": "SgWNxnSR1oM@190",
+"9-KT04-05B": "SgWNxnSR1oM@227",
+"9-KT04-05C": "SgWNxnSR1oM@248",
+"9-KT05": {
+"ten": "Đề kiểm tra chương 5. Đường tròn",
+"ds": [
+[
+"Bài 1",
+"9-KT05-01"
+],
+[
+"Bài 2",
+"9-KT05-02"
+],
+[
+"Bài 3",
+"9-KT05-03"
+],
+[
+"Bài 4",
+"9-KT05-04"
+]
+]
+},
+"9-KT05-01": "fxgYUZyJL9U@24",
+"9-KT05-01B": "fxgYUZyJL9U@57",
+"9-KT05-01C": "fxgYUZyJL9U@75",
+"9-KT05-02": "fxgYUZyJL9U@86",
+"9-KT05-02B": "fxgYUZyJL9U@113",
+"9-KT05-03": "fxgYUZyJL9U@127",
+"9-KT05-03B": "fxgYUZyJL9U@135",
+"9-KT05-03C": "fxgYUZyJL9U@145",
+"9-KT05-04": "fxgYUZyJL9U@153",
+"9-KT05-04B": "fxgYUZyJL9U@186",
+"9-KT05-04C": "fxgYUZyJL9U@205",
+"9-KT05-04D": "fxgYUZyJL9U@232",
+"9-KT06": {
+"ten": "Đề kiểm tra chương 6. Hàm số y = ax², phương trình bậc hai",
+"ds": [
+[
+"Bài 1",
+"9-KT06-01"
+],
+[
+"Bài 2",
+"9-KT06-02"
+],
+[
+"Bài 3",
+"9-KT06-03"
+],
+[
+"Bài 4",
+"9-KT06-04"
+],
+[
+"Bài 5",
+"9-KT06-05"
+]
+]
+},
+"9-KT06-01": "YlwAiVZeCKs@24",
+"9-KT06-01B": "YlwAiVZeCKs@33",
+"9-KT06-02": "YlwAiVZeCKs@60",
+"9-KT06-02B": "YlwAiVZeCKs@72",
+"9-KT06-02C": "YlwAiVZeCKs@91",
+"9-KT06-03": "YlwAiVZeCKs@108",
+"9-KT06-03B": "YlwAiVZeCKs@120",
+"9-KT06-03C": "YlwAiVZeCKs@143",
+"9-KT06-04": "YlwAiVZeCKs@157",
+"9-KT06-05": "YlwAiVZeCKs@247",
+"9-KT07": {
+"ten": "Đề kiểm tra chương 7, 8. Thống kê và xác suất",
+"ds": [
+[
+"Bài 1",
+"9-KT07-01"
+],
+[
+"Bài 2",
+"9-KT07-02"
+],
+[
+"Bài 3",
+"9-KT07-03"
+],
+[
+"Bài 4",
+"9-KT07-04"
+],
+[
+"Bài 5",
+"9-KT07-05"
+]
+]
+},
+"9-KT07-01": "d_0FaegxiX8@23",
+"9-KT07-01B": "d_0FaegxiX8@48",
+"9-KT07-01C": "d_0FaegxiX8@59",
+"9-KT07-02": "d_0FaegxiX8@70",
+"9-KT07-02B": "d_0FaegxiX8@90",
+"9-KT07-02C": "d_0FaegxiX8@100",
+"9-KT07-03": "d_0FaegxiX8@108",
+"9-KT07-03B": "d_0FaegxiX8@124",
+"9-KT07-03C": "d_0FaegxiX8@137",
+"9-KT07-03D": "d_0FaegxiX8@150",
+"9-KT07-04": "d_0FaegxiX8@163",
+"9-KT07-04B": "d_0FaegxiX8@191",
+"9-KT07-04C": "d_0FaegxiX8@202",
+"9-KT07-05": "d_0FaegxiX8@215",
+"9-KT09": {
+"ten": "Đề kiểm tra chương 9. Đường tròn ngoại tiếp, nội tiếp",
+"ds": [
+[
+"Bài 1",
+"9-KT09-01"
+],
+[
+"Bài 2",
+"9-KT09-02"
+],
+[
+"Bài 3",
+"9-KT09-03"
+],
+[
+"Bài 4",
+"9-KT09-04"
+],
+[
+"Bài 5",
+"9-KT09-05"
+]
+]
+},
+"9-KT09-01": "0DcHkeXhr3o@23",
+"9-KT09-01B": "0DcHkeXhr3o@64",
+"9-KT09-02": "0DcHkeXhr3o@72",
+"9-KT09-02B": "0DcHkeXhr3o@94",
+"9-KT09-03": "0DcHkeXhr3o@104",
+"9-KT09-03B": "0DcHkeXhr3o@118",
+"9-KT09-04": "0DcHkeXhr3o@131",
+"9-KT09-04B": "0DcHkeXhr3o@165",
+"9-KT09-04C": "0DcHkeXhr3o@183",
+"9-KT09-04D": "0DcHkeXhr3o@205",
+"9-KT09-05": "0DcHkeXhr3o@228",
+"9-KT10": {
+"ten": "Đề kiểm tra chương 10. Hình trụ, hình nón, hình cầu",
+"ds": [
+[
+"Bài 1",
+"9-KT10-01"
+],
+[
+"Bài 2",
+"9-KT10-02"
+],
+[
+"Bài 3",
+"9-KT10-03"
+],
+[
+"Bài 4",
+"9-KT10-04"
+]
+]
+},
+"9-KT10-01": "sUfCjLX7MWQ@23",
+"9-KT10-01B": "sUfCjLX7MWQ@40",
+"9-KT10-01C": "sUfCjLX7MWQ@52",
+"9-KT10-02": "sUfCjLX7MWQ@62",
+"9-KT10-02B": "sUfCjLX7MWQ@82",
+"9-KT10-02C": "sUfCjLX7MWQ@92",
+"9-KT10-03": "sUfCjLX7MWQ@103",
+"9-KT10-04": "sUfCjLX7MWQ@140",
+"9-KT10-04B": "sUfCjLX7MWQ@181",
+"9-TU1-01": "DPPuoQVWMtw@29",
+"9-TU1-02": "DPPuoQVWMtw@111",
+"9-TU1-03": "DPPuoQVWMtw@173",
+"9-TU1-04": "DPPuoQVWMtw@228",
+"9-TU1-05": "DPPuoQVWMtw@284",
+"9-TU1-06": "DPPuoQVWMtw@379",
+"9-TU1-07": "DPPuoQVWMtw@434",
+"9-TU1-08": "DPPuoQVWMtw@483",
+"9-TU1-09": "DPPuoQVWMtw@547",
+"9-TU1-10": "DPPuoQVWMtw@603",
+"9-TU1-11": "DPPuoQVWMtw@658",
+"9-TU1-12": "DPPuoQVWMtw@719",
+"9-TU1-13": "DPPuoQVWMtw@775",
+"9-TU1-14": "DPPuoQVWMtw@838",
+"9-TU1-15": "DPPuoQVWMtw@897",
+"9-TU1-16": "DPPuoQVWMtw@978",
+"9-TU1-17": "DPPuoQVWMtw@1047",
+"9-TU1-18": "DPPuoQVWMtw@1205",
+"9-TU1-19": "DPPuoQVWMtw@1284",
+"9-TU1-20": "DPPuoQVWMtw@1340",
+"9-TU1-21": "DPPuoQVWMtw@1394",
+"9-TU1-22": "DPPuoQVWMtw@1452",
+"9-TU1-23": "DPPuoQVWMtw@1523",
+"9-TU1-24": "DPPuoQVWMtw@1570",
+"9-TU1-25": "DPPuoQVWMtw@1652",
+"9-TU1-26": "DPPuoQVWMtw@1763",
+"9-TU1-27": "DPPuoQVWMtw@1864",
+"9-TU1-28": "DPPuoQVWMtw@1946",
+"9-TU1-29": "DPPuoQVWMtw@2038",
+"9-TU1-30": "DPPuoQVWMtw@2111",
+"9-TU1-31": "DPPuoQVWMtw@2177",
+"9-TU1-32": "DPPuoQVWMtw@2244",
+"9-TU1-33": "DPPuoQVWMtw@2318",
+"9-TU1-34": "DPPuoQVWMtw@2383",
+"9-TU1-35": "DPPuoQVWMtw@2502",
+"9-TU1-D1": {
+"ten": "Dạng 1. Giá bán – doanh thu – lợi nhuận",
+"ds": [
+[
+"Câu 1",
+"9-TU1-01"
+],
+[
+"Câu 2",
+"9-TU1-02"
+],
+[
+"Câu 3",
+"9-TU1-03"
+],
+[
+"Câu 4",
+"9-TU1-04"
+],
+[
+"Câu 5",
+"9-TU1-05"
+]
+]
+},
+"9-TU1-D2": {
+"ten": "Dạng 2. Diện tích, chu vi hình phẳng",
+"ds": [
+[
+"Câu 6",
+"9-TU1-06"
+],
+[
+"Câu 7",
+"9-TU1-07"
+],
+[
+"Câu 8",
+"9-TU1-08"
+],
+[
+"Câu 9",
+"9-TU1-09"
+],
+[
+"Câu 10",
+"9-TU1-10"
+],
+[
+"Câu 11",
+"9-TU1-11"
+],
+[
+"Câu 12",
+"9-TU1-12"
+],
+[
+"Câu 13",
+"9-TU1-13"
+],
+[
+"Câu 14",
+"9-TU1-14"
+],
+[
+"Câu 15",
+"9-TU1-15"
+],
+[
+"Câu 16",
+"9-TU1-16"
+],
+[
+"Câu 17",
+"9-TU1-17"
+]
+]
+},
+"9-TU1-D3": {
+"ten": "Dạng 3. Hình khối – tiết kiệm vật liệu, thể tích lớn nhất",
+"ds": [
+[
+"Câu 18",
+"9-TU1-18"
+],
+[
+"Câu 19",
+"9-TU1-19"
+],
+[
+"Câu 20",
+"9-TU1-20"
+],
+[
+"Câu 21",
+"9-TU1-21"
+],
+[
+"Câu 22",
+"9-TU1-22"
+],
+[
+"Câu 23",
+"9-TU1-23"
+],
+[
+"Câu 24",
+"9-TU1-24"
+],
+[
+"Câu 25",
+"9-TU1-25"
+]
+]
+},
+"9-TU1-D4": {
+"ten": "Dạng 4. Quãng đường – chi phí có chứa căn thức",
+"ds": [
+[
+"Câu 26",
+"9-TU1-26"
+],
+[
+"Câu 27",
+"9-TU1-27"
+],
+[
+"Câu 28",
+"9-TU1-28"
+],
+[
+"Câu 29",
+"9-TU1-29"
+],
+[
+"Câu 30",
+"9-TU1-30"
+]
+]
+},
+"9-TU1-D5": {
+"ten": "Dạng 5. Bài toán nghiệm nguyên và một số tình huống khác",
+"ds": [
+[
+"Câu 31",
+"9-TU1-31"
+],
+[
+"Câu 32",
+"9-TU1-32"
+],
+[
+"Câu 33",
+"9-TU1-33"
+],
+[
+"Câu 34",
+"9-TU1-34"
+],
+[
+"Câu 35",
+"9-TU1-35"
+]
+]
+},
+"9-TU2-36": "mrH_0rgbJY0@33",
+"9-TU2-37": "mrH_0rgbJY0@213",
+"9-TU2-38": "mrH_0rgbJY0@340",
+"9-TU2-39": "mrH_0rgbJY0@443",
+"9-TU2-40": "mrH_0rgbJY0@525",
+"9-TU2-41": "mrH_0rgbJY0@616",
+"9-TU2-42": "mrH_0rgbJY0@695",
+"9-TU2-43": "mrH_0rgbJY0@775",
+"9-TU2-44": "mrH_0rgbJY0@842",
+"9-TU2-45": "mrH_0rgbJY0@910",
+"9-TU2-46": "mrH_0rgbJY0@974",
+"9-TU2-47": "mrH_0rgbJY0@1041",
+"9-TU2-48": "mrH_0rgbJY0@1115",
+"9-TU2-49": "mrH_0rgbJY0@1179",
+"9-TU2-50": "mrH_0rgbJY0@1257",
+"9-TU2-51": "mrH_0rgbJY0@1344",
+"9-TU2-52": "mrH_0rgbJY0@1492",
+"9-TU2-53": "mrH_0rgbJY0@1620",
+"9-TU2-54": "mrH_0rgbJY0@1806",
+"9-TU2-55": "mrH_0rgbJY0@1931",
+"9-TU2-56": "mrH_0rgbJY0@2065",
+"9-TU2-57": "mrH_0rgbJY0@2150",
+"9-TU2-58": "mrH_0rgbJY0@2231",
+"9-TU2-59": "mrH_0rgbJY0@2304",
+"9-TU2-D1": {
+"ten": "Dạng 6. Chủ đề riêng: Bài V Hà Nội 2025, 2026 – tích hai số nguyên liên tiếp",
+"ds": [
+[
+"Câu 36",
+"9-TU2-36"
+],
+[
+"Câu 37",
+"9-TU2-37"
+],
+[
+"Câu 38",
+"9-TU2-38"
+],
+[
+"Câu 39",
+"9-TU2-39"
+],
+[
+"Câu 40",
+"9-TU2-40"
+],
+[
+"Câu 41",
+"9-TU2-41"
+],
+[
+"Câu 42",
+"9-TU2-42"
+]
+]
+},
+"9-TU2-D2": {
+"ten": "Dạng 7. Bài toán thực tế có đại lượng nguyên – xử lý kiểu số học",
+"ds": [
+[
+"Câu 43",
+"9-TU2-43"
+],
+[
+"Câu 44",
+"9-TU2-44"
+],
+[
+"Câu 45",
+"9-TU2-45"
+],
+[
+"Câu 46",
+"9-TU2-46"
+],
+[
+"Câu 47",
+"9-TU2-47"
+],
+[
+"Câu 48",
+"9-TU2-48"
+],
+[
+"Câu 49",
+"9-TU2-49"
+],
+[
+"Câu 50",
+"9-TU2-50"
+]
+]
+},
+"9-TU2-D3": {
+"ten": "Dạng 8. Bài toán quy hoạch tuyến tính – giải theo kiểu lớp 9",
+"ds": [
+[
+"Câu 51",
+"9-TU2-51"
+],
+[
+"Câu 52",
+"9-TU2-52"
+],
+[
+"Câu 53",
+"9-TU2-53"
+],
+[
+"Câu 54",
+"9-TU2-54"
+],
+[
+"Câu 55",
+"9-TU2-55"
+]
+]
+},
+"9-TU2-D4": {
+"ten": "Dạng 9. Một số dạng tối ưu thực tế khác",
+"ds": [
+[
+"Câu 56",
+"9-TU2-56"
+],
+[
+"Câu 57",
+"9-TU2-57"
+],
+[
+"Câu 58",
+"9-TU2-58"
+],
+[
+"Câu 59",
+"9-TU2-59"
+]
+]
 }
 }
