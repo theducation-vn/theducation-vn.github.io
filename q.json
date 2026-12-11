@@ -8816,6 +8816,162 @@
 "12-KT06-P4-02": "ZWYmQxe9hcM@628",
 "12-KT06-P4-02B": "ZWYmQxe9hcM@655",
 "12-KT06-P4-02C": "ZWYmQxe9hcM@676",
+"6-01-01": "ocRti8yotYo@33",
+"6-01-01B": "ocRti8yotYo@76",
+"6-01-01C": "ocRti8yotYo@84",
+"6-01-01D": "ocRti8yotYo@98",
+"6-01-01E": "ocRti8yotYo@115",
+"6-01-02": "ocRti8yotYo@149",
+"6-01-02B": "ocRti8yotYo@211",
+"6-01-02C": "ocRti8yotYo@221",
+"6-01-02D": "ocRti8yotYo@239",
+"6-01-02E": "ocRti8yotYo@255",
+"6-01-02F": "ocRti8yotYo@273",
+"6-01-03": "ocRti8yotYo@309",
+"6-01-03B": "ocRti8yotYo@364",
+"6-01-03C": "ocRti8yotYo@373",
+"6-01-03D": "ocRti8yotYo@395",
+"6-01-03E": "ocRti8yotYo@408",
+"6-01-04": "ocRti8yotYo@431",
+"6-01-04B": "ocRti8yotYo@480",
+"6-01-04C": "ocRti8yotYo@493",
+"6-01-04D": "ocRti8yotYo@504",
+"6-01-05": "ocRti8yotYo@532",
+"6-01-05B": "ocRti8yotYo@566",
+"6-01-05C": "ocRti8yotYo@581",
+"6-01-06": "ocRti8yotYo@603",
+"6-01-06B": "ocRti8yotYo@659",
+"6-01-06C": "ocRti8yotYo@699",
+"6-01-07": "ocRti8yotYo@741",
+"6-01-07B": "ocRti8yotYo@780",
+"6-01-07C": "ocRti8yotYo@793",
+"6-01-08": "ocRti8yotYo@835",
+"6-01-08B": "ocRti8yotYo@872",
+"6-01-08C": "ocRti8yotYo@881",
+"6-01-09": "ocRti8yotYo@905",
+"6-01-10": "ocRti8yotYo@964",
+"6-01-11": "ocRti8yotYo@1051",
+"6-01-11B": "ocRti8yotYo@1089",
+"6-01-11C": "ocRti8yotYo@1101",
+"6-01-11D": "ocRti8yotYo@1112",
+"6-01-12": "ocRti8yotYo@1133",
+"6-01-13": "ocRti8yotYo@1197",
+"6-01-14": "ocRti8yotYo@1285",
+"6-01-15": "ocRti8yotYo@1363",
+"6-01-16": "ocRti8yotYo@1450",
+"6-01-16B": "ocRti8yotYo@1485",
+"6-01-16C": "ocRti8yotYo@1493",
+"6-01-16D": "ocRti8yotYo@1502",
+"6-01-17": "ocRti8yotYo@1521",
+"6-01-18": "ocRti8yotYo@1583",
+"6-01-19": "ocRti8yotYo@1636",
+"6-01-19B": "ocRti8yotYo@1714",
+"6-01-D1": {
+"ten": "Dạng 1. Cộng, trừ, nhân, chia phân số",
+"ds": [
+[
+"Bài 1",
+"6-01-01"
+],
+[
+"Bài 2",
+"6-01-02"
+]
+]
+},
+"6-01-D2": {
+"ten": "Dạng 2. Cộng, trừ, nhân, chia số thập phân",
+"ds": [
+[
+"Bài 3",
+"6-01-03"
+],
+[
+"Bài 4",
+"6-01-04"
+]
+]
+},
+"6-01-D3": {
+"ten": "Dạng 3. Tìm thành phần chưa biết của phép tính",
+"ds": [
+[
+"Bài 5",
+"6-01-05"
+],
+[
+"Bài 6",
+"6-01-06"
+],
+[
+"Bài 7",
+"6-01-07"
+]
+]
+},
+"6-01-D4": {
+"ten": "Dạng 4. Tìm tỉ số phần trăm của hai số",
+"ds": [
+[
+"Bài 8",
+"6-01-08"
+],
+[
+"Bài 9",
+"6-01-09"
+],
+[
+"Bài 10",
+"6-01-10"
+]
+]
+},
+"6-01-D5": {
+"ten": "Dạng 5. Tìm giá trị phần trăm của một số",
+"ds": [
+[
+"Bài 11",
+"6-01-11"
+],
+[
+"Bài 12",
+"6-01-12"
+],
+[
+"Bài 13",
+"6-01-13"
+],
+[
+"Bài 14",
+"6-01-14"
+],
+[
+"Bài 15",
+"6-01-15"
+]
+]
+},
+"6-01-D6": {
+"ten": "Dạng 6. Tìm một số khi biết giá trị phần trăm của số đó",
+"ds": [
+[
+"Bài 16",
+"6-01-16"
+],
+[
+"Bài 17",
+"6-01-17"
+],
+[
+"Bài 18",
+"6-01-18"
+],
+[
+"Bài 19",
+"6-01-19"
+]
+]
+},
 "6-11-01": "TXHZiA26nKQ@33",
 "6-11-02": "TXHZiA26nKQ@95",
 "6-11-03": "TXHZiA26nKQ@152",
