@@ -9897,6 +9897,208 @@
 ]
 ]
 },
+"5-08-01": "RGBRKudKQ4Y@32",
+"5-08-01B": "RGBRKudKQ4Y@96",
+"5-08-01C": "RGBRKudKQ4Y@120",
+"5-08-02": "RGBRKudKQ4Y@154",
+"5-08-02B": "RGBRKudKQ4Y@188",
+"5-08-02C": "RGBRKudKQ4Y@202",
+"5-08-02D": "RGBRKudKQ4Y@217",
+"5-08-03": "RGBRKudKQ4Y@244",
+"5-08-03B": "RGBRKudKQ4Y@283",
+"5-08-03C": "RGBRKudKQ4Y@299",
+"5-08-04": "RGBRKudKQ4Y@331",
+"5-08-04B": "RGBRKudKQ4Y@395",
+"5-08-04C": "RGBRKudKQ4Y@406",
+"5-08-04D": "RGBRKudKQ4Y@435",
+"5-08-05": "RGBRKudKQ4Y@457",
+"5-08-05B": "RGBRKudKQ4Y@501",
+"5-08-05C": "RGBRKudKQ4Y@537",
+"5-08-05D": "RGBRKudKQ4Y@560",
+"5-08-06": "RGBRKudKQ4Y@611",
+"5-08-06B": "RGBRKudKQ4Y@663",
+"5-08-06C": "RGBRKudKQ4Y@683",
+"5-08-07": "RGBRKudKQ4Y@707",
+"5-08-07B": "RGBRKudKQ4Y@749",
+"5-08-07C": "RGBRKudKQ4Y@768",
+"5-08-08": "RGBRKudKQ4Y@785",
+"5-08-08B": "RGBRKudKQ4Y@818",
+"5-08-09": "RGBRKudKQ4Y@849",
+"5-08-09B": "RGBRKudKQ4Y@908",
+"5-08-09C": "RGBRKudKQ4Y@922",
+"5-08-10": "RGBRKudKQ4Y@961",
+"5-08-11": "RGBRKudKQ4Y@1041",
+"5-08-12": "RGBRKudKQ4Y@1100",
+"5-08-12B": "RGBRKudKQ4Y@1142",
+"5-08-13": "RGBRKudKQ4Y@1168",
+"5-08-13B": "RGBRKudKQ4Y@1201",
+"5-08-13C": "RGBRKudKQ4Y@1219",
+"5-08-13D": "RGBRKudKQ4Y@1239",
+"5-08-14": "RGBRKudKQ4Y@1272",
+"5-08-14B": "RGBRKudKQ4Y@1321",
+"5-08-14C": "RGBRKudKQ4Y@1344",
+"5-08-15": "RGBRKudKQ4Y@1383",
+"5-08-15B": "RGBRKudKQ4Y@1435",
+"5-08-16": "RGBRKudKQ4Y@1464",
+"5-08-16B": "RGBRKudKQ4Y@1504",
+"5-08-16C": "RGBRKudKQ4Y@1512",
+"5-08-16D": "RGBRKudKQ4Y@1537",
+"5-08-17": "RGBRKudKQ4Y@1562",
+"5-08-17B": "RGBRKudKQ4Y@1628",
+"5-08-17C": "RGBRKudKQ4Y@1670",
+"5-08-17D": "RGBRKudKQ4Y@1691",
+"5-08-18": "RGBRKudKQ4Y@1744",
+"5-08-18B": "RGBRKudKQ4Y@1785",
+"5-08-18C": "RGBRKudKQ4Y@1807",
+"5-08-18D": "RGBRKudKQ4Y@1818",
+"5-08-19": "RGBRKudKQ4Y@1859",
+"5-08-19B": "RGBRKudKQ4Y@1898",
+"5-08-19C": "RGBRKudKQ4Y@1909",
+"5-08-19D": "RGBRKudKQ4Y@1935",
+"5-08-20": "RGBRKudKQ4Y@1967",
+"5-08-20B": "RGBRKudKQ4Y@2012",
+"5-08-20C": "RGBRKudKQ4Y@2025",
+"5-08-20D": "RGBRKudKQ4Y@2042",
+"5-08-21": "RGBRKudKQ4Y@2079",
+"5-08-22": "RGBRKudKQ4Y@2209",
+"5-08-23": "RGBRKudKQ4Y@2329",
+"5-08-24": "RGBRKudKQ4Y@2407",
+"5-08-25": "RGBRKudKQ4Y@2494",
+"5-08-26": "RGBRKudKQ4Y@2583",
+"5-08-D1": {
+"ten": "Dạng 1. Viết số đo độ dài dưới dạng số thập phân",
+"ds": [
+[
+"Bài 1",
+"5-08-01"
+],
+[
+"Bài 2",
+"5-08-02"
+],
+[
+"Bài 3",
+"5-08-03"
+],
+[
+"Bài 4",
+"5-08-04"
+],
+[
+"Bài 5",
+"5-08-05"
+]
+]
+},
+"5-08-D2": {
+"ten": "Dạng 2. Viết số đo khối lượng dưới dạng số thập phân",
+"ds": [
+[
+"Bài 6",
+"5-08-06"
+],
+[
+"Bài 7",
+"5-08-07"
+],
+[
+"Bài 8",
+"5-08-08"
+],
+[
+"Bài 9",
+"5-08-09"
+]
+]
+},
+"5-08-D3": {
+"ten": "Dạng 3. Viết số đo diện tích dưới dạng số thập phân",
+"ds": [
+[
+"Bài 10",
+"5-08-10"
+],
+[
+"Bài 11",
+"5-08-11"
+],
+[
+"Bài 12",
+"5-08-12"
+],
+[
+"Bài 13",
+"5-08-13"
+],
+[
+"Bài 14",
+"5-08-14"
+]
+]
+},
+"5-08-D4": {
+"ten": "Dạng 4. Viết số đo dạng số thập phân thành số đo có đơn vị bé hơn",
+"ds": [
+[
+"Bài 15",
+"5-08-15"
+],
+[
+"Bài 16",
+"5-08-16"
+],
+[
+"Bài 17",
+"5-08-17"
+],
+[
+"Bài 18",
+"5-08-18"
+]
+]
+},
+"5-08-D5": {
+"ten": "Dạng 5. So sánh, sắp xếp các số đo đại lượng",
+"ds": [
+[
+"Bài 19",
+"5-08-19"
+],
+[
+"Bài 20",
+"5-08-20"
+],
+[
+"Bài 21",
+"5-08-21"
+],
+[
+"Bài 22",
+"5-08-22"
+]
+]
+},
+"5-08-D6": {
+"ten": "Dạng 6. Bài toán có lời văn",
+"ds": [
+[
+"Bài 23",
+"5-08-23"
+],
+[
+"Bài 24",
+"5-08-24"
+],
+[
+"Bài 25",
+"5-08-25"
+],
+[
+"Bài 26",
+"5-08-26"
+]
+]
+},
 "5-D01": {
 "ten": "Đề kiểm tra tổng ôn kiến thức Toán lớp 4",
 "ds": [
