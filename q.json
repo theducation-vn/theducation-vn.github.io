@@ -11708,6 +11708,170 @@
 ]
 ]
 },
+"6-16-01": "uyGVS7VvhPU@29",
+"6-16-02": "uyGVS7VvhPU@90",
+"6-16-02B": "uyGVS7VvhPU@124",
+"6-16-02C": "uyGVS7VvhPU@130",
+"6-16-02D": "uyGVS7VvhPU@136",
+"6-16-02E": "uyGVS7VvhPU@143",
+"6-16-02F": "uyGVS7VvhPU@149",
+"6-16-03": "uyGVS7VvhPU@167",
+"6-16-03B": "uyGVS7VvhPU@214",
+"6-16-03C": "uyGVS7VvhPU@227",
+"6-16-03D": "uyGVS7VvhPU@246",
+"6-16-04": "uyGVS7VvhPU@282",
+"6-16-05": "uyGVS7VvhPU@357",
+"6-16-05B": "uyGVS7VvhPU@394",
+"6-16-05C": "uyGVS7VvhPU@400",
+"6-16-05D": "uyGVS7VvhPU@407",
+"6-16-05E": "uyGVS7VvhPU@412",
+"6-16-05F": "uyGVS7VvhPU@419",
+"6-16-06": "uyGVS7VvhPU@435",
+"6-16-07": "uyGVS7VvhPU@515",
+"6-16-07B": "uyGVS7VvhPU@556",
+"6-16-07C": "uyGVS7VvhPU@567",
+"6-16-07D": "uyGVS7VvhPU@591",
+"6-16-08": "uyGVS7VvhPU@618",
+"6-16-09": "uyGVS7VvhPU@711",
+"6-16-09B": "uyGVS7VvhPU@774",
+"6-16-09C": "uyGVS7VvhPU@795",
+"6-16-09D": "uyGVS7VvhPU@809",
+"6-16-09E": "uyGVS7VvhPU@834",
+"6-16-10": "uyGVS7VvhPU@871",
+"6-16-10B": "uyGVS7VvhPU@921",
+"6-16-10C": "uyGVS7VvhPU@929",
+"6-16-10D": "uyGVS7VvhPU@944",
+"6-16-11": "uyGVS7VvhPU@956",
+"6-16-11B": "uyGVS7VvhPU@1031",
+"6-16-11C": "uyGVS7VvhPU@1054",
+"6-16-12": "uyGVS7VvhPU@1091",
+"6-16-12B": "uyGVS7VvhPU@1139",
+"6-16-13": "uyGVS7VvhPU@1167",
+"6-16-13B": "uyGVS7VvhPU@1215",
+"6-16-13C": "uyGVS7VvhPU@1233",
+"6-16-14": "uyGVS7VvhPU@1267",
+"6-16-14B": "uyGVS7VvhPU@1326",
+"6-16-14C": "uyGVS7VvhPU@1351",
+"6-16-15": "uyGVS7VvhPU@1379",
+"6-16-15B": "uyGVS7VvhPU@1430",
+"6-16-15C": "uyGVS7VvhPU@1466",
+"6-16-16": "uyGVS7VvhPU@1490",
+"6-16-16B": "uyGVS7VvhPU@1573",
+"6-16-17": "uyGVS7VvhPU@1594",
+"6-16-17B": "uyGVS7VvhPU@1642",
+"6-16-18": "uyGVS7VvhPU@1677",
+"6-16-19": "uyGVS7VvhPU@1763",
+"6-16-20": "uyGVS7VvhPU@1847",
+"6-16-21": "uyGVS7VvhPU@1917",
+"6-16-D1": {
+"ten": "Dạng 1. Nhân hai số nguyên khác dấu",
+"ds": [
+[
+"Bài 1",
+"6-16-01"
+],
+[
+"Bài 2",
+"6-16-02"
+],
+[
+"Bài 3",
+"6-16-03"
+],
+[
+"Bài 4",
+"6-16-04"
+]
+]
+},
+"6-16-D2": {
+"ten": "Dạng 2. Nhân hai số nguyên cùng dấu. Quy tắc dấu",
+"ds": [
+[
+"Bài 5",
+"6-16-05"
+],
+[
+"Bài 6",
+"6-16-06"
+],
+[
+"Bài 7",
+"6-16-07"
+],
+[
+"Bài 8",
+"6-16-08"
+]
+]
+},
+"6-16-D3": {
+"ten": "Dạng 3. Tính chất của phép nhân. Tính hợp lí, tính giá trị biểu thức",
+"ds": [
+[
+"Bài 9",
+"6-16-09"
+],
+[
+"Bài 10",
+"6-16-10"
+],
+[
+"Bài 11",
+"6-16-11"
+],
+[
+"Bài 12",
+"6-16-12"
+],
+[
+"Bài 13",
+"6-16-13"
+]
+]
+},
+"6-16-D4": {
+"ten": "Dạng 4. Tìm số nguyên x",
+"ds": [
+[
+"Bài 14",
+"6-16-14"
+],
+[
+"Bài 15",
+"6-16-15"
+],
+[
+"Bài 16",
+"6-16-16"
+],
+[
+"Bài 17",
+"6-16-17"
+]
+]
+},
+"6-16-D5": {
+"ten": "Dạng 5. Bài toán thực tế",
+"ds": [
+[
+"Bài 18",
+"6-16-18"
+],
+[
+"Bài 19",
+"6-16-19"
+],
+[
+"Bài 20",
+"6-16-20"
+],
+[
+"Bài 21",
+"6-16-21"
+]
+]
+},
 "6-D01": {
 "ten": "Đề kiểm tra tổng ôn kiến thức Toán lớp 5",
 "ds": [
