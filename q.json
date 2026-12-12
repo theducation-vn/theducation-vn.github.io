@@ -15283,6 +15283,219 @@
 ]
 ]
 },
+"6-34-01": "AHpxljG7JoY@31",
+"6-34-02": "AHpxljG7JoY@83",
+"6-34-02B": "AHpxljG7JoY@112",
+"6-34-03": "AHpxljG7JoY@143",
+"6-34-03B": "AHpxljG7JoY@188",
+"6-34-04": "AHpxljG7JoY@216",
+"6-34-04B": "AHpxljG7JoY@253",
+"6-34-05": "AHpxljG7JoY@281",
+"6-34-06": "AHpxljG7JoY@341",
+"6-34-07": "AHpxljG7JoY@409",
+"6-34-08": "AHpxljG7JoY@460",
+"6-34-08B": "AHpxljG7JoY@492",
+"6-34-08C": "AHpxljG7JoY@527",
+"6-34-09": "AHpxljG7JoY@545",
+"6-34-09B": "AHpxljG7JoY@611",
+"6-34-10": "AHpxljG7JoY@636",
+"6-34-11": "AHpxljG7JoY@682",
+"6-34-11B": "AHpxljG7JoY@704",
+"6-34-12": "AHpxljG7JoY@746",
+"6-34-12B": "AHpxljG7JoY@791",
+"6-34-13": "AHpxljG7JoY@803",
+"6-34-13B": "AHpxljG7JoY@839",
+"6-34-14": "AHpxljG7JoY@863",
+"6-34-14B": "AHpxljG7JoY@918",
+"6-34-14C": "AHpxljG7JoY@937",
+"6-34-15": "AHpxljG7JoY@956",
+"6-34-15B": "AHpxljG7JoY@988",
+"6-34-16": "AHpxljG7JoY@995",
+"6-34-17": "AHpxljG7JoY@1077",
+"6-34-17B": "AHpxljG7JoY@1113",
+"6-34-18": "AHpxljG7JoY@1147",
+"6-34-19": "AHpxljG7JoY@1201",
+"6-34-20": "AHpxljG7JoY@1268",
+"6-34-20B": "AHpxljG7JoY@1288",
+"6-34-21": "AHpxljG7JoY@1299",
+"6-34-21B": "AHpxljG7JoY@1355",
+"6-34-21C": "AHpxljG7JoY@1381",
+"6-34-22": "AHpxljG7JoY@1409",
+"6-34-22B": "AHpxljG7JoY@1448",
+"6-34-22C": "AHpxljG7JoY@1457",
+"6-34-22D": "AHpxljG7JoY@1467",
+"6-34-23": "AHpxljG7JoY@1483",
+"6-34-23B": "AHpxljG7JoY@1522",
+"6-34-23C": "AHpxljG7JoY@1532",
+"6-34-23D": "AHpxljG7JoY@1545",
+"6-34-24": "AHpxljG7JoY@1560",
+"6-34-24B": "AHpxljG7JoY@1603",
+"6-34-24C": "AHpxljG7JoY@1612",
+"6-34-25": "AHpxljG7JoY@1642",
+"6-34-26": "AHpxljG7JoY@1742",
+"6-34-26B": "AHpxljG7JoY@1789",
+"6-34-26C": "AHpxljG7JoY@1814",
+"6-34-27": "AHpxljG7JoY@1852",
+"6-34-27B": "AHpxljG7JoY@1895",
+"6-34-27C": "AHpxljG7JoY@1905",
+"6-34-28": "AHpxljG7JoY@1951",
+"6-34-28B": "AHpxljG7JoY@1987",
+"6-34-28C": "AHpxljG7JoY@1998",
+"6-34-28D": "AHpxljG7JoY@2037",
+"6-34-29": "AHpxljG7JoY@2062",
+"6-34-29B": "AHpxljG7JoY@2140",
+"6-34-29C": "AHpxljG7JoY@2162",
+"6-34-D1": {
+"ten": "Dạng 1. Gọi tên góc, chỉ ra đỉnh và cạnh của góc",
+"ds": [
+[
+"Bài 1",
+"6-34-01"
+],
+[
+"Bài 2",
+"6-34-02"
+],
+[
+"Bài 3",
+"6-34-03"
+],
+[
+"Bài 4",
+"6-34-04"
+],
+[
+"Bài 5",
+"6-34-05"
+]
+]
+},
+"6-34-D2": {
+"ten": "Dạng 2. Điểm nằm trong góc",
+"ds": [
+[
+"Bài 6",
+"6-34-06"
+],
+[
+"Bài 7",
+"6-34-07"
+],
+[
+"Bài 8",
+"6-34-08"
+],
+[
+"Bài 9",
+"6-34-09"
+]
+]
+},
+"6-34-D3": {
+"ten": "Dạng 3. Đếm số góc tạo bởi các tia chung gốc",
+"ds": [
+[
+"Bài 10",
+"6-34-10"
+],
+[
+"Bài 11",
+"6-34-11"
+],
+[
+"Bài 12",
+"6-34-12"
+],
+[
+"Bài 13",
+"6-34-13"
+]
+]
+},
+"6-34-D4": {
+"ten": "Dạng 4. Đo góc và vẽ góc bằng thước đo góc",
+"ds": [
+[
+"Bài 14",
+"6-34-14"
+],
+[
+"Bài 15",
+"6-34-15"
+],
+[
+"Bài 16",
+"6-34-16"
+],
+[
+"Bài 17",
+"6-34-17"
+]
+]
+},
+"6-34-D5": {
+"ten": "Dạng 5. So sánh hai góc. Góc nhọn, góc vuông, góc tù, góc bẹt",
+"ds": [
+[
+"Bài 18",
+"6-34-18"
+],
+[
+"Bài 19",
+"6-34-19"
+],
+[
+"Bài 20",
+"6-34-20"
+],
+[
+"Bài 21",
+"6-34-21"
+]
+]
+},
+"6-34-D6": {
+"ten": "Dạng 6. Góc tạo bởi kim giờ và kim phút",
+"ds": [
+[
+"Bài 22",
+"6-34-22"
+],
+[
+"Bài 23",
+"6-34-23"
+],
+[
+"Bài 24",
+"6-34-24"
+],
+[
+"Bài 25",
+"6-34-25"
+]
+]
+},
+"6-34-D7": {
+"ten": "Dạng 7. Bài tổng hợp: đoạn thẳng, trung điểm và góc",
+"ds": [
+[
+"Bài 26",
+"6-34-26"
+],
+[
+"Bài 27",
+"6-34-27"
+],
+[
+"Bài 28",
+"6-34-28"
+],
+[
+"Bài 29",
+"6-34-29"
+]
+]
+},
 "6-D01": {
 "ten": "Đề kiểm tra tổng ôn kiến thức Toán lớp 5",
 "ds": [
