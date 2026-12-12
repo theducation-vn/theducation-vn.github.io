@@ -11016,6 +11016,202 @@
 ]
 ]
 },
+"6-13-01": "uIq7pRBgJrU@32",
+"6-13-01B": "uIq7pRBgJrU@62",
+"6-13-02": "uIq7pRBgJrU@74",
+"6-13-02B": "uIq7pRBgJrU@96",
+"6-13-03": "uIq7pRBgJrU@110",
+"6-13-03B": "uIq7pRBgJrU@136",
+"6-13-03C": "uIq7pRBgJrU@143",
+"6-13-03D": "uIq7pRBgJrU@148",
+"6-13-04": "uIq7pRBgJrU@160",
+"6-13-04B": "uIq7pRBgJrU@191",
+"6-13-04C": "uIq7pRBgJrU@197",
+"6-13-05": "uIq7pRBgJrU@214",
+"6-13-05B": "uIq7pRBgJrU@249",
+"6-13-06": "uIq7pRBgJrU@264",
+"6-13-07": "uIq7pRBgJrU@307",
+"6-13-08": "uIq7pRBgJrU@395",
+"6-13-09": "uIq7pRBgJrU@434",
+"6-13-09B": "uIq7pRBgJrU@464",
+"6-13-09C": "uIq7pRBgJrU@473",
+"6-13-09D": "uIq7pRBgJrU@479",
+"6-13-09E": "uIq7pRBgJrU@485",
+"6-13-10": "uIq7pRBgJrU@495",
+"6-13-10B": "uIq7pRBgJrU@523",
+"6-13-10C": "uIq7pRBgJrU@533",
+"6-13-11": "uIq7pRBgJrU@548",
+"6-13-11B": "uIq7pRBgJrU@578",
+"6-13-12": "uIq7pRBgJrU@597",
+"6-13-12B": "uIq7pRBgJrU@632",
+"6-13-13": "uIq7pRBgJrU@647",
+"6-13-14": "uIq7pRBgJrU@705",
+"6-13-15": "uIq7pRBgJrU@749",
+"6-13-16": "uIq7pRBgJrU@805",
+"6-13-16B": "uIq7pRBgJrU@834",
+"6-13-17": "uIq7pRBgJrU@852",
+"6-13-17B": "uIq7pRBgJrU@877",
+"6-13-18": "uIq7pRBgJrU@893",
+"6-13-18B": "uIq7pRBgJrU@918",
+"6-13-18C": "uIq7pRBgJrU@923",
+"6-13-18D": "uIq7pRBgJrU@929",
+"6-13-19": "uIq7pRBgJrU@942",
+"6-13-19B": "uIq7pRBgJrU@973",
+"6-13-20": "uIq7pRBgJrU@1003",
+"6-13-21": "uIq7pRBgJrU@1057",
+"6-13-22": "uIq7pRBgJrU@1104",
+"6-13-23": "uIq7pRBgJrU@1143",
+"6-13-24": "uIq7pRBgJrU@1197",
+"6-13-25": "uIq7pRBgJrU@1289",
+"6-13-26": "uIq7pRBgJrU@1340",
+"6-13-26B": "uIq7pRBgJrU@1386",
+"6-13-27": "uIq7pRBgJrU@1411",
+"6-13-28": "uIq7pRBgJrU@1452",
+"6-13-28B": "uIq7pRBgJrU@1496",
+"6-13-28C": "uIq7pRBgJrU@1510",
+"6-13-28D": "uIq7pRBgJrU@1519",
+"6-13-D1": {
+"ten": "Dạng 1. Đọc, viết số nguyên âm; số nguyên âm trong thực tế",
+"ds": [
+[
+"Bài 1",
+"6-13-01"
+],
+[
+"Bài 2",
+"6-13-02"
+],
+[
+"Bài 3",
+"6-13-03"
+],
+[
+"Bài 4",
+"6-13-04"
+],
+[
+"Bài 5",
+"6-13-05"
+],
+[
+"Bài 6",
+"6-13-06"
+],
+[
+"Bài 7",
+"6-13-07"
+]
+]
+},
+"6-13-D2": {
+"ten": "Dạng 2. Số nguyên dương, số nguyên âm; kí hiệu thuộc, không thuộc",
+"ds": [
+[
+"Bài 8",
+"6-13-08"
+],
+[
+"Bài 9",
+"6-13-09"
+],
+[
+"Bài 10",
+"6-13-10"
+],
+[
+"Bài 11",
+"6-13-11"
+]
+]
+},
+"6-13-D3": {
+"ten": "Dạng 3. Biểu diễn số nguyên trên trục số",
+"ds": [
+[
+"Bài 12",
+"6-13-12"
+],
+[
+"Bài 13",
+"6-13-13"
+],
+[
+"Bài 14",
+"6-13-14"
+],
+[
+"Bài 15",
+"6-13-15"
+],
+[
+"Bài 16",
+"6-13-16"
+]
+]
+},
+"6-13-D4": {
+"ten": "Dạng 4. So sánh hai số nguyên",
+"ds": [
+[
+"Bài 17",
+"6-13-17"
+],
+[
+"Bài 18",
+"6-13-18"
+],
+[
+"Bài 19",
+"6-13-19"
+],
+[
+"Bài 20",
+"6-13-20"
+]
+]
+},
+"6-13-D5": {
+"ten": "Dạng 5. Sắp xếp các số nguyên theo thứ tự",
+"ds": [
+[
+"Bài 21",
+"6-13-21"
+],
+[
+"Bài 22",
+"6-13-22"
+],
+[
+"Bài 23",
+"6-13-23"
+],
+[
+"Bài 24",
+"6-13-24"
+]
+]
+},
+"6-13-D6": {
+"ten": "Dạng 6. Liệt kê các số nguyên thỏa mãn điều kiện",
+"ds": [
+[
+"Bài 25",
+"6-13-25"
+],
+[
+"Bài 26",
+"6-13-26"
+],
+[
+"Bài 27",
+"6-13-27"
+],
+[
+"Bài 28",
+"6-13-28"
+]
+]
+},
 "6-D01": {
 "ten": "Đề kiểm tra tổng ôn kiến thức Toán lớp 5",
 "ds": [
