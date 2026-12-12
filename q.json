@@ -10173,6 +10173,276 @@
 ]
 ]
 },
+"6-09-01": "hnBesuTblFw@32",
+"6-09-02": "hnBesuTblFw@118",
+"6-09-02B": "hnBesuTblFw@177",
+"6-09-02C": "hnBesuTblFw@192",
+"6-09-02D": "hnBesuTblFw@202",
+"6-09-03": "hnBesuTblFw@222",
+"6-09-03B": "hnBesuTblFw@278",
+"6-09-03C": "hnBesuTblFw@283",
+"6-09-03D": "hnBesuTblFw@289",
+"6-09-04": "hnBesuTblFw@307",
+"6-09-04B": "hnBesuTblFw@392",
+"6-09-05": "hnBesuTblFw@424",
+"6-09-06": "hnBesuTblFw@537",
+"6-09-06B": "hnBesuTblFw@594",
+"6-09-06C": "hnBesuTblFw@618",
+"6-09-07": "hnBesuTblFw@656",
+"6-09-07B": "hnBesuTblFw@705",
+"6-09-08": "hnBesuTblFw@755",
+"6-09-08B": "hnBesuTblFw@842",
+"6-09-09": "hnBesuTblFw@907",
+"6-09-10": "hnBesuTblFw@975",
+"6-09-10B": "hnBesuTblFw@1015",
+"6-09-11": "hnBesuTblFw@1036",
+"6-09-12": "hnBesuTblFw@1095",
+"6-09-13": "hnBesuTblFw@1175",
+"6-09-14": "hnBesuTblFw@1259",
+"6-09-14B": "hnBesuTblFw@1304",
+"6-09-14C": "hnBesuTblFw@1331",
+"6-09-14D": "hnBesuTblFw@1360",
+"6-09-15": "hnBesuTblFw@1396",
+"6-09-16": "hnBesuTblFw@1455",
+"6-09-17": "hnBesuTblFw@1508",
+"6-09-18": "hnBesuTblFw@1616",
+"6-09-18B": "hnBesuTblFw@1677",
+"6-09-18C": "hnBesuTblFw@1706",
+"6-09-19": "hnBesuTblFw@1735",
+"6-09-19B": "hnBesuTblFw@1782",
+"6-09-20": "hnBesuTblFw@1808",
+"6-09-20B": "hnBesuTblFw@1834",
+"6-09-21": "hnBesuTblFw@1862",
+"6-09-22": "hnBesuTblFw@1916",
+"6-09-22B": "hnBesuTblFw@1969",
+"6-09-22C": "hnBesuTblFw@1984",
+"6-09-23": "hnBesuTblFw@2012",
+"6-09-23B": "hnBesuTblFw@2059",
+"6-09-24": "hnBesuTblFw@2073",
+"6-09-25": "hnBesuTblFw@2131",
+"6-09-26": "hnBesuTblFw@2391",
+"6-09-26B": "hnBesuTblFw@2435",
+"6-09-26C": "hnBesuTblFw@2444",
+"6-09-26D": "hnBesuTblFw@2470",
+"6-09-27": "hnBesuTblFw@2489",
+"6-09-28": "hnBesuTblFw@2540",
+"6-09-29": "hnBesuTblFw@2598",
+"6-09-30": "hnBesuTblFw@2686",
+"6-09-30B": "hnBesuTblFw@2728",
+"6-09-30C": "hnBesuTblFw@2748",
+"6-09-31": "hnBesuTblFw@2779",
+"6-09-31B": "hnBesuTblFw@2842",
+"6-09-31C": "hnBesuTblFw@2884",
+"6-09-32": "hnBesuTblFw@2943",
+"6-09-33": "hnBesuTblFw@3022",
+"6-09-34": "hnBesuTblFw@3106",
+"6-09-34B": "hnBesuTblFw@3149",
+"6-09-34C": "hnBesuTblFw@3180",
+"6-09-35": "hnBesuTblFw@3234",
+"6-09-35B": "hnBesuTblFw@3272",
+"6-09-35C": "hnBesuTblFw@3305",
+"6-09-36": "hnBesuTblFw@3351",
+"6-09-36B": "hnBesuTblFw@3394",
+"6-09-36C": "hnBesuTblFw@3424",
+"6-09-37": "hnBesuTblFw@3503",
+"6-09-38": "hnBesuTblFw@3611",
+"6-09-D1": {
+"ten": "Dạng 1. Nhận biết số chia hết cho 2, cho 5, cho 3, cho 9",
+"ds": [
+[
+"Bài 1",
+"6-09-01"
+],
+[
+"Bài 2",
+"6-09-02"
+],
+[
+"Bài 3",
+"6-09-03"
+],
+[
+"Bài 4",
+"6-09-04"
+],
+[
+"Bài 5",
+"6-09-05"
+]
+]
+},
+"6-09-D2": {
+"ten": "Dạng 2. Ghép số, tìm chữ số chưa biết để được số chia hết",
+"ds": [
+[
+"Bài 6",
+"6-09-06"
+],
+[
+"Bài 7",
+"6-09-07"
+],
+[
+"Bài 8",
+"6-09-08"
+],
+[
+"Bài 9",
+"6-09-09"
+]
+]
+},
+"6-09-D3": {
+"ten": "Dạng 3. Tìm số dư khi chia cho 2, 5, 3, 9 mà không thực hiện phép chia",
+"ds": [
+[
+"Bài 10",
+"6-09-10"
+],
+[
+"Bài 11",
+"6-09-11"
+],
+[
+"Bài 12",
+"6-09-12"
+],
+[
+"Bài 13",
+"6-09-13"
+]
+]
+},
+"6-09-D4": {
+"ten": "Dạng 4. Đếm các số chia hết trong một dãy số",
+"ds": [
+[
+"Bài 14",
+"6-09-14"
+],
+[
+"Bài 15",
+"6-09-15"
+],
+[
+"Bài 16",
+"6-09-16"
+],
+[
+"Bài 17",
+"6-09-17"
+]
+]
+},
+"6-09-D5": {
+"ten": "Dạng 5. Chứng tỏ một số chia hết hoặc không chia hết cho 2, 5, 3, 9",
+"ds": [
+[
+"Bài 18",
+"6-09-18"
+],
+[
+"Bài 19",
+"6-09-19"
+],
+[
+"Bài 20",
+"6-09-20"
+],
+[
+"Bài 21",
+"6-09-21"
+]
+]
+},
+"6-09-D6": {
+"ten": "Dạng 6. Vận dụng tính chất chia hết của tổng, hiệu",
+"ds": [
+[
+"Bài 22",
+"6-09-22"
+],
+[
+"Bài 23",
+"6-09-23"
+],
+[
+"Bài 24",
+"6-09-24"
+],
+[
+"Bài 25",
+"6-09-25"
+]
+]
+},
+"6-09-D7": {
+"ten": "Dạng 7. Xét tính chia hết của một tích",
+"ds": [
+[
+"Bài 26",
+"6-09-26"
+],
+[
+"Bài 27",
+"6-09-27"
+],
+[
+"Bài 28",
+"6-09-28"
+],
+[
+"Bài 29",
+"6-09-29"
+]
+]
+},
+"6-09-D8": {
+"ten": "Dạng 8. Tìm số tự nhiên x thỏa mãn điều kiện chia hết",
+"ds": [
+[
+"Bài 30",
+"6-09-30"
+],
+[
+"Bài 31",
+"6-09-31"
+],
+[
+"Bài 32",
+"6-09-32"
+],
+[
+"Bài 33",
+"6-09-33"
+]
+]
+},
+"6-09-D9": {
+"ten": "Dạng 9. Chứng tỏ tổng các lũy thừa cùng cơ số chia hết cho một số",
+"ds": [
+[
+"Bài 34",
+"6-09-34"
+],
+[
+"Bài 35",
+"6-09-35"
+],
+[
+"Bài 36",
+"6-09-36"
+],
+[
+"Bài 37",
+"6-09-37"
+],
+[
+"Bài 38",
+"6-09-38"
+]
+]
+},
 "6-11-01": "TXHZiA26nKQ@33",
 "6-11-02": "TXHZiA26nKQ@95",
 "6-11-03": "TXHZiA26nKQ@152",
