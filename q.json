@@ -9464,6 +9464,151 @@
 ]
 ]
 },
+"5-05-01": "OCEujhZh-WI@27",
+"5-05-01B": "OCEujhZh-WI@63",
+"5-05-02": "OCEujhZh-WI@85",
+"5-05-03": "OCEujhZh-WI@134",
+"5-05-03B": "OCEujhZh-WI@165",
+"5-05-03C": "OCEujhZh-WI@173",
+"5-05-04": "OCEujhZh-WI@189",
+"5-05-04B": "OCEujhZh-WI@229",
+"5-05-04C": "OCEujhZh-WI@237",
+"5-05-05": "OCEujhZh-WI@260",
+"5-05-06": "OCEujhZh-WI@344",
+"5-05-07": "OCEujhZh-WI@398",
+"5-05-08": "OCEujhZh-WI@469",
+"5-05-09": "OCEujhZh-WI@564",
+"5-05-09B": "OCEujhZh-WI@608",
+"5-05-09C": "OCEujhZh-WI@635",
+"5-05-09D": "OCEujhZh-WI@643",
+"5-05-10": "OCEujhZh-WI@663",
+"5-05-10B": "OCEujhZh-WI@697",
+"5-05-10C": "OCEujhZh-WI@706",
+"5-05-10D": "OCEujhZh-WI@724",
+"5-05-11": "OCEujhZh-WI@751",
+"5-05-11B": "OCEujhZh-WI@824",
+"5-05-12": "OCEujhZh-WI@857",
+"5-05-13": "OCEujhZh-WI@942",
+"5-05-13B": "OCEujhZh-WI@974",
+"5-05-13C": "OCEujhZh-WI@992",
+"5-05-13D": "OCEujhZh-WI@1013",
+"5-05-14": "OCEujhZh-WI@1036",
+"5-05-14B": "OCEujhZh-WI@1076",
+"5-05-15": "OCEujhZh-WI@1104",
+"5-05-15B": "OCEujhZh-WI@1170",
+"5-05-16": "OCEujhZh-WI@1202",
+"5-05-17": "OCEujhZh-WI@1307",
+"5-05-17B": "OCEujhZh-WI@1357",
+"5-05-18": "OCEujhZh-WI@1400",
+"5-05-18B": "OCEujhZh-WI@1443",
+"5-05-19": "OCEujhZh-WI@1485",
+"5-05-19B": "OCEujhZh-WI@1588",
+"5-05-20": "OCEujhZh-WI@1654",
+"5-05-D1": {
+"ten": "Dạng 1. Đọc, viết hỗn số",
+"ds": [
+[
+"Bài 1",
+"5-05-01"
+],
+[
+"Bài 2",
+"5-05-02"
+],
+[
+"Bài 3",
+"5-05-03"
+],
+[
+"Bài 4",
+"5-05-04"
+]
+]
+},
+"5-05-D2": {
+"ten": "Dạng 2. Chuyển phân số thành hỗn số và hỗn số thành phân số",
+"ds": [
+[
+"Bài 5",
+"5-05-05"
+],
+[
+"Bài 6",
+"5-05-06"
+],
+[
+"Bài 7",
+"5-05-07"
+],
+[
+"Bài 8",
+"5-05-08"
+]
+]
+},
+"5-05-D3": {
+"ten": "Dạng 3. Viết số đo đại lượng dưới dạng hỗn số",
+"ds": [
+[
+"Bài 9",
+"5-05-09"
+],
+[
+"Bài 10",
+"5-05-10"
+],
+[
+"Bài 11",
+"5-05-11"
+],
+[
+"Bài 12",
+"5-05-12"
+]
+]
+},
+"5-05-D4": {
+"ten": "Dạng 4. Thực hiện phép tính với hỗn số",
+"ds": [
+[
+"Bài 13",
+"5-05-13"
+],
+[
+"Bài 14",
+"5-05-14"
+],
+[
+"Bài 15",
+"5-05-15"
+],
+[
+"Bài 16",
+"5-05-16"
+]
+]
+},
+"5-05-D5": {
+"ten": "Dạng 5. Tìm thành phần chưa biết của phép tính",
+"ds": [
+[
+"Bài 17",
+"5-05-17"
+],
+[
+"Bài 18",
+"5-05-18"
+],
+[
+"Bài 19",
+"5-05-19"
+],
+[
+"Bài 20",
+"5-05-20"
+]
+]
+},
 "5-D01": {
 "ten": "Đề kiểm tra tổng ôn kiến thức Toán lớp 4",
 "ds": [
