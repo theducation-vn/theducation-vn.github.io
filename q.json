@@ -10443,6 +10443,212 @@
 ]
 ]
 },
+"6-10-01": "ExvgjWLBICI@32",
+"6-10-02": "ExvgjWLBICI@156",
+"6-10-03": "ExvgjWLBICI@299",
+"6-10-04": "ExvgjWLBICI@450",
+"6-10-04B": "ExvgjWLBICI@505",
+"6-10-04C": "ExvgjWLBICI@526",
+"6-10-04D": "ExvgjWLBICI@549",
+"6-10-05": "ExvgjWLBICI@565",
+"6-10-06": "ExvgjWLBICI@656",
+"6-10-06B": "ExvgjWLBICI@683",
+"6-10-06C": "ExvgjWLBICI@692",
+"6-10-06D": "ExvgjWLBICI@699",
+"6-10-07": "ExvgjWLBICI@717",
+"6-10-07B": "ExvgjWLBICI@747",
+"6-10-07C": "ExvgjWLBICI@758",
+"6-10-07D": "ExvgjWLBICI@775",
+"6-10-07E": "ExvgjWLBICI@786",
+"6-10-08": "ExvgjWLBICI@799",
+"6-10-09": "ExvgjWLBICI@853",
+"6-10-10": "ExvgjWLBICI@922",
+"6-10-11": "ExvgjWLBICI@1004",
+"6-10-12": "ExvgjWLBICI@1118",
+"6-10-12B": "ExvgjWLBICI@1167",
+"6-10-13": "ExvgjWLBICI@1190",
+"6-10-14": "ExvgjWLBICI@1233",
+"6-10-15": "ExvgjWLBICI@1312",
+"6-10-16": "ExvgjWLBICI@1377",
+"6-10-17": "ExvgjWLBICI@1424",
+"6-10-18": "ExvgjWLBICI@1515",
+"6-10-18B": "ExvgjWLBICI@1568",
+"6-10-19": "ExvgjWLBICI@1606",
+"6-10-20": "ExvgjWLBICI@1697",
+"6-10-21": "ExvgjWLBICI@1779",
+"6-10-22": "ExvgjWLBICI@1878",
+"6-10-22B": "ExvgjWLBICI@1922",
+"6-10-23": "ExvgjWLBICI@1943",
+"6-10-23B": "ExvgjWLBICI@2006",
+"6-10-23C": "ExvgjWLBICI@2031",
+"6-10-24": "ExvgjWLBICI@2071",
+"6-10-25": "ExvgjWLBICI@2163",
+"6-10-26": "ExvgjWLBICI@2242",
+"6-10-27": "ExvgjWLBICI@2315",
+"6-10-28": "ExvgjWLBICI@2417",
+"6-10-29": "ExvgjWLBICI@2474",
+"6-10-30": "ExvgjWLBICI@2531",
+"6-10-31": "ExvgjWLBICI@2605",
+"6-10-31B": "ExvgjWLBICI@2661",
+"6-10-D1": {
+"ten": "Dạng 1. Nhận biết số nguyên tố, hợp số",
+"ds": [
+[
+"Bài 1",
+"6-10-01"
+],
+[
+"Bài 2",
+"6-10-02"
+],
+[
+"Bài 3",
+"6-10-03"
+],
+[
+"Bài 4",
+"6-10-04"
+],
+[
+"Bài 5",
+"6-10-05"
+]
+]
+},
+"6-10-D2": {
+"ten": "Dạng 2. Khẳng định đúng, sai; tính chẵn lẻ của số nguyên tố",
+"ds": [
+[
+"Bài 6",
+"6-10-06"
+],
+[
+"Bài 7",
+"6-10-07"
+],
+[
+"Bài 8",
+"6-10-08"
+],
+[
+"Bài 9",
+"6-10-09"
+]
+]
+},
+"6-10-D3": {
+"ten": "Dạng 3. Tìm chữ số, tìm số để được số nguyên tố, hợp số",
+"ds": [
+[
+"Bài 10",
+"6-10-10"
+],
+[
+"Bài 11",
+"6-10-11"
+],
+[
+"Bài 12",
+"6-10-12"
+],
+[
+"Bài 13",
+"6-10-13"
+],
+[
+"Bài 14",
+"6-10-14"
+]
+]
+},
+"6-10-D4": {
+"ten": "Dạng 4. Phân tích một số ra thừa số nguyên tố",
+"ds": [
+[
+"Bài 15",
+"6-10-15"
+],
+[
+"Bài 16",
+"6-10-16"
+],
+[
+"Bài 17",
+"6-10-17"
+],
+[
+"Bài 18",
+"6-10-18"
+],
+[
+"Bài 19",
+"6-10-19"
+]
+]
+},
+"6-10-D5": {
+"ten": "Dạng 5. Vận dụng phân tích ra thừa số nguyên tố",
+"ds": [
+[
+"Bài 20",
+"6-10-20"
+],
+[
+"Bài 21",
+"6-10-21"
+],
+[
+"Bài 22",
+"6-10-22"
+],
+[
+"Bài 23",
+"6-10-23"
+]
+]
+},
+"6-10-D6": {
+"ten": "Dạng 6. Bài toán thực tế: chia nhóm, xếp hàng",
+"ds": [
+[
+"Bài 24",
+"6-10-24"
+],
+[
+"Bài 25",
+"6-10-25"
+],
+[
+"Bài 26",
+"6-10-26"
+],
+[
+"Bài 27",
+"6-10-27"
+]
+]
+},
+"6-10-D7": {
+"ten": "Dạng 7. Ôn tập: dấu hiệu chia hết, tính chất chia hết",
+"ds": [
+[
+"Bài 28",
+"6-10-28"
+],
+[
+"Bài 29",
+"6-10-29"
+],
+[
+"Bài 30",
+"6-10-30"
+],
+[
+"Bài 31",
+"6-10-31"
+]
+]
+},
 "6-11-01": "TXHZiA26nKQ@33",
 "6-11-02": "TXHZiA26nKQ@95",
 "6-11-03": "TXHZiA26nKQ@152",
