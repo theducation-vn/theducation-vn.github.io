@@ -15877,6 +15877,164 @@
 ]
 ]
 },
+"6-37-01": "nqTKDcPF5xk@31",
+"6-37-02": "nqTKDcPF5xk@62",
+"6-37-03": "nqTKDcPF5xk@100",
+"6-37-03B": "nqTKDcPF5xk@144",
+"6-37-04": "nqTKDcPF5xk@151",
+"6-37-04B": "nqTKDcPF5xk@200",
+"6-37-05": "nqTKDcPF5xk@213",
+"6-37-05B": "nqTKDcPF5xk@259",
+"6-37-06": "nqTKDcPF5xk@283",
+"6-37-06B": "nqTKDcPF5xk@331",
+"6-37-07": "nqTKDcPF5xk@340",
+"6-37-07B": "nqTKDcPF5xk@379",
+"6-37-07C": "nqTKDcPF5xk@393",
+"6-37-08": "nqTKDcPF5xk@404",
+"6-37-08B": "nqTKDcPF5xk@437",
+"6-37-08C": "nqTKDcPF5xk@446",
+"6-37-09": "nqTKDcPF5xk@458",
+"6-37-09B": "nqTKDcPF5xk@503",
+"6-37-09C": "nqTKDcPF5xk@513",
+"6-37-10": "nqTKDcPF5xk@529",
+"6-37-10B": "nqTKDcPF5xk@572",
+"6-37-11": "nqTKDcPF5xk@590",
+"6-37-11B": "nqTKDcPF5xk@634",
+"6-37-12": "nqTKDcPF5xk@641",
+"6-37-13": "nqTKDcPF5xk@721",
+"6-37-14": "nqTKDcPF5xk@787",
+"6-37-14B": "nqTKDcPF5xk@820",
+"6-37-15": "nqTKDcPF5xk@828",
+"6-37-16": "nqTKDcPF5xk@864",
+"6-37-17": "nqTKDcPF5xk@917",
+"6-37-17B": "nqTKDcPF5xk@951",
+"6-37-17C": "nqTKDcPF5xk@956",
+"6-37-18": "nqTKDcPF5xk@969",
+"6-37-18B": "nqTKDcPF5xk@1010",
+"6-37-19": "nqTKDcPF5xk@1026",
+"6-37-19B": "nqTKDcPF5xk@1066",
+"6-37-19C": "nqTKDcPF5xk@1072",
+"6-37-20": "nqTKDcPF5xk@1088",
+"6-37-20B": "nqTKDcPF5xk@1124",
+"6-37-21": "nqTKDcPF5xk@1145",
+"6-37-21B": "nqTKDcPF5xk@1186",
+"6-37-21C": "nqTKDcPF5xk@1196",
+"6-37-22": "nqTKDcPF5xk@1206",
+"6-37-22B": "nqTKDcPF5xk@1236",
+"6-37-22C": "nqTKDcPF5xk@1244",
+"6-37-D1": {
+"ten": "Dạng 1. Liệt kê các kết quả có thể",
+"ds": [
+[
+"Bài 1",
+"6-37-01"
+],
+[
+"Bài 2",
+"6-37-02"
+],
+[
+"Bài 3",
+"6-37-03"
+],
+[
+"Bài 4",
+"6-37-04"
+],
+[
+"Bài 5",
+"6-37-05"
+]
+]
+},
+"6-37-D2": {
+"ten": "Dạng 2. Các kết quả làm cho sự kiện xảy ra",
+"ds": [
+[
+"Bài 6",
+"6-37-06"
+],
+[
+"Bài 7",
+"6-37-07"
+],
+[
+"Bài 8",
+"6-37-08"
+],
+[
+"Bài 9",
+"6-37-09"
+]
+]
+},
+"6-37-D3": {
+"ten": "Dạng 3. Xác định sự kiện có xảy ra hay không",
+"ds": [
+[
+"Bài 10",
+"6-37-10"
+],
+[
+"Bài 11",
+"6-37-11"
+],
+[
+"Bài 12",
+"6-37-12"
+],
+[
+"Bài 13",
+"6-37-13"
+]
+]
+},
+"6-37-D4": {
+"ten": "Dạng 4. Tính xác suất thực nghiệm từ số lần xảy ra",
+"ds": [
+[
+"Bài 14",
+"6-37-14"
+],
+[
+"Bài 15",
+"6-37-15"
+],
+[
+"Bài 16",
+"6-37-16"
+],
+[
+"Bài 17",
+"6-37-17"
+]
+]
+},
+"6-37-D5": {
+"ten": "Dạng 5. Xác suất thực nghiệm từ bảng thống kê và dự đoán",
+"ds": [
+[
+"Bài 18",
+"6-37-18"
+],
+[
+"Bài 19",
+"6-37-19"
+],
+[
+"Bài 20",
+"6-37-20"
+],
+[
+"Bài 21",
+"6-37-21"
+],
+[
+"Bài 22",
+"6-37-22"
+]
+]
+},
 "6-D01": {
 "ten": "Đề kiểm tra tổng ôn kiến thức Toán lớp 5",
 "ds": [
