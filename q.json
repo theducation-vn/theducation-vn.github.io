@@ -23032,6 +23032,270 @@
 ]
 ]
 },
+"7-27-01": "xLNiHUySJcs@31",
+"7-27-01B": "xLNiHUySJcs@60",
+"7-27-01C": "xLNiHUySJcs@65",
+"7-27-01D": "xLNiHUySJcs@71",
+"7-27-01E": "xLNiHUySJcs@76",
+"7-27-02": "xLNiHUySJcs@89",
+"7-27-02B": "xLNiHUySJcs@126",
+"7-27-02C": "xLNiHUySJcs@134",
+"7-27-02D": "xLNiHUySJcs@141",
+"7-27-02E": "xLNiHUySJcs@150",
+"7-27-03": "xLNiHUySJcs@171",
+"7-27-04": "xLNiHUySJcs@248",
+"7-27-04B": "xLNiHUySJcs@296",
+"7-27-04C": "xLNiHUySJcs@301",
+"7-27-05": "xLNiHUySJcs@366",
+"7-27-05B": "xLNiHUySJcs@404",
+"7-27-05C": "xLNiHUySJcs@415",
+"7-27-06": "xLNiHUySJcs@436",
+"7-27-06B": "xLNiHUySJcs@483",
+"7-27-06C": "xLNiHUySJcs@499",
+"7-27-07": "xLNiHUySJcs@528",
+"7-27-07B": "xLNiHUySJcs@590",
+"7-27-07C": "xLNiHUySJcs@612",
+"7-27-08": "xLNiHUySJcs@643",
+"7-27-08B": "xLNiHUySJcs@707",
+"7-27-08C": "xLNiHUySJcs@721",
+"7-27-09": "xLNiHUySJcs@749",
+"7-27-09B": "xLNiHUySJcs@789",
+"7-27-10": "xLNiHUySJcs@812",
+"7-27-10B": "xLNiHUySJcs@845",
+"7-27-10C": "xLNiHUySJcs@859",
+"7-27-11": "xLNiHUySJcs@887",
+"7-27-11B": "xLNiHUySJcs@918",
+"7-27-11C": "xLNiHUySJcs@934",
+"7-27-12": "xLNiHUySJcs@966",
+"7-27-12B": "xLNiHUySJcs@995",
+"7-27-12C": "xLNiHUySJcs@1011",
+"7-27-12D": "xLNiHUySJcs@1026",
+"7-27-13": "xLNiHUySJcs@1063",
+"7-27-13B": "xLNiHUySJcs@1100",
+"7-27-13C": "xLNiHUySJcs@1121",
+"7-27-13D": "xLNiHUySJcs@1143",
+"7-27-14": "xLNiHUySJcs@1186",
+"7-27-15": "xLNiHUySJcs@1250",
+"7-27-16": "xLNiHUySJcs@1332",
+"7-27-16B": "xLNiHUySJcs@1370",
+"7-27-17": "xLNiHUySJcs@1409",
+"7-27-17B": "xLNiHUySJcs@1448",
+"7-27-17C": "xLNiHUySJcs@1473",
+"7-27-17D": "xLNiHUySJcs@1503",
+"7-27-18": "xLNiHUySJcs@1545",
+"7-27-18B": "xLNiHUySJcs@1606",
+"7-27-18C": "xLNiHUySJcs@1628",
+"7-27-19": "xLNiHUySJcs@1667",
+"7-27-19B": "xLNiHUySJcs@1702",
+"7-27-19C": "xLNiHUySJcs@1709",
+"7-27-19D": "xLNiHUySJcs@1718",
+"7-27-20": "xLNiHUySJcs@1743",
+"7-27-20B": "xLNiHUySJcs@1778",
+"7-27-20C": "xLNiHUySJcs@1790",
+"7-27-21": "xLNiHUySJcs@1820",
+"7-27-21B": "xLNiHUySJcs@1865",
+"7-27-21C": "xLNiHUySJcs@1884",
+"7-27-22": "xLNiHUySJcs@1920",
+"7-27-22B": "xLNiHUySJcs@1962",
+"7-27-22C": "xLNiHUySJcs@1972",
+"7-27-23": "xLNiHUySJcs@2004",
+"7-27-23B": "xLNiHUySJcs@2041",
+"7-27-24": "xLNiHUySJcs@2068",
+"7-27-24B": "xLNiHUySJcs@2105",
+"7-27-25": "xLNiHUySJcs@2130",
+"7-27-25B": "xLNiHUySJcs@2166",
+"7-27-26": "xLNiHUySJcs@2186",
+"7-27-26B": "xLNiHUySJcs@2232",
+"7-27-27": "xLNiHUySJcs@2268",
+"7-27-27B": "xLNiHUySJcs@2305",
+"7-27-27C": "xLNiHUySJcs@2317",
+"7-27-28": "xLNiHUySJcs@2336",
+"7-27-28B": "xLNiHUySJcs@2374",
+"7-27-28C": "xLNiHUySJcs@2386",
+"7-27-29": "xLNiHUySJcs@2410",
+"7-27-29B": "xLNiHUySJcs@2436",
+"7-27-29C": "xLNiHUySJcs@2449",
+"7-27-30": "xLNiHUySJcs@2470",
+"7-27-31": "xLNiHUySJcs@2524",
+"7-27-32": "xLNiHUySJcs@2567",
+"7-27-33": "xLNiHUySJcs@2607",
+"7-27-34": "xLNiHUySJcs@2654",
+"7-27-D1": {
+"ten": "Dạng 1. Đơn thức một biến: nhận biết, hệ số và bậc",
+"ds": [
+[
+"Bài 1",
+"7-27-01"
+],
+[
+"Bài 2",
+"7-27-02"
+],
+[
+"Bài 3",
+"7-27-03"
+],
+[
+"Bài 4",
+"7-27-04"
+]
+]
+},
+"7-27-D2": {
+"ten": "Dạng 2. Cộng, trừ các đơn thức cùng bậc",
+"ds": [
+[
+"Bài 5",
+"7-27-05"
+],
+[
+"Bài 6",
+"7-27-06"
+],
+[
+"Bài 7",
+"7-27-07"
+],
+[
+"Bài 8",
+"7-27-08"
+]
+]
+},
+"7-27-D3": {
+"ten": "Dạng 3. Thu gọn, sắp xếp đa thức; tìm bậc, hệ số cao nhất, hệ số tự do",
+"ds": [
+[
+"Bài 9",
+"7-27-09"
+],
+[
+"Bài 10",
+"7-27-10"
+],
+[
+"Bài 11",
+"7-27-11"
+],
+[
+"Bài 12",
+"7-27-12"
+],
+[
+"Bài 13",
+"7-27-13"
+]
+]
+},
+"7-27-D4": {
+"ten": "Dạng 4. Tính giá trị của đa thức, kiểm tra một số có là nghiệm không",
+"ds": [
+[
+"Bài 14",
+"7-27-14"
+],
+[
+"Bài 15",
+"7-27-15"
+],
+[
+"Bài 16",
+"7-27-16"
+],
+[
+"Bài 17",
+"7-27-17"
+],
+[
+"Bài 18",
+"7-27-18"
+]
+]
+},
+"7-27-D5": {
+"ten": "Dạng 5. Tìm nghiệm của đa thức bậc nhất",
+"ds": [
+[
+"Bài 19",
+"7-27-19"
+],
+[
+"Bài 20",
+"7-27-20"
+],
+[
+"Bài 21",
+"7-27-21"
+],
+[
+"Bài 22",
+"7-27-22"
+]
+]
+},
+"7-27-D6": {
+"ten": "Dạng 6. Tìm nghiệm của đa thức gồm bình phương của biến và một số",
+"ds": [
+[
+"Bài 23",
+"7-27-23"
+],
+[
+"Bài 24",
+"7-27-24"
+],
+[
+"Bài 25",
+"7-27-25"
+],
+[
+"Bài 26",
+"7-27-26"
+]
+]
+},
+"7-27-D7": {
+"ten": "Dạng 7. Tìm nghiệm của đa thức dạng tích",
+"ds": [
+[
+"Bài 27",
+"7-27-27"
+],
+[
+"Bài 28",
+"7-27-28"
+],
+[
+"Bài 29",
+"7-27-29"
+],
+[
+"Bài 30",
+"7-27-30"
+]
+]
+},
+"7-27-D8": {
+"ten": "Dạng 8. Tìm hệ số chưa biết khi biết một nghiệm của đa thức",
+"ds": [
+[
+"Bài 31",
+"7-27-31"
+],
+[
+"Bài 32",
+"7-27-32"
+],
+[
+"Bài 33",
+"7-27-33"
+],
+[
+"Bài 34",
+"7-27-34"
+]
+]
+},
 "8-01-01": "xQYO909OKAU@28",
 "8-01-01B": "xQYO909OKAU@47",
 "8-01-02": "xQYO909OKAU@57",
