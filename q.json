@@ -20680,6 +20680,126 @@
 ]
 ]
 },
+"7-24-01": "7fzaGLxgOaM@31",
+"7-24-01B": "7fzaGLxgOaM@69",
+"7-24-01C": "7fzaGLxgOaM@72",
+"7-24-01D": "7fzaGLxgOaM@85",
+"7-24-02": "7fzaGLxgOaM@105",
+"7-24-03": "7fzaGLxgOaM@179",
+"7-24-03B": "7fzaGLxgOaM@249",
+"7-24-04": "7fzaGLxgOaM@272",
+"7-24-04B": "7fzaGLxgOaM@303",
+"7-24-04C": "7fzaGLxgOaM@322",
+"7-24-04D": "7fzaGLxgOaM@330",
+"7-24-04E": "7fzaGLxgOaM@336",
+"7-24-05": "7fzaGLxgOaM@370",
+"7-24-06": "7fzaGLxgOaM@462",
+"7-24-06B": "7fzaGLxgOaM@542",
+"7-24-07": "7fzaGLxgOaM@588",
+"7-24-08": "7fzaGLxgOaM@669",
+"7-24-09": "7fzaGLxgOaM@746",
+"7-24-10": "7fzaGLxgOaM@844",
+"7-24-11": "7fzaGLxgOaM@935",
+"7-24-12": "7fzaGLxgOaM@1026",
+"7-24-12B": "7fzaGLxgOaM@1138",
+"7-24-13": "7fzaGLxgOaM@1245",
+"7-24-14": "7fzaGLxgOaM@1337",
+"7-24-15": "7fzaGLxgOaM@1485",
+"7-24-16": "7fzaGLxgOaM@1564",
+"7-24-17": "7fzaGLxgOaM@1674",
+"7-24-18": "7fzaGLxgOaM@1820",
+"7-24-D1": {
+"ten": "Dạng 1. Nhận biết hai đại lượng tỉ lệ thuận, tìm hệ số tỉ lệ",
+"ds": [
+[
+"Bài 1",
+"7-24-01"
+],
+[
+"Bài 2",
+"7-24-02"
+],
+[
+"Bài 3",
+"7-24-03"
+],
+[
+"Bài 4",
+"7-24-04"
+],
+[
+"Bài 5",
+"7-24-05"
+]
+]
+},
+"7-24-D2": {
+"ten": "Dạng 2. Bài toán biết hai giá trị tương ứng, tìm giá trị chưa biết",
+"ds": [
+[
+"Bài 6",
+"7-24-06"
+],
+[
+"Bài 7",
+"7-24-07"
+],
+[
+"Bài 8",
+"7-24-08"
+],
+[
+"Bài 9",
+"7-24-09"
+]
+]
+},
+"7-24-D3": {
+"ten": "Dạng 3. Chia một đại lượng thành các phần tỉ lệ thuận với các số cho trước",
+"ds": [
+[
+"Bài 10",
+"7-24-10"
+],
+[
+"Bài 11",
+"7-24-11"
+],
+[
+"Bài 12",
+"7-24-12"
+],
+[
+"Bài 13",
+"7-24-13"
+],
+[
+"Bài 14",
+"7-24-14"
+]
+]
+},
+"7-24-D4": {
+"ten": "Dạng 4. Bài toán tỉ lệ thuận kèm thêm điều kiện (thêm bớt, chuyển đổi, tuổi)",
+"ds": [
+[
+"Bài 15",
+"7-24-15"
+],
+[
+"Bài 16",
+"7-24-16"
+],
+[
+"Bài 17",
+"7-24-17"
+],
+[
+"Bài 18",
+"7-24-18"
+]
+]
+},
 "8-01-01": "xQYO909OKAU@28",
 "8-01-01B": "xQYO909OKAU@47",
 "8-01-02": "xQYO909OKAU@57",
