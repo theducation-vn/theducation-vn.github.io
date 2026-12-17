@@ -6555,6 +6555,151 @@
 "11-D22-P3-04": "uV5rmLP2U7I@511",
 "11-D22-P3-05": "uV5rmLP2U7I@541",
 "11-D22-P3-06": "uV5rmLP2U7I@568",
+"11-DC2-01": "FPEBDXZP-F4@32",
+"11-DC2-02": "FPEBDXZP-F4@55",
+"11-DC2-03": "FPEBDXZP-F4@77",
+"11-DC2-03B": "FPEBDXZP-F4@85",
+"11-DC2-03C": "FPEBDXZP-F4@92",
+"11-DC2-03D": "FPEBDXZP-F4@96",
+"11-DC2-04": "FPEBDXZP-F4@108",
+"11-DC2-05": "FPEBDXZP-F4@135",
+"11-DC2-06": "FPEBDXZP-F4@158",
+"11-DC2-07": "FPEBDXZP-F4@180",
+"11-DC2-07B": "FPEBDXZP-F4@201",
+"11-DC2-07C": "FPEBDXZP-F4@206",
+"11-DC2-07D": "FPEBDXZP-F4@214",
+"11-DC2-08": "FPEBDXZP-F4@221",
+"11-DC2-09": "FPEBDXZP-F4@248",
+"11-DC2-10": "FPEBDXZP-F4@266",
+"11-DC2-11": "FPEBDXZP-F4@282",
+"11-DC2-11B": "FPEBDXZP-F4@295",
+"11-DC2-11C": "FPEBDXZP-F4@300",
+"11-DC2-11D": "FPEBDXZP-F4@313",
+"11-DC2-12": "FPEBDXZP-F4@326",
+"11-DC2-13": "FPEBDXZP-F4@352",
+"11-DC2-14": "FPEBDXZP-F4@375",
+"11-DC2-15": "FPEBDXZP-F4@390",
+"11-DC2-15B": "FPEBDXZP-F4@409",
+"11-DC2-15C": "FPEBDXZP-F4@415",
+"11-DC2-15D": "FPEBDXZP-F4@423",
+"11-DC2-16": "FPEBDXZP-F4@433",
+"11-DC2-17": "FPEBDXZP-F4@462",
+"11-DC2-18": "FPEBDXZP-F4@488",
+"11-DC2-19": "FPEBDXZP-F4@519",
+"11-DC2-19B": "FPEBDXZP-F4@545",
+"11-DC2-19C": "FPEBDXZP-F4@550",
+"11-DC2-19D": "FPEBDXZP-F4@555",
+"11-DC2-20": "FPEBDXZP-F4@561",
+"11-DC2-21": "FPEBDXZP-F4@587",
+"11-DC2-D1": {
+"ten": "Chủ đề 1. Lũy thừa và logarit",
+"ds": [
+[
+"Bài 1",
+"11-DC2-01"
+],
+[
+"Bài 2",
+"11-DC2-02"
+],
+[
+"Bài 3",
+"11-DC2-03"
+],
+[
+"Bài 4",
+"11-DC2-04"
+]
+]
+},
+"11-DC2-D2": {
+"ten": "Chủ đề 2. Hàm số mũ và hàm số logarit",
+"ds": [
+[
+"Bài 5",
+"11-DC2-05"
+],
+[
+"Bài 6",
+"11-DC2-06"
+],
+[
+"Bài 7",
+"11-DC2-07"
+],
+[
+"Bài 8",
+"11-DC2-08"
+]
+]
+},
+"11-DC2-D3": {
+"ten": "Chủ đề 3. Phương trình, bất phương trình mũ và logarit",
+"ds": [
+[
+"Bài 9",
+"11-DC2-09"
+],
+[
+"Bài 10",
+"11-DC2-10"
+],
+[
+"Bài 11",
+"11-DC2-11"
+],
+[
+"Bài 12",
+"11-DC2-12"
+]
+]
+},
+"11-DC2-D4": {
+"ten": "Chủ đề 4. Các quy tắc tính xác suất",
+"ds": [
+[
+"Bài 13",
+"11-DC2-13"
+],
+[
+"Bài 14",
+"11-DC2-14"
+],
+[
+"Bài 15",
+"11-DC2-15"
+],
+[
+"Bài 16",
+"11-DC2-16"
+]
+]
+},
+"11-DC2-D5": {
+"ten": "Chủ đề 5. Đạo hàm và đạo hàm cấp hai",
+"ds": [
+[
+"Bài 17",
+"11-DC2-17"
+],
+[
+"Bài 18",
+"11-DC2-18"
+],
+[
+"Bài 19",
+"11-DC2-19"
+],
+[
+"Bài 20",
+"11-DC2-20"
+],
+[
+"Bài 21",
+"11-DC2-21"
+]
+]
+},
 "11-KT03": {
 "ten": "Đề kiểm tra chương 3. Mẫu số liệu ghép nhóm",
 "ds": [
