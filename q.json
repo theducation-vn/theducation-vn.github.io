@@ -4944,6 +4944,100 @@
 "11-D22-P3-04": "uV5rmLP2U7I@511",
 "11-D22-P3-05": "uV5rmLP2U7I@541",
 "11-D22-P3-06": "uV5rmLP2U7I@568",
+"11-KT03": {
+"ten": "Đề kiểm tra chương 3. Mẫu số liệu ghép nhóm",
+"ds": [
+[
+"Phần I · Câu 1",
+"11-KT03-P1-01"
+],
+[
+"Phần I · Câu 2",
+"11-KT03-P1-02"
+],
+[
+"Phần I · Câu 3",
+"11-KT03-P1-03"
+],
+[
+"Phần I · Câu 4",
+"11-KT03-P1-04"
+],
+[
+"Phần I · Câu 5",
+"11-KT03-P1-05"
+],
+[
+"Phần I · Câu 6",
+"11-KT03-P1-06"
+],
+[
+"Phần I · Câu 7",
+"11-KT03-P1-07"
+],
+[
+"Phần I · Câu 8",
+"11-KT03-P1-08"
+],
+[
+"Phần II · Câu 1",
+"11-KT03-P2-01"
+],
+[
+"Phần II · Câu 2",
+"11-KT03-P2-02"
+],
+[
+"Phần III · Câu 1",
+"11-KT03-P3-01"
+],
+[
+"Phần III · Câu 2",
+"11-KT03-P3-02"
+],
+[
+"Phần III · Câu 3",
+"11-KT03-P3-03"
+],
+[
+"Phần III · Câu 4",
+"11-KT03-P3-04"
+],
+[
+"Phần IV · Câu 1",
+"11-KT03-P4-01"
+],
+[
+"Phần IV · Câu 2",
+"11-KT03-P4-02"
+]
+]
+},
+"11-KT03-P1-01": "Z1AvrssGoWU@25",
+"11-KT03-P1-02": "Z1AvrssGoWU@38",
+"11-KT03-P1-03": "Z1AvrssGoWU@52",
+"11-KT03-P1-04": "Z1AvrssGoWU@80",
+"11-KT03-P1-05": "Z1AvrssGoWU@103",
+"11-KT03-P1-06": "Z1AvrssGoWU@123",
+"11-KT03-P1-07": "Z1AvrssGoWU@150",
+"11-KT03-P1-08": "Z1AvrssGoWU@174",
+"11-KT03-P2-01": "Z1AvrssGoWU@200",
+"11-KT03-P2-01B": "Z1AvrssGoWU@213",
+"11-KT03-P2-01C": "Z1AvrssGoWU@239",
+"11-KT03-P2-01D": "Z1AvrssGoWU@252",
+"11-KT03-P2-02": "Z1AvrssGoWU@268",
+"11-KT03-P2-02B": "Z1AvrssGoWU@291",
+"11-KT03-P2-02C": "Z1AvrssGoWU@302",
+"11-KT03-P2-02D": "Z1AvrssGoWU@318",
+"11-KT03-P3-01": "Z1AvrssGoWU@335",
+"11-KT03-P3-02": "Z1AvrssGoWU@360",
+"11-KT03-P3-03": "Z1AvrssGoWU@382",
+"11-KT03-P3-04": "Z1AvrssGoWU@400",
+"11-KT03-P4-01": "Z1AvrssGoWU@419",
+"11-KT03-P4-01B": "Z1AvrssGoWU@445",
+"11-KT03-P4-01C": "Z1AvrssGoWU@476",
+"11-KT03-P4-02": "Z1AvrssGoWU@489",
+"11-KT03-P4-02B": "Z1AvrssGoWU@498",
 "12-01-01": "rOEZUxqvFRc@33",
 "12-01-01B": "rOEZUxqvFRc@60",
 "12-01-01C": "rOEZUxqvFRc@69",
