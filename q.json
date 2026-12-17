@@ -7202,6 +7202,100 @@
 "11-KT05-P4-01C": "bB1VLtz326s@451",
 "11-KT05-P4-02": "bB1VLtz326s@474",
 "11-KT05-P4-02B": "bB1VLtz326s@528",
+"11-KT06": {
+"ten": "Đề kiểm tra chương 6. Hàm số mũ và hàm số lôgarit",
+"ds": [
+[
+"Phần I · Câu 1",
+"11-KT06-P1-01"
+],
+[
+"Phần I · Câu 2",
+"11-KT06-P1-02"
+],
+[
+"Phần I · Câu 3",
+"11-KT06-P1-03"
+],
+[
+"Phần I · Câu 4",
+"11-KT06-P1-04"
+],
+[
+"Phần I · Câu 5",
+"11-KT06-P1-05"
+],
+[
+"Phần I · Câu 6",
+"11-KT06-P1-06"
+],
+[
+"Phần I · Câu 7",
+"11-KT06-P1-07"
+],
+[
+"Phần I · Câu 8",
+"11-KT06-P1-08"
+],
+[
+"Phần II · Câu 1",
+"11-KT06-P2-01"
+],
+[
+"Phần II · Câu 2",
+"11-KT06-P2-02"
+],
+[
+"Phần III · Câu 1",
+"11-KT06-P3-01"
+],
+[
+"Phần III · Câu 2",
+"11-KT06-P3-02"
+],
+[
+"Phần III · Câu 3",
+"11-KT06-P3-03"
+],
+[
+"Phần III · Câu 4",
+"11-KT06-P3-04"
+],
+[
+"Phần IV · Câu 1",
+"11-KT06-P4-01"
+],
+[
+"Phần IV · Câu 2",
+"11-KT06-P4-02"
+]
+]
+},
+"11-KT06-P1-01": "mpDg64vddjg@27",
+"11-KT06-P1-02": "mpDg64vddjg@47",
+"11-KT06-P1-03": "mpDg64vddjg@57",
+"11-KT06-P1-04": "mpDg64vddjg@83",
+"11-KT06-P1-05": "mpDg64vddjg@100",
+"11-KT06-P1-06": "mpDg64vddjg@123",
+"11-KT06-P1-07": "mpDg64vddjg@138",
+"11-KT06-P1-08": "mpDg64vddjg@154",
+"11-KT06-P2-01": "mpDg64vddjg@176",
+"11-KT06-P2-01B": "mpDg64vddjg@195",
+"11-KT06-P2-01C": "mpDg64vddjg@202",
+"11-KT06-P2-01D": "mpDg64vddjg@210",
+"11-KT06-P2-02": "mpDg64vddjg@222",
+"11-KT06-P2-02B": "mpDg64vddjg@240",
+"11-KT06-P2-02C": "mpDg64vddjg@248",
+"11-KT06-P2-02D": "mpDg64vddjg@257",
+"11-KT06-P3-01": "mpDg64vddjg@269",
+"11-KT06-P3-02": "mpDg64vddjg@281",
+"11-KT06-P3-03": "mpDg64vddjg@305",
+"11-KT06-P3-04": "mpDg64vddjg@332",
+"11-KT06-P4-01": "mpDg64vddjg@368",
+"11-KT06-P4-01B": "mpDg64vddjg@408",
+"11-KT06-P4-01C": "mpDg64vddjg@429",
+"11-KT06-P4-02": "mpDg64vddjg@451",
+"11-KT06-P4-02B": "mpDg64vddjg@474",
 "11-KT08": {
 "ten": "Đề kiểm tra chương 8. Các quy tắc tính xác suất",
 "ds": [
