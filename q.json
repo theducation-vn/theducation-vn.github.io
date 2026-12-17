@@ -6827,6 +6827,100 @@
 ]
 ]
 },
+"11-KT01": {
+"ten": "Đề kiểm tra chương 1. Hàm số lượng giác và phương trình lượng giác",
+"ds": [
+[
+"Phần I · Câu 1",
+"11-KT01-P1-01"
+],
+[
+"Phần I · Câu 2",
+"11-KT01-P1-02"
+],
+[
+"Phần I · Câu 3",
+"11-KT01-P1-03"
+],
+[
+"Phần I · Câu 4",
+"11-KT01-P1-04"
+],
+[
+"Phần I · Câu 5",
+"11-KT01-P1-05"
+],
+[
+"Phần I · Câu 6",
+"11-KT01-P1-06"
+],
+[
+"Phần I · Câu 7",
+"11-KT01-P1-07"
+],
+[
+"Phần I · Câu 8",
+"11-KT01-P1-08"
+],
+[
+"Phần II · Câu 1",
+"11-KT01-P2-01"
+],
+[
+"Phần II · Câu 2",
+"11-KT01-P2-02"
+],
+[
+"Phần III · Câu 1",
+"11-KT01-P3-01"
+],
+[
+"Phần III · Câu 2",
+"11-KT01-P3-02"
+],
+[
+"Phần III · Câu 3",
+"11-KT01-P3-03"
+],
+[
+"Phần III · Câu 4",
+"11-KT01-P3-04"
+],
+[
+"Phần IV · Câu 1",
+"11-KT01-P4-01"
+],
+[
+"Phần IV · Câu 2",
+"11-KT01-P4-02"
+]
+]
+},
+"11-KT01-P1-01": "LHaO05cu9tQ@28",
+"11-KT01-P1-02": "LHaO05cu9tQ@48",
+"11-KT01-P1-03": "LHaO05cu9tQ@77",
+"11-KT01-P1-04": "LHaO05cu9tQ@107",
+"11-KT01-P1-05": "LHaO05cu9tQ@133",
+"11-KT01-P1-06": "LHaO05cu9tQ@150",
+"11-KT01-P1-07": "LHaO05cu9tQ@165",
+"11-KT01-P1-08": "LHaO05cu9tQ@203",
+"11-KT01-P2-01": "LHaO05cu9tQ@226",
+"11-KT01-P2-01B": "LHaO05cu9tQ@239",
+"11-KT01-P2-01C": "LHaO05cu9tQ@250",
+"11-KT01-P2-01D": "LHaO05cu9tQ@262",
+"11-KT01-P2-02": "LHaO05cu9tQ@279",
+"11-KT01-P2-02B": "LHaO05cu9tQ@288",
+"11-KT01-P2-02C": "LHaO05cu9tQ@298",
+"11-KT01-P2-02D": "LHaO05cu9tQ@310",
+"11-KT01-P3-01": "LHaO05cu9tQ@330",
+"11-KT01-P3-02": "LHaO05cu9tQ@355",
+"11-KT01-P3-03": "LHaO05cu9tQ@377",
+"11-KT01-P3-04": "LHaO05cu9tQ@395",
+"11-KT01-P4-01": "LHaO05cu9tQ@440",
+"11-KT01-P4-01B": "LHaO05cu9tQ@488",
+"11-KT01-P4-01C": "LHaO05cu9tQ@508",
+"11-KT01-P4-02": "LHaO05cu9tQ@532",
+"11-KT01-P4-02B": "LHaO05cu9tQ@555",
 "11-KT03": {
 "ten": "Đề kiểm tra chương 3. Mẫu số liệu ghép nhóm",
 "ds": [
