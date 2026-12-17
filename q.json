@@ -7108,6 +7108,100 @@
 "11-KT03-P4-01C": "Z1AvrssGoWU@476",
 "11-KT03-P4-02": "Z1AvrssGoWU@489",
 "11-KT03-P4-02B": "Z1AvrssGoWU@498",
+"11-KT05": {
+"ten": "Đề kiểm tra chương 5. Giới hạn, hàm số liên tục",
+"ds": [
+[
+"Phần I · Câu 1",
+"11-KT05-P1-01"
+],
+[
+"Phần I · Câu 2",
+"11-KT05-P1-02"
+],
+[
+"Phần I · Câu 3",
+"11-KT05-P1-03"
+],
+[
+"Phần I · Câu 4",
+"11-KT05-P1-04"
+],
+[
+"Phần I · Câu 5",
+"11-KT05-P1-05"
+],
+[
+"Phần I · Câu 6",
+"11-KT05-P1-06"
+],
+[
+"Phần I · Câu 7",
+"11-KT05-P1-07"
+],
+[
+"Phần I · Câu 8",
+"11-KT05-P1-08"
+],
+[
+"Phần II · Câu 1",
+"11-KT05-P2-01"
+],
+[
+"Phần II · Câu 2",
+"11-KT05-P2-02"
+],
+[
+"Phần III · Câu 1",
+"11-KT05-P3-01"
+],
+[
+"Phần III · Câu 2",
+"11-KT05-P3-02"
+],
+[
+"Phần III · Câu 3",
+"11-KT05-P3-03"
+],
+[
+"Phần III · Câu 4",
+"11-KT05-P3-04"
+],
+[
+"Phần IV · Câu 1",
+"11-KT05-P4-01"
+],
+[
+"Phần IV · Câu 2",
+"11-KT05-P4-02"
+]
+]
+},
+"11-KT05-P1-01": "bB1VLtz326s@26",
+"11-KT05-P1-02": "bB1VLtz326s@43",
+"11-KT05-P1-03": "bB1VLtz326s@58",
+"11-KT05-P1-04": "bB1VLtz326s@80",
+"11-KT05-P1-05": "bB1VLtz326s@91",
+"11-KT05-P1-06": "bB1VLtz326s@111",
+"11-KT05-P1-07": "bB1VLtz326s@129",
+"11-KT05-P1-08": "bB1VLtz326s@145",
+"11-KT05-P2-01": "bB1VLtz326s@167",
+"11-KT05-P2-01B": "bB1VLtz326s@185",
+"11-KT05-P2-01C": "bB1VLtz326s@199",
+"11-KT05-P2-01D": "bB1VLtz326s@211",
+"11-KT05-P2-02": "bB1VLtz326s@227",
+"11-KT05-P2-02B": "bB1VLtz326s@250",
+"11-KT05-P2-02C": "bB1VLtz326s@264",
+"11-KT05-P2-02D": "bB1VLtz326s@278",
+"11-KT05-P3-01": "bB1VLtz326s@289",
+"11-KT05-P3-02": "bB1VLtz326s@314",
+"11-KT05-P3-03": "bB1VLtz326s@343",
+"11-KT05-P3-04": "bB1VLtz326s@357",
+"11-KT05-P4-01": "bB1VLtz326s@386",
+"11-KT05-P4-01B": "bB1VLtz326s@435",
+"11-KT05-P4-01C": "bB1VLtz326s@451",
+"11-KT05-P4-02": "bB1VLtz326s@474",
+"11-KT05-P4-02B": "bB1VLtz326s@528",
 "11-KT08": {
 "ten": "Đề kiểm tra chương 8. Các quy tắc tính xác suất",
 "ds": [
