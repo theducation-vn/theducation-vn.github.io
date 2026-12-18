@@ -18396,6 +18396,219 @@
 ]
 ]
 },
+"5-24-01": "SRQPO5vvjGY@33",
+"5-24-01B": "SRQPO5vvjGY@79",
+"5-24-02": "SRQPO5vvjGY@103",
+"5-24-02B": "SRQPO5vvjGY@157",
+"5-24-03": "SRQPO5vvjGY@176",
+"5-24-03B": "SRQPO5vvjGY@217",
+"5-24-04": "SRQPO5vvjGY@242",
+"5-24-04B": "SRQPO5vvjGY@297",
+"5-24-05": "SRQPO5vvjGY@319",
+"5-24-06": "SRQPO5vvjGY@439",
+"5-24-06B": "SRQPO5vvjGY@499",
+"5-24-07": "SRQPO5vvjGY@525",
+"5-24-08": "SRQPO5vvjGY@606",
+"5-24-08B": "SRQPO5vvjGY@648",
+"5-24-08C": "SRQPO5vvjGY@656",
+"5-24-08D": "SRQPO5vvjGY@665",
+"5-24-09": "SRQPO5vvjGY@682",
+"5-24-10": "SRQPO5vvjGY@732",
+"5-24-10B": "SRQPO5vvjGY@762",
+"5-24-10C": "SRQPO5vvjGY@771",
+"5-24-10D": "SRQPO5vvjGY@779",
+"5-24-10E": "SRQPO5vvjGY@785",
+"5-24-10F": "SRQPO5vvjGY@793",
+"5-24-11": "SRQPO5vvjGY@811",
+"5-24-11B": "SRQPO5vvjGY@843",
+"5-24-11C": "SRQPO5vvjGY@853",
+"5-24-11D": "SRQPO5vvjGY@866",
+"5-24-11E": "SRQPO5vvjGY@873",
+"5-24-11F": "SRQPO5vvjGY@883",
+"5-24-12": "SRQPO5vvjGY@904",
+"5-24-12B": "SRQPO5vvjGY@943",
+"5-24-12C": "SRQPO5vvjGY@955",
+"5-24-12D": "SRQPO5vvjGY@965",
+"5-24-12E": "SRQPO5vvjGY@972",
+"5-24-12F": "SRQPO5vvjGY@987",
+"5-24-12G": "SRQPO5vvjGY@1005",
+"5-24-13": "SRQPO5vvjGY@1031",
+"5-24-13B": "SRQPO5vvjGY@1064",
+"5-24-13C": "SRQPO5vvjGY@1074",
+"5-24-14": "SRQPO5vvjGY@1106",
+"5-24-14B": "SRQPO5vvjGY@1134",
+"5-24-14C": "SRQPO5vvjGY@1147",
+"5-24-14D": "SRQPO5vvjGY@1158",
+"5-24-15": "SRQPO5vvjGY@1176",
+"5-24-15B": "SRQPO5vvjGY@1204",
+"5-24-15C": "SRQPO5vvjGY@1218",
+"5-24-15D": "SRQPO5vvjGY@1232",
+"5-24-16": "SRQPO5vvjGY@1252",
+"5-24-17": "SRQPO5vvjGY@1318",
+"5-24-18": "SRQPO5vvjGY@1413",
+"5-24-18B": "SRQPO5vvjGY@1441",
+"5-24-18C": "SRQPO5vvjGY@1449",
+"5-24-18D": "SRQPO5vvjGY@1455",
+"5-24-18E": "SRQPO5vvjGY@1461",
+"5-24-18F": "SRQPO5vvjGY@1470",
+"5-24-18G": "SRQPO5vvjGY@1478",
+"5-24-18H": "SRQPO5vvjGY@1485",
+"5-24-19": "SRQPO5vvjGY@1505",
+"5-24-19B": "SRQPO5vvjGY@1525",
+"5-24-19C": "SRQPO5vvjGY@1543",
+"5-24-19D": "SRQPO5vvjGY@1549",
+"5-24-19E": "SRQPO5vvjGY@1556",
+"5-24-19F": "SRQPO5vvjGY@1563",
+"5-24-19G": "SRQPO5vvjGY@1570",
+"5-24-19H": "SRQPO5vvjGY@1575",
+"5-24-20": "SRQPO5vvjGY@1592",
+"5-24-20B": "SRQPO5vvjGY@1625",
+"5-24-20C": "SRQPO5vvjGY@1640",
+"5-24-20D": "SRQPO5vvjGY@1654",
+"5-24-21": "SRQPO5vvjGY@1680",
+"5-24-21B": "SRQPO5vvjGY@1709",
+"5-24-21C": "SRQPO5vvjGY@1729",
+"5-24-22": "SRQPO5vvjGY@1752",
+"5-24-22B": "SRQPO5vvjGY@1792",
+"5-24-23": "SRQPO5vvjGY@1831",
+"5-24-24": "SRQPO5vvjGY@1905",
+"5-24-24B": "SRQPO5vvjGY@1958",
+"5-24-25": "SRQPO5vvjGY@1978",
+"5-24-26": "SRQPO5vvjGY@2046",
+"5-24-D1": {
+"ten": "Dạng 1. Thể tích của một hình: đếm và so sánh bằng hình lập phương nhỏ",
+"ds": [
+[
+"Bài 1",
+"5-24-01"
+],
+[
+"Bài 2",
+"5-24-02"
+],
+[
+"Bài 3",
+"5-24-03"
+],
+[
+"Bài 4",
+"5-24-04"
+],
+[
+"Bài 5",
+"5-24-05"
+]
+]
+},
+"5-24-D2": {
+"ten": "Dạng 2. Đọc, viết số đo thể tích",
+"ds": [
+[
+"Bài 6",
+"5-24-06"
+],
+[
+"Bài 7",
+"5-24-07"
+],
+[
+"Bài 8",
+"5-24-08"
+],
+[
+"Bài 9",
+"5-24-09"
+]
+]
+},
+"5-24-D3": {
+"ten": "Dạng 3. Đổi đơn vị đo thể tích",
+"ds": [
+[
+"Bài 10",
+"5-24-10"
+],
+[
+"Bài 11",
+"5-24-11"
+],
+[
+"Bài 12",
+"5-24-12"
+],
+[
+"Bài 13",
+"5-24-13"
+]
+]
+},
+"5-24-D4": {
+"ten": "Dạng 4. So sánh số đo thể tích",
+"ds": [
+[
+"Bài 14",
+"5-24-14"
+],
+[
+"Bài 15",
+"5-24-15"
+],
+[
+"Bài 16",
+"5-24-16"
+],
+[
+"Bài 17",
+"5-24-17"
+]
+]
+},
+"5-24-D5": {
+"ten": "Dạng 5. Tính với số đo thể tích",
+"ds": [
+[
+"Bài 18",
+"5-24-18"
+],
+[
+"Bài 19",
+"5-24-19"
+],
+[
+"Bài 20",
+"5-24-20"
+],
+[
+"Bài 21",
+"5-24-21"
+],
+[
+"Bài 22",
+"5-24-22"
+]
+]
+},
+"5-24-D6": {
+"ten": "Dạng 6. Bài toán thực tế về thể tích",
+"ds": [
+[
+"Bài 23",
+"5-24-23"
+],
+[
+"Bài 24",
+"5-24-24"
+],
+[
+"Bài 25",
+"5-24-25"
+],
+[
+"Bài 26",
+"5-24-26"
+]
+]
+},
 "5-D01": {
 "ten": "Đề kiểm tra tổng ôn kiến thức Toán lớp 4",
 "ds": [
