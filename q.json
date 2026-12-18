@@ -30507,6 +30507,205 @@
 ]
 ]
 },
+"7-17-01": "qTzNLjvymTU@41",
+"7-17-01B": "qTzNLjvymTU@75",
+"7-17-01C": "qTzNLjvymTU@87",
+"7-17-01D": "qTzNLjvymTU@100",
+"7-17-02": "qTzNLjvymTU@114",
+"7-17-02B": "qTzNLjvymTU@151",
+"7-17-02C": "qTzNLjvymTU@164",
+"7-17-02D": "qTzNLjvymTU@178",
+"7-17-03": "qTzNLjvymTU@193",
+"7-17-03B": "qTzNLjvymTU@249",
+"7-17-03C": "qTzNLjvymTU@275",
+"7-17-04": "qTzNLjvymTU@301",
+"7-17-05": "qTzNLjvymTU@370",
+"7-17-05B": "qTzNLjvymTU@408",
+"7-17-06": "qTzNLjvymTU@444",
+"7-17-06B": "qTzNLjvymTU@490",
+"7-17-06C": "qTzNLjvymTU@497",
+"7-17-07": "qTzNLjvymTU@520",
+"7-17-07B": "qTzNLjvymTU@567",
+"7-17-07C": "qTzNLjvymTU@572",
+"7-17-08": "qTzNLjvymTU@590",
+"7-17-08B": "qTzNLjvymTU@646",
+"7-17-08C": "qTzNLjvymTU@672",
+"7-17-09": "qTzNLjvymTU@722",
+"7-17-09B": "qTzNLjvymTU@768",
+"7-17-09C": "qTzNLjvymTU@793",
+"7-17-10": "qTzNLjvymTU@842",
+"7-17-10B": "qTzNLjvymTU@889",
+"7-17-11": "qTzNLjvymTU@938",
+"7-17-11B": "qTzNLjvymTU@985",
+"7-17-12": "qTzNLjvymTU@1033",
+"7-17-12B": "qTzNLjvymTU@1089",
+"7-17-13": "qTzNLjvymTU@1110",
+"7-17-13B": "qTzNLjvymTU@1190",
+"7-17-14": "qTzNLjvymTU@1211",
+"7-17-14B": "qTzNLjvymTU@1247",
+"7-17-15": "qTzNLjvymTU@1271",
+"7-17-15B": "qTzNLjvymTU@1303",
+"7-17-16": "qTzNLjvymTU@1336",
+"7-17-16B": "qTzNLjvymTU@1371",
+"7-17-17": "qTzNLjvymTU@1409",
+"7-17-17B": "qTzNLjvymTU@1458",
+"7-17-17C": "qTzNLjvymTU@1463",
+"7-17-17D": "qTzNLjvymTU@1482",
+"7-17-18": "qTzNLjvymTU@1523",
+"7-17-18B": "qTzNLjvymTU@1575",
+"7-17-18C": "qTzNLjvymTU@1604",
+"7-17-19": "qTzNLjvymTU@1647",
+"7-17-19B": "qTzNLjvymTU@1699",
+"7-17-19C": "qTzNLjvymTU@1720",
+"7-17-20": "qTzNLjvymTU@1792",
+"7-17-20B": "qTzNLjvymTU@1845",
+"7-17-20C": "qTzNLjvymTU@1902",
+"7-17-21": "qTzNLjvymTU@1973",
+"7-17-21B": "qTzNLjvymTU@2037",
+"7-17-21C": "qTzNLjvymTU@2077",
+"7-17-22": "qTzNLjvymTU@2161",
+"7-17-22B": "qTzNLjvymTU@2214",
+"7-17-22C": "qTzNLjvymTU@2256",
+"7-17-23": "qTzNLjvymTU@2307",
+"7-17-23B": "qTzNLjvymTU@2376",
+"7-17-23C": "qTzNLjvymTU@2426",
+"7-17-24": "qTzNLjvymTU@2477",
+"7-17-25": "qTzNLjvymTU@2579",
+"7-17-26": "qTzNLjvymTU@2690",
+"7-17-27": "qTzNLjvymTU@2775",
+"7-17-D1": {
+"ten": "Dạng 1. Nhận biết, bổ sung điều kiện và vẽ tam giác theo c.g.c, g.c.g",
+"ds": [
+[
+"Bài 1",
+"7-17-01"
+],
+[
+"Bài 2",
+"7-17-02"
+],
+[
+"Bài 3",
+"7-17-03"
+],
+[
+"Bài 4",
+"7-17-04"
+],
+[
+"Bài 5",
+"7-17-05"
+]
+]
+},
+"7-17-D2": {
+"ten": "Dạng 2. Chứng minh hai tam giác bằng nhau theo trường hợp c.g.c",
+"ds": [
+[
+"Bài 6",
+"7-17-06"
+],
+[
+"Bài 7",
+"7-17-07"
+],
+[
+"Bài 8",
+"7-17-08"
+],
+[
+"Bài 9",
+"7-17-09"
+],
+[
+"Bài 10",
+"7-17-10"
+],
+[
+"Bài 11",
+"7-17-11"
+]
+]
+},
+"7-17-D3": {
+"ten": "Dạng 3. Chứng minh hai tam giác bằng nhau theo trường hợp g.c.g",
+"ds": [
+[
+"Bài 12",
+"7-17-12"
+],
+[
+"Bài 13",
+"7-17-13"
+],
+[
+"Bài 14",
+"7-17-14"
+],
+[
+"Bài 15",
+"7-17-15"
+],
+[
+"Bài 16",
+"7-17-16"
+]
+]
+},
+"7-17-D4": {
+"ten": "Dạng 4. Kết hợp các trường hợp bằng nhau, chứng minh song song, vuông góc, thẳng hàng",
+"ds": [
+[
+"Bài 17",
+"7-17-17"
+],
+[
+"Bài 18",
+"7-17-18"
+],
+[
+"Bài 19",
+"7-17-19"
+],
+[
+"Bài 20",
+"7-17-20"
+],
+[
+"Bài 21",
+"7-17-21"
+],
+[
+"Bài 22",
+"7-17-22"
+],
+[
+"Bài 23",
+"7-17-23"
+]
+]
+},
+"7-17-D5": {
+"ten": "Dạng 5. Bài toán thực tế",
+"ds": [
+[
+"Bài 24",
+"7-17-24"
+],
+[
+"Bài 25",
+"7-17-25"
+],
+[
+"Bài 26",
+"7-17-26"
+],
+[
+"Bài 27",
+"7-17-27"
+]
+]
+},
 "7-22-01": "jbV_eBl2xfI@33",
 "7-22-01B": "jbV_eBl2xfI@124",
 "7-22-02": "jbV_eBl2xfI@159",
