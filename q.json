@@ -31791,6 +31791,167 @@
 ]
 ]
 },
+"7-20-01": "lpXqxGrfHHY@30",
+"7-20-01B": "lpXqxGrfHHY@49",
+"7-20-01C": "lpXqxGrfHHY@55",
+"7-20-01D": "lpXqxGrfHHY@61",
+"7-20-02": "lpXqxGrfHHY@75",
+"7-20-02B": "lpXqxGrfHHY@109",
+"7-20-02C": "lpXqxGrfHHY@116",
+"7-20-02D": "lpXqxGrfHHY@127",
+"7-20-03": "lpXqxGrfHHY@144",
+"7-20-03B": "lpXqxGrfHHY@188",
+"7-20-04": "lpXqxGrfHHY@208",
+"7-20-04B": "lpXqxGrfHHY@270",
+"7-20-04C": "lpXqxGrfHHY@283",
+"7-20-05": "lpXqxGrfHHY@297",
+"7-20-05B": "lpXqxGrfHHY@348",
+"7-20-06": "lpXqxGrfHHY@370",
+"7-20-06B": "lpXqxGrfHHY@404",
+"7-20-06C": "lpXqxGrfHHY@415",
+"7-20-06D": "lpXqxGrfHHY@426",
+"7-20-07": "lpXqxGrfHHY@437",
+"7-20-07B": "lpXqxGrfHHY@474",
+"7-20-07C": "lpXqxGrfHHY@483",
+"7-20-08": "lpXqxGrfHHY@496",
+"7-20-08B": "lpXqxGrfHHY@541",
+"7-20-08C": "lpXqxGrfHHY@550",
+"7-20-09": "lpXqxGrfHHY@569",
+"7-20-09B": "lpXqxGrfHHY@617",
+"7-20-09C": "lpXqxGrfHHY@662",
+"7-20-10": "lpXqxGrfHHY@676",
+"7-20-10B": "lpXqxGrfHHY@724",
+"7-20-10C": "lpXqxGrfHHY@730",
+"7-20-11": "lpXqxGrfHHY@784",
+"7-20-11B": "lpXqxGrfHHY@833",
+"7-20-11C": "lpXqxGrfHHY@846",
+"7-20-12": "lpXqxGrfHHY@887",
+"7-20-12B": "lpXqxGrfHHY@929",
+"7-20-12C": "lpXqxGrfHHY@942",
+"7-20-13": "lpXqxGrfHHY@951",
+"7-20-13B": "lpXqxGrfHHY@985",
+"7-20-14": "lpXqxGrfHHY@1023",
+"7-20-14B": "lpXqxGrfHHY@1097",
+"7-20-14C": "lpXqxGrfHHY@1113",
+"7-20-15": "lpXqxGrfHHY@1129",
+"7-20-15B": "lpXqxGrfHHY@1173",
+"7-20-15C": "lpXqxGrfHHY@1208",
+"7-20-15D": "lpXqxGrfHHY@1237",
+"7-20-16": "lpXqxGrfHHY@1287",
+"7-20-16B": "lpXqxGrfHHY@1322",
+"7-20-16C": "lpXqxGrfHHY@1335",
+"7-20-16D": "lpXqxGrfHHY@1347",
+"7-20-17": "lpXqxGrfHHY@1362",
+"7-20-17B": "lpXqxGrfHHY@1426",
+"7-20-18": "lpXqxGrfHHY@1444",
+"7-20-18B": "lpXqxGrfHHY@1499",
+"7-20-18C": "lpXqxGrfHHY@1538",
+"7-20-19": "lpXqxGrfHHY@1558",
+"7-20-19B": "lpXqxGrfHHY@1626",
+"7-20-19C": "lpXqxGrfHHY@1649",
+"7-20-20": "lpXqxGrfHHY@1679",
+"7-20-20B": "lpXqxGrfHHY@1777",
+"7-20-20C": "lpXqxGrfHHY@1790",
+"7-20-D1": {
+"ten": "Dạng 1. Nhận biết và phân loại dữ liệu",
+"ds": [
+[
+"Bài 1",
+"7-20-01"
+],
+[
+"Bài 2",
+"7-20-02"
+],
+[
+"Bài 3",
+"7-20-03"
+],
+[
+"Bài 4",
+"7-20-04"
+],
+[
+"Bài 5",
+"7-20-05"
+]
+]
+},
+"7-20-D2": {
+"ten": "Dạng 2. Chọn cách thu thập dữ liệu, đặt câu hỏi và lập phiếu hỏi",
+"ds": [
+[
+"Bài 6",
+"7-20-06"
+],
+[
+"Bài 7",
+"7-20-07"
+],
+[
+"Bài 8",
+"7-20-08"
+],
+[
+"Bài 9",
+"7-20-09"
+],
+[
+"Bài 10",
+"7-20-10"
+]
+]
+},
+"7-20-D3": {
+"ten": "Dạng 3. Lập bảng thống kê và phát hiện dữ liệu không hợp lí",
+"ds": [
+[
+"Bài 11",
+"7-20-11"
+],
+[
+"Bài 12",
+"7-20-12"
+],
+[
+"Bài 13",
+"7-20-13"
+],
+[
+"Bài 14",
+"7-20-14"
+],
+[
+"Bài 15",
+"7-20-15"
+]
+]
+},
+"7-20-D4": {
+"ten": "Dạng 4. Tính đại diện của dữ liệu",
+"ds": [
+[
+"Bài 16",
+"7-20-16"
+],
+[
+"Bài 17",
+"7-20-17"
+],
+[
+"Bài 18",
+"7-20-18"
+],
+[
+"Bài 19",
+"7-20-19"
+],
+[
+"Bài 20",
+"7-20-20"
+]
+]
+},
 "7-21-01": "3mIGFFVLVbQ@31",
 "7-21-01B": "3mIGFFVLVbQ@70",
 "7-21-01C": "3mIGFFVLVbQ@85",
