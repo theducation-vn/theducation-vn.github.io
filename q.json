@@ -31326,6 +31326,223 @@
 ]
 ]
 },
+"7-21-01": "3mIGFFVLVbQ@31",
+"7-21-01B": "3mIGFFVLVbQ@70",
+"7-21-01C": "3mIGFFVLVbQ@85",
+"7-21-01D": "3mIGFFVLVbQ@100",
+"7-21-02": "3mIGFFVLVbQ@110",
+"7-21-02B": "3mIGFFVLVbQ@149",
+"7-21-02C": "3mIGFFVLVbQ@166",
+"7-21-03": "3mIGFFVLVbQ@182",
+"7-21-04": "3mIGFFVLVbQ@268",
+"7-21-04B": "3mIGFFVLVbQ@305",
+"7-21-05": "3mIGFFVLVbQ@361",
+"7-21-06": "3mIGFFVLVbQ@417",
+"7-21-06B": "3mIGFFVLVbQ@466",
+"7-21-07": "3mIGFFVLVbQ@500",
+"7-21-07B": "3mIGFFVLVbQ@570",
+"7-21-07C": "3mIGFFVLVbQ@599",
+"7-21-08": "3mIGFFVLVbQ@609",
+"7-21-08B": "3mIGFFVLVbQ@670",
+"7-21-09": "3mIGFFVLVbQ@699",
+"7-21-09B": "3mIGFFVLVbQ@763",
+"7-21-09C": "3mIGFFVLVbQ@799",
+"7-21-10": "3mIGFFVLVbQ@841",
+"7-21-10B": "3mIGFFVLVbQ@889",
+"7-21-11": "3mIGFFVLVbQ@908",
+"7-21-11B": "3mIGFFVLVbQ@972",
+"7-21-11C": "3mIGFFVLVbQ@1002",
+"7-21-12": "3mIGFFVLVbQ@1028",
+"7-21-12B": "3mIGFFVLVbQ@1077",
+"7-21-13": "3mIGFFVLVbQ@1122",
+"7-21-13B": "3mIGFFVLVbQ@1217",
+"7-21-13C": "3mIGFFVLVbQ@1225",
+"7-21-14": "3mIGFFVLVbQ@1249",
+"7-21-14B": "3mIGFFVLVbQ@1280",
+"7-21-14C": "3mIGFFVLVbQ@1295",
+"7-21-14D": "3mIGFFVLVbQ@1306",
+"7-21-15": "3mIGFFVLVbQ@1326",
+"7-21-15B": "3mIGFFVLVbQ@1362",
+"7-21-15C": "3mIGFFVLVbQ@1407",
+"7-21-16": "3mIGFFVLVbQ@1423",
+"7-21-16B": "3mIGFFVLVbQ@1478",
+"7-21-16C": "3mIGFFVLVbQ@1491",
+"7-21-17": "3mIGFFVLVbQ@1511",
+"7-21-17B": "3mIGFFVLVbQ@1566",
+"7-21-17C": "3mIGFFVLVbQ@1587",
+"7-21-18": "3mIGFFVLVbQ@1631",
+"7-21-18B": "3mIGFFVLVbQ@1669",
+"7-21-19": "3mIGFFVLVbQ@1696",
+"7-21-19B": "3mIGFFVLVbQ@1732",
+"7-21-19C": "3mIGFFVLVbQ@1747",
+"7-21-20": "3mIGFFVLVbQ@1779",
+"7-21-20B": "3mIGFFVLVbQ@1824",
+"7-21-20C": "3mIGFFVLVbQ@1836",
+"7-21-20D": "3mIGFFVLVbQ@1860",
+"7-21-21": "3mIGFFVLVbQ@1873",
+"7-21-21B": "3mIGFFVLVbQ@1922",
+"7-21-21C": "3mIGFFVLVbQ@1932",
+"7-21-22": "3mIGFFVLVbQ@1953",
+"7-21-22B": "3mIGFFVLVbQ@2008",
+"7-21-22C": "3mIGFFVLVbQ@2020",
+"7-21-23": "3mIGFFVLVbQ@2046",
+"7-21-23B": "3mIGFFVLVbQ@2069",
+"7-21-23C": "3mIGFFVLVbQ@2076",
+"7-21-23D": "3mIGFFVLVbQ@2083",
+"7-21-24": "3mIGFFVLVbQ@2098",
+"7-21-24B": "3mIGFFVLVbQ@2131",
+"7-21-24C": "3mIGFFVLVbQ@2157",
+"7-21-24D": "3mIGFFVLVbQ@2181",
+"7-21-25": "3mIGFFVLVbQ@2201",
+"7-21-25B": "3mIGFFVLVbQ@2235",
+"7-21-25C": "3mIGFFVLVbQ@2243",
+"7-21-25D": "3mIGFFVLVbQ@2250",
+"7-21-26": "3mIGFFVLVbQ@2273",
+"7-21-26B": "3mIGFFVLVbQ@2311",
+"7-21-26C": "3mIGFFVLVbQ@2326",
+"7-21-26D": "3mIGFFVLVbQ@2339",
+"7-21-27": "3mIGFFVLVbQ@2363",
+"7-21-27B": "3mIGFFVLVbQ@2401",
+"7-21-27C": "3mIGFFVLVbQ@2438",
+"7-21-27D": "3mIGFFVLVbQ@2457",
+"7-21-D1": {
+"ten": "Dạng 1. Đọc biểu đồ hình quạt tròn",
+"ds": [
+[
+"Bài 1",
+"7-21-01"
+],
+[
+"Bài 2",
+"7-21-02"
+],
+[
+"Bài 3",
+"7-21-03"
+],
+[
+"Bài 4",
+"7-21-04"
+]
+]
+},
+"7-21-D2": {
+"ten": "Dạng 2. Biểu diễn dữ liệu vào biểu đồ hình quạt tròn",
+"ds": [
+[
+"Bài 5",
+"7-21-05"
+],
+[
+"Bài 6",
+"7-21-06"
+],
+[
+"Bài 7",
+"7-21-07"
+],
+[
+"Bài 8",
+"7-21-08"
+],
+[
+"Bài 9",
+"7-21-09"
+]
+]
+},
+"7-21-D3": {
+"ten": "Dạng 3. Tính toán và giải quyết vấn đề từ biểu đồ hình quạt tròn",
+"ds": [
+[
+"Bài 10",
+"7-21-10"
+],
+[
+"Bài 11",
+"7-21-11"
+],
+[
+"Bài 12",
+"7-21-12"
+],
+[
+"Bài 13",
+"7-21-13"
+]
+]
+},
+"7-21-D4": {
+"ten": "Dạng 4. Đọc và nhận xét biểu đồ đoạn thẳng",
+"ds": [
+[
+"Bài 14",
+"7-21-14"
+],
+[
+"Bài 15",
+"7-21-15"
+],
+[
+"Bài 16",
+"7-21-16"
+],
+[
+"Bài 17",
+"7-21-17"
+]
+]
+},
+"7-21-D5": {
+"ten": "Dạng 5. Vẽ biểu đồ đoạn thẳng",
+"ds": [
+[
+"Bài 18",
+"7-21-18"
+],
+[
+"Bài 19",
+"7-21-19"
+],
+[
+"Bài 20",
+"7-21-20"
+],
+[
+"Bài 21",
+"7-21-21"
+],
+[
+"Bài 22",
+"7-21-22"
+]
+]
+},
+"7-21-D6": {
+"ten": "Dạng 6. Chọn biểu đồ, phân tích xu hướng và dự đoán (ôn tập chương V)",
+"ds": [
+[
+"Bài 23",
+"7-21-23"
+],
+[
+"Bài 24",
+"7-21-24"
+],
+[
+"Bài 25",
+"7-21-25"
+],
+[
+"Bài 26",
+"7-21-26"
+],
+[
+"Bài 27",
+"7-21-27"
+]
+]
+},
 "7-22-01": "jbV_eBl2xfI@33",
 "7-22-01B": "jbV_eBl2xfI@124",
 "7-22-02": "jbV_eBl2xfI@159",
