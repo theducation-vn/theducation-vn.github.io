@@ -33686,6 +33686,211 @@
 ]
 ]
 },
+"7-30-01": "hIHvTZhfNrE@30",
+"7-30-01B": "hIHvTZhfNrE@74",
+"7-30-01C": "hIHvTZhfNrE@82",
+"7-30-01D": "hIHvTZhfNrE@91",
+"7-30-01E": "hIHvTZhfNrE@102",
+"7-30-01G": "hIHvTZhfNrE@112",
+"7-30-02": "hIHvTZhfNrE@142",
+"7-30-02B": "hIHvTZhfNrE@189",
+"7-30-02C": "hIHvTZhfNrE@204",
+"7-30-02D": "hIHvTZhfNrE@221",
+"7-30-03": "hIHvTZhfNrE@247",
+"7-30-03B": "hIHvTZhfNrE@292",
+"7-30-03C": "hIHvTZhfNrE@306",
+"7-30-04": "hIHvTZhfNrE@344",
+"7-30-05": "hIHvTZhfNrE@445",
+"7-30-05B": "hIHvTZhfNrE@496",
+"7-30-05C": "hIHvTZhfNrE@515",
+"7-30-06": "hIHvTZhfNrE@553",
+"7-30-06B": "hIHvTZhfNrE@612",
+"7-30-07": "hIHvTZhfNrE@648",
+"7-30-07B": "hIHvTZhfNrE@706",
+"7-30-08": "hIHvTZhfNrE@752",
+"7-30-08B": "hIHvTZhfNrE@827",
+"7-30-09": "hIHvTZhfNrE@857",
+"7-30-09B": "hIHvTZhfNrE@911",
+"7-30-10": "hIHvTZhfNrE@974",
+"7-30-11": "hIHvTZhfNrE@1093",
+"7-30-11B": "hIHvTZhfNrE@1196",
+"7-30-12": "hIHvTZhfNrE@1301",
+"7-30-12B": "hIHvTZhfNrE@1404",
+"7-30-13": "hIHvTZhfNrE@1522",
+"7-30-13B": "hIHvTZhfNrE@1627",
+"7-30-14": "hIHvTZhfNrE@1714",
+"7-30-14B": "hIHvTZhfNrE@1880",
+"7-30-15": "hIHvTZhfNrE@2040",
+"7-30-15B": "hIHvTZhfNrE@2171",
+"7-30-16": "hIHvTZhfNrE@2269",
+"7-30-17": "hIHvTZhfNrE@2504",
+"7-30-18": "hIHvTZhfNrE@2779",
+"7-30-18B": "hIHvTZhfNrE@2902",
+"7-30-19": "hIHvTZhfNrE@3019",
+"7-30-19B": "hIHvTZhfNrE@3180",
+"7-30-20": "hIHvTZhfNrE@3301",
+"7-30-20B": "hIHvTZhfNrE@3425",
+"7-30-21": "hIHvTZhfNrE@3482",
+"7-30-22": "hIHvTZhfNrE@3666",
+"7-30-22B": "hIHvTZhfNrE@3806",
+"7-30-22C": "hIHvTZhfNrE@3884",
+"7-30-23": "hIHvTZhfNrE@4003",
+"7-30-23B": "hIHvTZhfNrE@4110",
+"7-30-23C": "hIHvTZhfNrE@4193",
+"7-30-24": "hIHvTZhfNrE@4308",
+"7-30-24B": "hIHvTZhfNrE@4447",
+"7-30-24C": "hIHvTZhfNrE@4572",
+"7-30-25": "hIHvTZhfNrE@4778",
+"7-30-26": "hIHvTZhfNrE@4940",
+"7-30-27": "hIHvTZhfNrE@5006",
+"7-30-28": "hIHvTZhfNrE@5120",
+"7-30-29": "hIHvTZhfNrE@5246",
+"7-30-D1": {
+"ten": "Dạng 1. Chia đơn thức cho đơn thức",
+"ds": [
+[
+"Bài 1",
+"7-30-01"
+],
+[
+"Bài 2",
+"7-30-02"
+],
+[
+"Bài 3",
+"7-30-03"
+],
+[
+"Bài 4",
+"7-30-04"
+]
+]
+},
+"7-30-D2": {
+"ten": "Dạng 2. Chia đa thức cho đơn thức",
+"ds": [
+[
+"Bài 5",
+"7-30-05"
+],
+[
+"Bài 6",
+"7-30-06"
+],
+[
+"Bài 7",
+"7-30-07"
+],
+[
+"Bài 8",
+"7-30-08"
+],
+[
+"Bài 9",
+"7-30-09"
+],
+[
+"Bài 10",
+"7-30-10"
+]
+]
+},
+"7-30-D3": {
+"ten": "Dạng 3. Đặt tính chia đa thức cho đa thức: phép chia hết",
+"ds": [
+[
+"Bài 11",
+"7-30-11"
+],
+[
+"Bài 12",
+"7-30-12"
+],
+[
+"Bài 13",
+"7-30-13"
+],
+[
+"Bài 14",
+"7-30-14"
+],
+[
+"Bài 15",
+"7-30-15"
+],
+[
+"Bài 16",
+"7-30-16"
+],
+[
+"Bài 17",
+"7-30-17"
+]
+]
+},
+"7-30-D4": {
+"ten": "Dạng 4. Đặt tính chia đa thức cho đa thức: phép chia có dư",
+"ds": [
+[
+"Bài 18",
+"7-30-18"
+],
+[
+"Bài 19",
+"7-30-19"
+],
+[
+"Bài 20",
+"7-30-20"
+],
+[
+"Bài 21",
+"7-30-21"
+]
+]
+},
+"7-30-D5": {
+"ten": "Dạng 5. Tìm hệ số chưa biết để phép chia là phép chia hết",
+"ds": [
+[
+"Bài 22",
+"7-30-22"
+],
+[
+"Bài 23",
+"7-30-23"
+],
+[
+"Bài 24",
+"7-30-24"
+],
+[
+"Bài 25",
+"7-30-25"
+]
+]
+},
+"7-30-D6": {
+"ten": "Dạng 6. Tìm số nguyên x để giá trị của đa thức này chia hết cho giá trị của đa thức kia",
+"ds": [
+[
+"Bài 26",
+"7-30-26"
+],
+[
+"Bài 27",
+"7-30-27"
+],
+[
+"Bài 28",
+"7-30-28"
+],
+[
+"Bài 29",
+"7-30-29"
+]
+]
+},
 "7-31-01": "d-scaMWak1Y@33",
 "7-31-01B": "d-scaMWak1Y@60",
 "7-31-01C": "d-scaMWak1Y@70",
