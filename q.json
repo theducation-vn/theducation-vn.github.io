@@ -30228,6 +30228,158 @@
 ]
 ]
 },
+"7-15-01": "VhjUeRLbhEg@33",
+"7-15-01B": "VhjUeRLbhEg@73",
+"7-15-01C": "VhjUeRLbhEg@84",
+"7-15-02": "VhjUeRLbhEg@110",
+"7-15-02B": "VhjUeRLbhEg@155",
+"7-15-03": "VhjUeRLbhEg@191",
+"7-15-03B": "VhjUeRLbhEg@232",
+"7-15-04": "VhjUeRLbhEg@265",
+"7-15-05": "VhjUeRLbhEg@383",
+"7-15-05B": "VhjUeRLbhEg@437",
+"7-15-06": "VhjUeRLbhEg@465",
+"7-15-06B": "VhjUeRLbhEg@529",
+"7-15-07": "VhjUeRLbhEg@571",
+"7-15-07B": "VhjUeRLbhEg@638",
+"7-15-08": "VhjUeRLbhEg@688",
+"7-15-08B": "VhjUeRLbhEg@753",
+"7-15-09": "VhjUeRLbhEg@829",
+"7-15-09B": "VhjUeRLbhEg@860",
+"7-15-10": "VhjUeRLbhEg@889",
+"7-15-10B": "VhjUeRLbhEg@931",
+"7-15-11": "VhjUeRLbhEg@999",
+"7-15-11B": "VhjUeRLbhEg@1045",
+"7-15-12": "VhjUeRLbhEg@1102",
+"7-15-12B": "VhjUeRLbhEg@1161",
+"7-15-13": "VhjUeRLbhEg@1195",
+"7-15-14": "VhjUeRLbhEg@1288",
+"7-15-14B": "VhjUeRLbhEg@1354",
+"7-15-15": "VhjUeRLbhEg@1456",
+"7-15-15B": "VhjUeRLbhEg@1491",
+"7-15-15C": "VhjUeRLbhEg@1509",
+"7-15-16": "VhjUeRLbhEg@1535",
+"7-15-17": "VhjUeRLbhEg@1612",
+"7-15-18": "VhjUeRLbhEg@1675",
+"7-15-19": "VhjUeRLbhEg@1764",
+"7-15-20": "VhjUeRLbhEg@1841",
+"7-15-21": "VhjUeRLbhEg@1926",
+"7-15-21B": "VhjUeRLbhEg@2018",
+"7-15-22": "VhjUeRLbhEg@2068",
+"7-15-22B": "VhjUeRLbhEg@2145",
+"7-15-D1": {
+"ten": "Dạng 1. Tính góc nhờ định lí tổng ba góc của một tam giác",
+"ds": [
+[
+"Bài 1",
+"7-15-01"
+],
+[
+"Bài 2",
+"7-15-02"
+],
+[
+"Bài 3",
+"7-15-03"
+],
+[
+"Bài 4",
+"7-15-04"
+]
+]
+},
+"7-15-D2": {
+"ten": "Dạng 2. Tính góc nhờ tính chất góc ngoài của tam giác",
+"ds": [
+[
+"Bài 5",
+"7-15-05"
+],
+[
+"Bài 6",
+"7-15-06"
+],
+[
+"Bài 7",
+"7-15-07"
+],
+[
+"Bài 8",
+"7-15-08"
+],
+[
+"Bài 9",
+"7-15-09"
+],
+[
+"Bài 10",
+"7-15-10"
+]
+]
+},
+"7-15-D3": {
+"ten": "Dạng 3. Kết hợp với hai đường thẳng song song, tia phân giác",
+"ds": [
+[
+"Bài 11",
+"7-15-11"
+],
+[
+"Bài 12",
+"7-15-12"
+],
+[
+"Bài 13",
+"7-15-13"
+],
+[
+"Bài 14",
+"7-15-14"
+]
+]
+},
+"7-15-D4": {
+"ten": "Dạng 4. Tìm các góc khi biết quan hệ giữa chúng, nhận dạng tam giác",
+"ds": [
+[
+"Bài 15",
+"7-15-15"
+],
+[
+"Bài 16",
+"7-15-16"
+],
+[
+"Bài 17",
+"7-15-17"
+],
+[
+"Bài 18",
+"7-15-18"
+]
+]
+},
+"7-15-D5": {
+"ten": "Dạng 5. Chứng minh các hệ thức về góc trong tam giác",
+"ds": [
+[
+"Bài 19",
+"7-15-19"
+],
+[
+"Bài 20",
+"7-15-20"
+],
+[
+"Bài 21",
+"7-15-21"
+],
+[
+"Bài 22",
+"7-15-22"
+]
+]
+},
 "7-22-01": "jbV_eBl2xfI@33",
 "7-22-01B": "jbV_eBl2xfI@124",
 "7-22-02": "jbV_eBl2xfI@159",
