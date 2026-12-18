@@ -30971,6 +30971,171 @@
 ]
 ]
 },
+"7-18-01": "GvNziMbMSrg@34",
+"7-18-01B": "GvNziMbMSrg@77",
+"7-18-02": "GvNziMbMSrg@97",
+"7-18-02B": "GvNziMbMSrg@138",
+"7-18-03": "GvNziMbMSrg@157",
+"7-18-03B": "GvNziMbMSrg@201",
+"7-18-03C": "GvNziMbMSrg@214",
+"7-18-04": "GvNziMbMSrg@261",
+"7-18-04B": "GvNziMbMSrg@319",
+"7-18-04C": "GvNziMbMSrg@339",
+"7-18-05": "GvNziMbMSrg@364",
+"7-18-05B": "GvNziMbMSrg@408",
+"7-18-05C": "GvNziMbMSrg@431",
+"7-18-05D": "GvNziMbMSrg@459",
+"7-18-06": "GvNziMbMSrg@481",
+"7-18-06B": "GvNziMbMSrg@523",
+"7-18-07": "GvNziMbMSrg@547",
+"7-18-08": "GvNziMbMSrg@631",
+"7-18-09": "GvNziMbMSrg@717",
+"7-18-09B": "GvNziMbMSrg@765",
+"7-18-10": "GvNziMbMSrg@788",
+"7-18-10B": "GvNziMbMSrg@836",
+"7-18-10C": "GvNziMbMSrg@894",
+"7-18-11": "GvNziMbMSrg@918",
+"7-18-11B": "GvNziMbMSrg@975",
+"7-18-11C": "GvNziMbMSrg@1004",
+"7-18-12": "GvNziMbMSrg@1077",
+"7-18-12B": "GvNziMbMSrg@1153",
+"7-18-12C": "GvNziMbMSrg@1188",
+"7-18-13": "GvNziMbMSrg@1237",
+"7-18-13B": "GvNziMbMSrg@1299",
+"7-18-13C": "GvNziMbMSrg@1323",
+"7-18-14": "GvNziMbMSrg@1348",
+"7-18-14B": "GvNziMbMSrg@1414",
+"7-18-15": "GvNziMbMSrg@1527",
+"7-18-15B": "GvNziMbMSrg@1589",
+"7-18-15C": "GvNziMbMSrg@1614",
+"7-18-15D": "GvNziMbMSrg@1636",
+"7-18-16": "GvNziMbMSrg@1679",
+"7-18-16B": "GvNziMbMSrg@1737",
+"7-18-16C": "GvNziMbMSrg@1758",
+"7-18-16D": "GvNziMbMSrg@1785",
+"7-18-17": "GvNziMbMSrg@1833",
+"7-18-17B": "GvNziMbMSrg@1975",
+"7-18-18": "GvNziMbMSrg@2022",
+"7-18-18B": "GvNziMbMSrg@2081",
+"7-18-18C": "GvNziMbMSrg@2101",
+"7-18-18D": "GvNziMbMSrg@2164",
+"7-18-19": "GvNziMbMSrg@2225",
+"7-18-20": "GvNziMbMSrg@2323",
+"7-18-21": "GvNziMbMSrg@2435",
+"7-18-22": "GvNziMbMSrg@2526",
+"7-18-D1": {
+"ten": "Dạng 1. Nhận biết hai tam giác vuông bằng nhau, bổ sung điều kiện",
+"ds": [
+[
+"Bài 1",
+"7-18-01"
+],
+[
+"Bài 2",
+"7-18-02"
+],
+[
+"Bài 3",
+"7-18-03"
+],
+[
+"Bài 4",
+"7-18-04"
+]
+]
+},
+"7-18-D2": {
+"ten": "Dạng 2. Chứng minh hai tam giác vuông bằng nhau",
+"ds": [
+[
+"Bài 5",
+"7-18-05"
+],
+[
+"Bài 6",
+"7-18-06"
+],
+[
+"Bài 7",
+"7-18-07"
+],
+[
+"Bài 8",
+"7-18-08"
+]
+]
+},
+"7-18-D3": {
+"ten": "Dạng 3. Chứng minh hai đoạn thẳng, hai góc bằng nhau, hai đường thẳng vuông góc, tính toán",
+"ds": [
+[
+"Bài 9",
+"7-18-09"
+],
+[
+"Bài 10",
+"7-18-10"
+],
+[
+"Bài 11",
+"7-18-11"
+],
+[
+"Bài 12",
+"7-18-12"
+],
+[
+"Bài 13",
+"7-18-13"
+],
+[
+"Bài 14",
+"7-18-14"
+]
+]
+},
+"7-18-D4": {
+"ten": "Dạng 4. Chứng minh tia phân giác, trung điểm, ba điểm thẳng hàng",
+"ds": [
+[
+"Bài 15",
+"7-18-15"
+],
+[
+"Bài 16",
+"7-18-16"
+],
+[
+"Bài 17",
+"7-18-17"
+],
+[
+"Bài 18",
+"7-18-18"
+]
+]
+},
+"7-18-D5": {
+"ten": "Dạng 5. Bài toán thực tế",
+"ds": [
+[
+"Bài 19",
+"7-18-19"
+],
+[
+"Bài 20",
+"7-18-20"
+],
+[
+"Bài 21",
+"7-18-21"
+],
+[
+"Bài 22",
+"7-18-22"
+]
+]
+},
 "7-22-01": "jbV_eBl2xfI@33",
 "7-22-01B": "jbV_eBl2xfI@124",
 "7-22-02": "jbV_eBl2xfI@159",
