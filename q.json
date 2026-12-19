@@ -15126,6 +15126,50 @@
 "12-NH1-08B": "1ZxJpY_zm0k@2160",
 "12-NH1-08C": "1ZxJpY_zm0k@2179",
 "12-NH1-08D": "1ZxJpY_zm0k@2228",
+"12-NH1-BS": {
+"ten": "Bài 1. Nguyên hàm - Các câu bổ sung",
+"ds": [
+[
+"Ví dụ 4k",
+"12-NH1-BS-01"
+],
+[
+"Câu 21",
+"12-NH1-BS-02"
+],
+[
+"Câu 22",
+"12-NH1-BS-03"
+],
+[
+"Câu 27",
+"12-NH1-BS-04"
+],
+[
+"Câu 28",
+"12-NH1-BS-05"
+],
+[
+"Câu 31",
+"12-NH1-BS-06"
+]
+]
+},
+"12-NH1-BS-01": "pOz4mmayzJQ@22",
+"12-NH1-BS-02": "pOz4mmayzJQ@74",
+"12-NH1-BS-03": "pOz4mmayzJQ@173",
+"12-NH1-BS-04": "pOz4mmayzJQ@338",
+"12-NH1-BS-04B": "pOz4mmayzJQ@378",
+"12-NH1-BS-04C": "pOz4mmayzJQ@398",
+"12-NH1-BS-04D": "pOz4mmayzJQ@452",
+"12-NH1-BS-05": "pOz4mmayzJQ@557",
+"12-NH1-BS-05B": "pOz4mmayzJQ@644",
+"12-NH1-BS-05C": "pOz4mmayzJQ@700",
+"12-NH1-BS-05D": "pOz4mmayzJQ@720",
+"12-NH1-BS-06": "pOz4mmayzJQ@781",
+"12-NH1-BS-06B": "pOz4mmayzJQ@831",
+"12-NH1-BS-06C": "pOz4mmayzJQ@855",
+"12-NH1-BS-06D": "pOz4mmayzJQ@894",
 "12-NH1-D1": {
 "ten": "Dạng 1: Tìm nguyên hàm của hàm số luỹ thừa",
 "ds": [
