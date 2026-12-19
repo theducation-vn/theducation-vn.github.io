@@ -4128,6 +4128,27 @@
 "10-KT09-P4-01B": "AjJ27ctwGKg@452",
 "10-KT09-P4-02": "AjJ27ctwGKg@467",
 "10-KT09-P4-02B": "AjJ27ctwGKg@490",
+"10H-01-01": "1bSrepVKGJg@37",
+"10H-01-01B": "1bSrepVKGJg@149",
+"10H-01-01C": "1bSrepVKGJg@184",
+"10H-01-01D": "1bSrepVKGJg@212",
+"10H-01-02": "1bSrepVKGJg@235",
+"10H-01-02B": "1bSrepVKGJg@294",
+"10H-01-02C": "1bSrepVKGJg@324",
+"10H-01-02D": "1bSrepVKGJg@357",
+"10H-01-D1": {
+"ten": "Dạng 1. Tính giá trị lượng giác của một góc, xét dấu",
+"ds": [
+[
+"Ví dụ 1",
+"10H-01-01"
+],
+[
+"Ví dụ 2",
+"10H-01-02"
+]
+]
+},
 "11-01-01": "Ivw37Z85Yu4@28",
 "11-01-01B": "Ivw37Z85Yu4@49",
 "11-01-01C": "Ivw37Z85Yu4@58",
