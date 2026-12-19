@@ -9150,6 +9150,28 @@
 "11H-04-09C": "4DyhCGZ9Buc@968",
 "11H-04-09D": "4DyhCGZ9Buc@1001",
 "11H-04-10": "4DyhCGZ9Buc@1017",
+"11H-04-11": "SjvjsaCsKbQ@35",
+"11H-04-11B": "SjvjsaCsKbQ@123",
+"11H-04-11C": "SjvjsaCsKbQ@158",
+"11H-04-12": "SjvjsaCsKbQ@173",
+"11H-04-12B": "SjvjsaCsKbQ@245",
+"11H-04-12C": "SjvjsaCsKbQ@283",
+"11H-04-13": "SjvjsaCsKbQ@326",
+"11H-04-13B": "SjvjsaCsKbQ@391",
+"11H-04-13C": "SjvjsaCsKbQ@425",
+"11H-04-14": "SjvjsaCsKbQ@486",
+"11H-04-15": "SjvjsaCsKbQ@544",
+"11H-04-16": "SjvjsaCsKbQ@604",
+"11H-04-17": "SjvjsaCsKbQ@681",
+"11H-04-18": "SjvjsaCsKbQ@735",
+"11H-04-18B": "SjvjsaCsKbQ@766",
+"11H-04-18C": "SjvjsaCsKbQ@792",
+"11H-04-18D": "SjvjsaCsKbQ@814",
+"11H-04-19": "SjvjsaCsKbQ@832",
+"11H-04-19B": "SjvjsaCsKbQ@883",
+"11H-04-19C": "SjvjsaCsKbQ@908",
+"11H-04-19D": "SjvjsaCsKbQ@939",
+"11H-04-20": "SjvjsaCsKbQ@962",
 "11H-04-D1": {
 "ten": "Dạng 1. Chứng minh đường thẳng song song với mặt phẳng",
 "ds": [
@@ -9192,6 +9214,51 @@
 [
 "Câu 10",
 "11H-04-10"
+]
+]
+},
+"11H-04-D2": {
+"ten": "Dạng 2. Giao tuyến của hai mặt phẳng khi biết đường thẳng song song với mặt phẳng",
+"ds": [
+[
+"Câu 11",
+"11H-04-11"
+],
+[
+"Câu 12",
+"11H-04-12"
+],
+[
+"Câu 13",
+"11H-04-13"
+],
+[
+"Câu 14",
+"11H-04-14"
+],
+[
+"Câu 15",
+"11H-04-15"
+],
+[
+"Câu 16",
+"11H-04-16"
+],
+[
+"Câu 17",
+"11H-04-17"
+],
+[
+"Câu 18",
+"11H-04-18"
+],
+[
+"Câu 19",
+"11H-04-19"
+],
+[
+"Câu 20",
+"11H-04-20"
 ]
 ]
 },
