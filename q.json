@@ -9168,11 +9168,13 @@
 ]
 ]
 },
-"11H-03-01": "pxeEyBqWZis@34",
-"11H-03-01B": "pxeEyBqWZis@133",
-"11H-03-02": "pxeEyBqWZis@155",
-"11H-03-02B": "pxeEyBqWZis@239",
-"11H-03-02C": "pxeEyBqWZis@258",
+"11H-03-01": "UiKRUTqem8M@35",
+"11H-03-01B": "UiKRUTqem8M@157",
+"11H-03-01C": "UiKRUTqem8M@188",
+"11H-03-01D": "UiKRUTqem8M@219",
+"11H-03-02": "UiKRUTqem8M@249",
+"11H-03-02B": "UiKRUTqem8M@328",
+"11H-03-02C": "UiKRUTqem8M@360",
 "11H-03-03": "pxeEyBqWZis@269",
 "11H-03-03B": "pxeEyBqWZis@338",
 "11H-03-03C": "pxeEyBqWZis@355",
@@ -9229,47 +9231,15 @@
 "11H-03-28D": "PnTeLWXw7xU@914",
 "11H-03-29": "PnTeLWXw7xU@931",
 "11H-03-D1": {
-"ten": "Dạng 1. Vị trí tương đối, chứng minh hai đường thẳng song song",
+"ten": "Dạng 1. Đường thẳng cắt một đường thẳng có sẵn trong mặt phẳng",
 "ds": [
 [
-"Câu 1",
+"Ví dụ 1",
 "11H-03-01"
 ],
 [
-"Câu 2",
+"Ví dụ 2",
 "11H-03-02"
-],
-[
-"Câu 3",
-"11H-03-03"
-],
-[
-"Câu 4",
-"11H-03-04"
-],
-[
-"Câu 5",
-"11H-03-05"
-],
-[
-"Câu 6",
-"11H-03-06"
-],
-[
-"Câu 7",
-"11H-03-07"
-],
-[
-"Câu 8",
-"11H-03-08"
-],
-[
-"Câu 9",
-"11H-03-09"
-],
-[
-"Câu 10",
-"11H-03-10"
 ]
 ]
 },
