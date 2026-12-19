@@ -9622,6 +9622,12 @@
 "11H-08-04": "CBQYGdPRfi0@181",
 "11H-08-04B": "CBQYGdPRfi0@254",
 "11H-08-04C": "CBQYGdPRfi0@271",
+"11H-08-05": "aNyHg2v3WpI@36",
+"11H-08-05B": "aNyHg2v3WpI@142",
+"11H-08-05C": "aNyHg2v3WpI@180",
+"11H-08-06": "aNyHg2v3WpI@234",
+"11H-08-06B": "aNyHg2v3WpI@312",
+"11H-08-06C": "aNyHg2v3WpI@344",
 "11H-08-D1": {
 "ten": "Dạng 1. Tìm hình chiếu song song của điểm, đoạn thẳng, đa giác",
 "ds": [
@@ -9645,6 +9651,19 @@
 [
 "Ví dụ 4",
 "11H-08-04"
+]
+]
+},
+"11H-08-D3": {
+"ten": "Dạng 3. Dùng phép chiếu song song để tính tỉ số, chứng minh",
+"ds": [
+[
+"Ví dụ 5",
+"11H-08-05"
+],
+[
+"Ví dụ 6",
+"11H-08-06"
 ]
 ]
 },
