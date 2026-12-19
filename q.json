@@ -9729,6 +9729,25 @@
 "11H-05-09C": "It9cuBRxL1A@1154",
 "11H-05-09D": "It9cuBRxL1A@1176",
 "11H-05-10": "It9cuBRxL1A@1190",
+"11H-05-11": "ATb6ODvmwuY@35",
+"11H-05-11B": "ATb6ODvmwuY@147",
+"11H-05-11C": "ATb6ODvmwuY@210",
+"11H-05-12": "ATb6ODvmwuY@218",
+"11H-05-12B": "ATb6ODvmwuY@303",
+"11H-05-13": "ATb6ODvmwuY@329",
+"11H-05-13B": "ATb6ODvmwuY@446",
+"11H-05-14": "ATb6ODvmwuY@526",
+"11H-05-15": "ATb6ODvmwuY@596",
+"11H-05-16": "ATb6ODvmwuY@673",
+"11H-05-17": "ATb6ODvmwuY@756",
+"11H-05-17B": "ATb6ODvmwuY@818",
+"11H-05-17C": "ATb6ODvmwuY@848",
+"11H-05-17D": "ATb6ODvmwuY@857",
+"11H-05-18": "ATb6ODvmwuY@870",
+"11H-05-18B": "ATb6ODvmwuY@954",
+"11H-05-18C": "ATb6ODvmwuY@968",
+"11H-05-18D": "ATb6ODvmwuY@983",
+"11H-05-19": "ATb6ODvmwuY@1000",
 "11H-05-D1": {
 "ten": "Dạng 1. Chứng minh hai mặt phẳng song song",
 "ds": [
@@ -9771,6 +9790,47 @@
 [
 "Câu 10",
 "11H-05-10"
+]
+]
+},
+"11H-05-D2": {
+"ten": "Dạng 2. Thiết diện tạo bởi mặt phẳng song song với một mặt phẳng cho trước",
+"ds": [
+[
+"Câu 11",
+"11H-05-11"
+],
+[
+"Câu 12",
+"11H-05-12"
+],
+[
+"Câu 13",
+"11H-05-13"
+],
+[
+"Câu 14",
+"11H-05-14"
+],
+[
+"Câu 15",
+"11H-05-15"
+],
+[
+"Câu 16",
+"11H-05-16"
+],
+[
+"Câu 17",
+"11H-05-17"
+],
+[
+"Câu 18",
+"11H-05-18"
+],
+[
+"Câu 19",
+"11H-05-19"
 ]
 ]
 },
