@@ -9616,6 +9616,12 @@
 "11H-08-02": "cjXRl_gdync@254",
 "11H-08-02B": "cjXRl_gdync@310",
 "11H-08-02C": "cjXRl_gdync@354",
+"11H-08-03": "CBQYGdPRfi0@33",
+"11H-08-03B": "CBQYGdPRfi0@112",
+"11H-08-03C": "CBQYGdPRfi0@145",
+"11H-08-04": "CBQYGdPRfi0@181",
+"11H-08-04B": "CBQYGdPRfi0@254",
+"11H-08-04C": "CBQYGdPRfi0@271",
 "11H-08-D1": {
 "ten": "Dạng 1. Tìm hình chiếu song song của điểm, đoạn thẳng, đa giác",
 "ds": [
@@ -9626,6 +9632,19 @@
 [
 "Ví dụ 2",
 "11H-08-02"
+]
+]
+},
+"11H-08-D2": {
+"ten": "Dạng 2. Vẽ hình biểu diễn của hình phẳng",
+"ds": [
+[
+"Ví dụ 3",
+"11H-08-03"
+],
+[
+"Ví dụ 4",
+"11H-08-04"
 ]
 ]
 },
