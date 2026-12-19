@@ -9181,8 +9181,12 @@
 "11H-03-04": "XtJCra748-Y@224",
 "11H-03-04B": "XtJCra748-Y@312",
 "11H-03-04C": "XtJCra748-Y@370",
-"11H-03-05": "pxeEyBqWZis@403",
-"11H-03-06": "pxeEyBqWZis@457",
+"11H-03-05": "xnLjyhdMf-s@36",
+"11H-03-05B": "xnLjyhdMf-s@165",
+"11H-03-05C": "xnLjyhdMf-s@208",
+"11H-03-06": "xnLjyhdMf-s@251",
+"11H-03-06B": "xnLjyhdMf-s@356",
+"11H-03-06C": "xnLjyhdMf-s@416",
 "11H-03-07": "pxeEyBqWZis@516",
 "11H-03-08": "pxeEyBqWZis@581",
 "11H-03-08B": "pxeEyBqWZis@626",
@@ -9259,43 +9263,15 @@
 ]
 },
 "11H-03-D3": {
-"ten": "Dạng 3. Thiết diện tạo bởi mặt phẳng chứa đường thẳng song song với cạnh",
+"ten": "Dạng 3. Giao điểm với mặt phẳng qua ba điểm trên cạnh, tính tỉ số",
 "ds": [
 [
-"Câu 21",
-"11H-03-21"
+"Ví dụ 5",
+"11H-03-05"
 ],
 [
-"Câu 22",
-"11H-03-22"
-],
-[
-"Câu 23",
-"11H-03-23"
-],
-[
-"Câu 24",
-"11H-03-24"
-],
-[
-"Câu 25",
-"11H-03-25"
-],
-[
-"Câu 26",
-"11H-03-26"
-],
-[
-"Câu 27",
-"11H-03-27"
-],
-[
-"Câu 28",
-"11H-03-28"
-],
-[
-"Câu 29",
-"11H-03-29"
+"Ví dụ 6",
+"11H-03-06"
 ]
 ]
 },
