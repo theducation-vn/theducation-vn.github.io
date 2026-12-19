@@ -9282,9 +9282,13 @@
 "11H-04-02B": "gizdzqHqIvc@413",
 "11H-04-02C": "gizdzqHqIvc@449",
 "11H-04-02D": "gizdzqHqIvc@521",
-"11H-04-03": "4DyhCGZ9Buc@358",
-"11H-04-03B": "4DyhCGZ9Buc@447",
-"11H-04-04": "4DyhCGZ9Buc@495",
+"11H-04-03": "LVxg6p0gNDw@33",
+"11H-04-03B": "LVxg6p0gNDw@129",
+"11H-04-03C": "LVxg6p0gNDw@190",
+"11H-04-03D": "LVxg6p0gNDw@251",
+"11H-04-04": "LVxg6p0gNDw@290",
+"11H-04-04B": "LVxg6p0gNDw@372",
+"11H-04-04C": "LVxg6p0gNDw@442",
 "11H-04-05": "4DyhCGZ9Buc@563",
 "11H-04-06": "4DyhCGZ9Buc@621",
 "11H-04-07": "4DyhCGZ9Buc@699",
@@ -9353,47 +9357,15 @@
 ]
 },
 "11H-04-D2": {
-"ten": "Dạng 2. Giao tuyến của hai mặt phẳng khi biết đường thẳng song song với mặt phẳng",
+"ten": "Dạng 2. Chứng minh ba đường thẳng đồng quy",
 "ds": [
 [
-"Câu 11",
-"11H-04-11"
+"Ví dụ 3",
+"11H-04-03"
 ],
 [
-"Câu 12",
-"11H-04-12"
-],
-[
-"Câu 13",
-"11H-04-13"
-],
-[
-"Câu 14",
-"11H-04-14"
-],
-[
-"Câu 15",
-"11H-04-15"
-],
-[
-"Câu 16",
-"11H-04-16"
-],
-[
-"Câu 17",
-"11H-04-17"
-],
-[
-"Câu 18",
-"11H-04-18"
-],
-[
-"Câu 19",
-"11H-04-19"
-],
-[
-"Câu 20",
-"11H-04-20"
+"Ví dụ 4",
+"11H-04-04"
 ]
 ]
 },
