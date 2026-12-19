@@ -4224,6 +4224,13 @@
 "10H-02-04": "ZalHnBfzXKk@213",
 "10H-02-04B": "ZalHnBfzXKk@290",
 "10H-02-04C": "ZalHnBfzXKk@336",
+"10H-02-05": "EgDai5yKbiM@35",
+"10H-02-05B": "EgDai5yKbiM@128",
+"10H-02-05C": "EgDai5yKbiM@140",
+"10H-02-05D": "EgDai5yKbiM@195",
+"10H-02-06": "EgDai5yKbiM@214",
+"10H-02-06B": "EgDai5yKbiM@281",
+"10H-02-06C": "EgDai5yKbiM@322",
 "10H-02-D1": {
 "ten": "Dạng 1. Giải tam giác bằng định lí côsin",
 "ds": [
@@ -4247,6 +4254,19 @@
 [
 "Ví dụ 4",
 "10H-02-04"
+]
+]
+},
+"10H-02-D3": {
+"ten": "Dạng 3. Định lí sin, bán kính đường tròn ngoại tiếp",
+"ds": [
+[
+"Ví dụ 5",
+"10H-02-05"
+],
+[
+"Ví dụ 6",
+"10H-02-06"
 ]
 ]
 },
