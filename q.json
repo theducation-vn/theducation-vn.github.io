@@ -9547,6 +9547,12 @@
 "11H-07-04": "Ng3wKwLTvw4@238",
 "11H-07-04B": "Ng3wKwLTvw4@357",
 "11H-07-04C": "Ng3wKwLTvw4@401",
+"11H-07-05": "LMztm-RS8y0@34",
+"11H-07-05B": "LMztm-RS8y0@126",
+"11H-07-05C": "LMztm-RS8y0@182",
+"11H-07-06": "LMztm-RS8y0@241",
+"11H-07-06B": "LMztm-RS8y0@351",
+"11H-07-06C": "LMztm-RS8y0@456",
 "11H-07-D1": {
 "ten": "Dạng 1. Chứng minh hai mặt phẳng song song",
 "ds": [
@@ -9570,6 +9576,19 @@
 [
 "Ví dụ 4",
 "11H-07-04"
+]
+]
+},
+"11H-07-D3": {
+"ten": "Dạng 3. Thiết diện qua một điểm và song song với một mặt phẳng",
+"ds": [
+[
+"Ví dụ 5",
+"11H-07-05"
+],
+[
+"Ví dụ 6",
+"11H-07-06"
 ]
 ]
 },
