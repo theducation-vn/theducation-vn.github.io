@@ -4231,6 +4231,12 @@
 "10H-02-06": "EgDai5yKbiM@214",
 "10H-02-06B": "EgDai5yKbiM@281",
 "10H-02-06C": "EgDai5yKbiM@322",
+"10H-02-07": "eDnhw1Kpjos@31",
+"10H-02-07B": "eDnhw1Kpjos@170",
+"10H-02-07C": "eDnhw1Kpjos@190",
+"10H-02-08": "eDnhw1Kpjos@219",
+"10H-02-08B": "eDnhw1Kpjos@300",
+"10H-02-08C": "eDnhw1Kpjos@358",
 "10H-02-D1": {
 "ten": "Dạng 1. Giải tam giác bằng định lí côsin",
 "ds": [
@@ -4267,6 +4273,19 @@
 [
 "Ví dụ 6",
 "10H-02-06"
+]
+]
+},
+"10H-02-D4": {
+"ten": "Dạng 4. Chứng minh hệ thức trong tam giác",
+"ds": [
+[
+"Ví dụ 7",
+"10H-02-07"
+],
+[
+"Ví dụ 8",
+"10H-02-08"
 ]
 ]
 },
