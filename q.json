@@ -9502,6 +9502,12 @@
 "11H-06-02": "jZPn1yLHRFc@248",
 "11H-06-02B": "jZPn1yLHRFc@392",
 "11H-06-02C": "jZPn1yLHRFc@440",
+"11H-06-05": "wF96lj2M3Zg@35",
+"11H-06-05B": "wF96lj2M3Zg@169",
+"11H-06-05C": "wF96lj2M3Zg@200",
+"11H-06-06": "wF96lj2M3Zg@230",
+"11H-06-06B": "wF96lj2M3Zg@340",
+"11H-06-06C": "wF96lj2M3Zg@388",
 "11H-06-D1": {
 "ten": "Dạng 1. Chứng minh đường thẳng song song với mặt phẳng",
 "ds": [
@@ -9512,6 +9518,19 @@
 [
 "Ví dụ 2",
 "11H-06-02"
+]
+]
+},
+"11H-06-D3": {
+"ten": "Dạng 3. Thiết diện song song với một hoặc hai đường thẳng",
+"ds": [
+[
+"Ví dụ 5",
+"11H-06-05"
+],
+[
+"Ví dụ 6",
+"11H-06-06"
 ]
 ]
 },
