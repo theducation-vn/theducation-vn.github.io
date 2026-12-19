@@ -9839,6 +9839,14 @@
 "11H-12-02B": "rjISREaGJRQ@330",
 "11H-12-02C": "rjISREaGJRQ@356",
 "11H-12-02D": "rjISREaGJRQ@390",
+"11H-12-03": "RhZ-bUtGLJE@33",
+"11H-12-03B": "RhZ-bUtGLJE@144",
+"11H-12-03C": "RhZ-bUtGLJE@186",
+"11H-12-03D": "RhZ-bUtGLJE@216",
+"11H-12-04": "RhZ-bUtGLJE@311",
+"11H-12-04B": "RhZ-bUtGLJE@401",
+"11H-12-04C": "RhZ-bUtGLJE@433",
+"11H-12-04D": "RhZ-bUtGLJE@477",
 "11H-12-D1": {
 "ten": "Dạng 1. Khoảng cách từ một điểm đến một đường thẳng",
 "ds": [
@@ -9849,6 +9857,19 @@
 [
 "Ví dụ 2",
 "11H-12-02"
+]
+]
+},
+"11H-12-D2": {
+"ten": "Dạng 2. Khoảng cách từ chân đường cao đến một mặt phẳng",
+"ds": [
+[
+"Ví dụ 3",
+"11H-12-03"
+],
+[
+"Ví dụ 4",
+"11H-12-04"
 ]
 ]
 },
