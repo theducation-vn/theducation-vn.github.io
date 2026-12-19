@@ -8934,6 +8934,25 @@
 "11-KT09-P4-01C": "bYxp7cnHhjg@416",
 "11-KT09-P4-02": "bYxp7cnHhjg@424",
 "11-KT09-P4-02B": "bYxp7cnHhjg@456",
+"11H-01-01": "cRfoKXmQrqo@37",
+"11H-01-01B": "cRfoKXmQrqo@95",
+"11H-01-01C": "cRfoKXmQrqo@117",
+"11H-01-02": "cRfoKXmQrqo@148",
+"11H-01-02B": "cRfoKXmQrqo@222",
+"11H-01-03": "cRfoKXmQrqo@243",
+"11H-01-04": "cRfoKXmQrqo@325",
+"11H-01-05": "cRfoKXmQrqo@370",
+"11H-01-06": "cRfoKXmQrqo@409",
+"11H-01-07": "cRfoKXmQrqo@471",
+"11H-01-08": "cRfoKXmQrqo@525",
+"11H-01-08B": "cRfoKXmQrqo@555",
+"11H-01-08C": "cRfoKXmQrqo@565",
+"11H-01-08D": "cRfoKXmQrqo@578",
+"11H-01-09": "cRfoKXmQrqo@590",
+"11H-01-09B": "cRfoKXmQrqo@623",
+"11H-01-09C": "cRfoKXmQrqo@644",
+"11H-01-09D": "cRfoKXmQrqo@664",
+"11H-01-10": "cRfoKXmQrqo@677",
 "11H-01-11": "fEUv6wXfTRc@33",
 "11H-01-11B": "fEUv6wXfTRc@105",
 "11H-01-11C": "fEUv6wXfTRc@130",
@@ -8975,6 +8994,51 @@
 "11H-01-28D": "R4OSI8xvQqU@849",
 "11H-01-29": "R4OSI8xvQqU@869",
 "11H-01-30": "R4OSI8xvQqU@989",
+"11H-01-D1": {
+"ten": "Dạng 1. Tính chất thừa nhận, cách xác định mặt phẳng, hình chóp và tứ diện",
+"ds": [
+[
+"Câu 1",
+"11H-01-01"
+],
+[
+"Câu 2",
+"11H-01-02"
+],
+[
+"Câu 3",
+"11H-01-03"
+],
+[
+"Câu 4",
+"11H-01-04"
+],
+[
+"Câu 5",
+"11H-01-05"
+],
+[
+"Câu 6",
+"11H-01-06"
+],
+[
+"Câu 7",
+"11H-01-07"
+],
+[
+"Câu 8",
+"11H-01-08"
+],
+[
+"Câu 9",
+"11H-01-09"
+],
+[
+"Câu 10",
+"11H-01-10"
+]
+]
+},
 "11H-01-D2": {
 "ten": "Dạng 2. Giao tuyến qua hai điểm chung có sẵn hoặc dễ thấy",
 "ds": [
