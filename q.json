@@ -9172,6 +9172,26 @@
 "11H-04-19C": "SjvjsaCsKbQ@908",
 "11H-04-19D": "SjvjsaCsKbQ@939",
 "11H-04-20": "SjvjsaCsKbQ@962",
+"11H-04-21": "wOSj9SBib_E@34",
+"11H-04-21B": "wOSj9SBib_E@144",
+"11H-04-21C": "wOSj9SBib_E@168",
+"11H-04-22": "wOSj9SBib_E@201",
+"11H-04-22B": "wOSj9SBib_E@296",
+"11H-04-23": "wOSj9SBib_E@327",
+"11H-04-23B": "wOSj9SBib_E@504",
+"11H-04-23C": "wOSj9SBib_E@566",
+"11H-04-24": "wOSj9SBib_E@594",
+"11H-04-25": "wOSj9SBib_E@671",
+"11H-04-26": "wOSj9SBib_E@740",
+"11H-04-27": "wOSj9SBib_E@831",
+"11H-04-27B": "wOSj9SBib_E@890",
+"11H-04-27C": "wOSj9SBib_E@942",
+"11H-04-27D": "wOSj9SBib_E@958",
+"11H-04-28": "wOSj9SBib_E@968",
+"11H-04-28B": "wOSj9SBib_E@1024",
+"11H-04-28C": "wOSj9SBib_E@1056",
+"11H-04-28D": "wOSj9SBib_E@1084",
+"11H-04-29": "wOSj9SBib_E@1097",
 "11H-04-D1": {
 "ten": "Dạng 1. Chứng minh đường thẳng song song với mặt phẳng",
 "ds": [
@@ -9259,6 +9279,47 @@
 [
 "Câu 20",
 "11H-04-20"
+]
+]
+},
+"11H-04-D3": {
+"ten": "Dạng 3. Thiết diện song song với một đường thẳng",
+"ds": [
+[
+"Câu 21",
+"11H-04-21"
+],
+[
+"Câu 22",
+"11H-04-22"
+],
+[
+"Câu 23",
+"11H-04-23"
+],
+[
+"Câu 24",
+"11H-04-24"
+],
+[
+"Câu 25",
+"11H-04-25"
+],
+[
+"Câu 26",
+"11H-04-26"
+],
+[
+"Câu 27",
+"11H-04-27"
+],
+[
+"Câu 28",
+"11H-04-28"
+],
+[
+"Câu 29",
+"11H-04-29"
 ]
 ]
 },
