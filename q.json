@@ -4144,6 +4144,12 @@
 "10H-01-04B": "1KzzVN9M19Q@297",
 "10H-01-04C": "1KzzVN9M19Q@321",
 "10H-01-04D": "1KzzVN9M19Q@348",
+"10H-01-05": "EwtTbNJNAOU@38",
+"10H-01-05B": "EwtTbNJNAOU@146",
+"10H-01-05C": "EwtTbNJNAOU@164",
+"10H-01-06": "EwtTbNJNAOU@197",
+"10H-01-06B": "EwtTbNJNAOU@284",
+"10H-01-06C": "EwtTbNJNAOU@328",
 "10H-01-D1": {
 "ten": "Dạng 1. Tính giá trị lượng giác của một góc, xét dấu",
 "ds": [
@@ -4167,6 +4173,19 @@
 [
 "Ví dụ 4",
 "10H-01-04"
+]
+]
+},
+"10H-01-D3": {
+"ten": "Dạng 3. Biết một giá trị lượng giác, tính các giá trị còn lại",
+"ds": [
+[
+"Ví dụ 5",
+"10H-01-05"
+],
+[
+"Ví dụ 6",
+"10H-01-06"
 ]
 ]
 },
