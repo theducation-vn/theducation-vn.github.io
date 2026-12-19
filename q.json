@@ -9401,8 +9401,14 @@
 "11H-05-04": "sEKcBS9htOg@303",
 "11H-05-04B": "sEKcBS9htOg@373",
 "11H-05-04C": "sEKcBS9htOg@426",
-"11H-05-05": "It9cuBRxL1A@659",
-"11H-05-06": "It9cuBRxL1A@759",
+"11H-05-05": "HqYfRrlOLXw@33",
+"11H-05-05B": "HqYfRrlOLXw@136",
+"11H-05-05C": "HqYfRrlOLXw@183",
+"11H-05-05D": "HqYfRrlOLXw@257",
+"11H-05-06": "HqYfRrlOLXw@285",
+"11H-05-06B": "HqYfRrlOLXw@358",
+"11H-05-06C": "HqYfRrlOLXw@427",
+"11H-05-06D": "HqYfRrlOLXw@463",
 "11H-05-07": "It9cuBRxL1A@876",
 "11H-05-08": "It9cuBRxL1A@973",
 "11H-05-08B": "It9cuBRxL1A@1027",
@@ -9478,47 +9484,15 @@
 ]
 },
 "11H-05-D3": {
-"ten": "Dạng 3. Hình lăng trụ, hình hộp và định lí Ta-lét trong không gian",
+"ten": "Dạng 3. Thiết diện, giao điểm có dùng song song",
 "ds": [
 [
-"Câu 20",
-"11H-05-20"
+"Ví dụ 5",
+"11H-05-05"
 ],
 [
-"Câu 21",
-"11H-05-21"
-],
-[
-"Câu 22",
-"11H-05-22"
-],
-[
-"Câu 23",
-"11H-05-23"
-],
-[
-"Câu 24",
-"11H-05-24"
-],
-[
-"Câu 25",
-"11H-05-25"
-],
-[
-"Câu 26",
-"11H-05-26"
-],
-[
-"Câu 27",
-"11H-05-27"
-],
-[
-"Câu 28",
-"11H-05-28"
-],
-[
-"Câu 29",
-"11H-05-29"
+"Ví dụ 6",
+"11H-05-06"
 ]
 ]
 },
