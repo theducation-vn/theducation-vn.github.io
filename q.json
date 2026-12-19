@@ -9366,6 +9366,24 @@
 "11H-03-18D": "CiIqOtC-0o8@801",
 "11H-03-19": "CiIqOtC-0o8@824",
 "11H-03-20": "CiIqOtC-0o8@903",
+"11H-03-21": "PnTeLWXw7xU@34",
+"11H-03-21B": "PnTeLWXw7xU@147",
+"11H-03-22": "PnTeLWXw7xU@187",
+"11H-03-22B": "PnTeLWXw7xU@283",
+"11H-03-23": "PnTeLWXw7xU@308",
+"11H-03-23B": "PnTeLWXw7xU@453",
+"11H-03-24": "PnTeLWXw7xU@499",
+"11H-03-25": "PnTeLWXw7xU@589",
+"11H-03-26": "PnTeLWXw7xU@667",
+"11H-03-27": "PnTeLWXw7xU@738",
+"11H-03-27B": "PnTeLWXw7xU@786",
+"11H-03-27C": "PnTeLWXw7xU@800",
+"11H-03-27D": "PnTeLWXw7xU@818",
+"11H-03-28": "PnTeLWXw7xU@829",
+"11H-03-28B": "PnTeLWXw7xU@878",
+"11H-03-28C": "PnTeLWXw7xU@901",
+"11H-03-28D": "PnTeLWXw7xU@914",
+"11H-03-29": "PnTeLWXw7xU@931",
 "11H-03-D1": {
 "ten": "Dạng 1. Vị trí tương đối, chứng minh hai đường thẳng song song",
 "ds": [
@@ -9453,6 +9471,47 @@
 [
 "Câu 20",
 "11H-03-20"
+]
+]
+},
+"11H-03-D3": {
+"ten": "Dạng 3. Thiết diện tạo bởi mặt phẳng chứa đường thẳng song song với cạnh",
+"ds": [
+[
+"Câu 21",
+"11H-03-21"
+],
+[
+"Câu 22",
+"11H-03-22"
+],
+[
+"Câu 23",
+"11H-03-23"
+],
+[
+"Câu 24",
+"11H-03-24"
+],
+[
+"Câu 25",
+"11H-03-25"
+],
+[
+"Câu 26",
+"11H-03-26"
+],
+[
+"Câu 27",
+"11H-03-27"
+],
+[
+"Câu 28",
+"11H-03-28"
+],
+[
+"Câu 29",
+"11H-03-29"
 ]
 ]
 },
