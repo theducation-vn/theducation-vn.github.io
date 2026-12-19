@@ -38944,6 +38944,83 @@
 "7-D04-05": "AzBILUIWyaw@817",
 "7-D04-05B": "AzBILUIWyaw@898",
 "7-D04-06": "AzBILUIWyaw@976",
+"7-D05": {
+"ten": "Đề ôn tập cuối học kì i – đề số 1",
+"ds": [
+[
+"Phần I · Câu 1",
+"7-D05-P1-01"
+],
+[
+"Phần I · Câu 2",
+"7-D05-P1-02"
+],
+[
+"Phần I · Câu 3",
+"7-D05-P1-03"
+],
+[
+"Phần I · Câu 4",
+"7-D05-P1-04"
+],
+[
+"Phần I · Câu 5",
+"7-D05-P1-05"
+],
+[
+"Phần I · Câu 6",
+"7-D05-P1-06"
+],
+[
+"Phần I · Câu 7",
+"7-D05-P1-07"
+],
+[
+"Phần I · Câu 8",
+"7-D05-P1-08"
+],
+[
+"Bài 1",
+"7-D05-01"
+],
+[
+"Bài 2",
+"7-D05-02"
+],
+[
+"Bài 3",
+"7-D05-03"
+],
+[
+"Bài 4",
+"7-D05-04"
+],
+[
+"Bài 5",
+"7-D05-05"
+]
+]
+},
+"7-D05-01": "seUofcfKbGI@493",
+"7-D05-01B": "seUofcfKbGI@532",
+"7-D05-01C": "seUofcfKbGI@586",
+"7-D05-02": "seUofcfKbGI@658",
+"7-D05-02B": "seUofcfKbGI@733",
+"7-D05-02C": "seUofcfKbGI@791",
+"7-D05-03": "seUofcfKbGI@837",
+"7-D05-03B": "seUofcfKbGI@911",
+"7-D05-04": "seUofcfKbGI@1016",
+"7-D05-04B": "seUofcfKbGI@1074",
+"7-D05-04C": "seUofcfKbGI@1124",
+"7-D05-05": "seUofcfKbGI@1296",
+"7-D05-P1-01": "seUofcfKbGI@27",
+"7-D05-P1-02": "seUofcfKbGI@83",
+"7-D05-P1-03": "seUofcfKbGI@141",
+"7-D05-P1-04": "seUofcfKbGI@196",
+"7-D05-P1-05": "seUofcfKbGI@258",
+"7-D05-P1-06": "seUofcfKbGI@304",
+"7-D05-P1-07": "seUofcfKbGI@352",
+"7-D05-P1-08": "seUofcfKbGI@396",
 "7-D06": {
 "ten": "Đề ôn tập cuối học kì i – đề số 2",
 "ds": [
