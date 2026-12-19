@@ -9324,6 +9324,72 @@
 ]
 ]
 },
+"11H-03-01": "pxeEyBqWZis@34",
+"11H-03-01B": "pxeEyBqWZis@133",
+"11H-03-02": "pxeEyBqWZis@155",
+"11H-03-02B": "pxeEyBqWZis@239",
+"11H-03-02C": "pxeEyBqWZis@258",
+"11H-03-03": "pxeEyBqWZis@269",
+"11H-03-03B": "pxeEyBqWZis@338",
+"11H-03-03C": "pxeEyBqWZis@355",
+"11H-03-04": "pxeEyBqWZis@364",
+"11H-03-05": "pxeEyBqWZis@403",
+"11H-03-06": "pxeEyBqWZis@457",
+"11H-03-07": "pxeEyBqWZis@516",
+"11H-03-08": "pxeEyBqWZis@581",
+"11H-03-08B": "pxeEyBqWZis@626",
+"11H-03-08C": "pxeEyBqWZis@648",
+"11H-03-08D": "pxeEyBqWZis@657",
+"11H-03-09": "pxeEyBqWZis@671",
+"11H-03-09B": "pxeEyBqWZis@718",
+"11H-03-09C": "pxeEyBqWZis@733",
+"11H-03-09D": "pxeEyBqWZis@747",
+"11H-03-10": "pxeEyBqWZis@763",
+"11H-03-D1": {
+"ten": "Dạng 1. Vị trí tương đối, chứng minh hai đường thẳng song song",
+"ds": [
+[
+"Câu 1",
+"11H-03-01"
+],
+[
+"Câu 2",
+"11H-03-02"
+],
+[
+"Câu 3",
+"11H-03-03"
+],
+[
+"Câu 4",
+"11H-03-04"
+],
+[
+"Câu 5",
+"11H-03-05"
+],
+[
+"Câu 6",
+"11H-03-06"
+],
+[
+"Câu 7",
+"11H-03-07"
+],
+[
+"Câu 8",
+"11H-03-08"
+],
+[
+"Câu 9",
+"11H-03-09"
+],
+[
+"Câu 10",
+"11H-03-10"
+]
+]
+},
 "11H-04-01": "4DyhCGZ9Buc@34",
 "11H-04-01B": "4DyhCGZ9Buc@135",
 "11H-04-01C": "4DyhCGZ9Buc@187",
