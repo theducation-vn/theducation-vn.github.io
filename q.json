@@ -9388,11 +9388,12 @@
 ]
 ]
 },
-"11H-05-01": "It9cuBRxL1A@33",
-"11H-05-01B": "It9cuBRxL1A@136",
-"11H-05-01C": "It9cuBRxL1A@185",
-"11H-05-02": "It9cuBRxL1A@214",
-"11H-05-02B": "It9cuBRxL1A@309",
+"11H-05-01": "ATdkgaSkuSI@35",
+"11H-05-01B": "ATdkgaSkuSI@170",
+"11H-05-01C": "ATdkgaSkuSI@188",
+"11H-05-02": "ATdkgaSkuSI@226",
+"11H-05-02B": "ATdkgaSkuSI@310",
+"11H-05-02C": "ATdkgaSkuSI@320",
 "11H-05-03": "It9cuBRxL1A@371",
 "11H-05-03B": "It9cuBRxL1A@459",
 "11H-05-04": "It9cuBRxL1A@572",
@@ -9447,47 +9448,15 @@
 "11H-05-28D": "w_pVJEdiPak@862",
 "11H-05-29": "w_pVJEdiPak@907",
 "11H-05-D1": {
-"ten": "Dạng 1. Chứng minh hai mặt phẳng song song",
+"ten": "Dạng 1. Chứng minh hai đường thẳng song song",
 "ds": [
 [
-"Câu 1",
+"Ví dụ 1",
 "11H-05-01"
 ],
 [
-"Câu 2",
+"Ví dụ 2",
 "11H-05-02"
-],
-[
-"Câu 3",
-"11H-05-03"
-],
-[
-"Câu 4",
-"11H-05-04"
-],
-[
-"Câu 5",
-"11H-05-05"
-],
-[
-"Câu 6",
-"11H-05-06"
-],
-[
-"Câu 7",
-"11H-05-07"
-],
-[
-"Câu 8",
-"11H-05-08"
-],
-[
-"Câu 9",
-"11H-05-09"
-],
-[
-"Câu 10",
-"11H-05-10"
 ]
 ]
 },
