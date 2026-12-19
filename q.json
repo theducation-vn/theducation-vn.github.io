@@ -9847,6 +9847,14 @@
 "11H-12-04B": "RhZ-bUtGLJE@401",
 "11H-12-04C": "RhZ-bUtGLJE@433",
 "11H-12-04D": "RhZ-bUtGLJE@477",
+"11H-12-05": "TmueIBREASw@36",
+"11H-12-05B": "TmueIBREASw@174",
+"11H-12-05C": "TmueIBREASw@226",
+"11H-12-05D": "TmueIBREASw@254",
+"11H-12-06": "TmueIBREASw@293",
+"11H-12-06B": "TmueIBREASw@448",
+"11H-12-06C": "TmueIBREASw@488",
+"11H-12-06D": "TmueIBREASw@511",
 "11H-12-D1": {
 "ten": "Dạng 1. Khoảng cách từ một điểm đến một đường thẳng",
 "ds": [
@@ -9870,6 +9878,19 @@
 [
 "Ví dụ 4",
 "11H-12-04"
+]
+]
+},
+"11H-12-D3": {
+"ten": "Dạng 3. Đổi điểm: khoảng cách từ một điểm bất kì đến mặt phẳng",
+"ds": [
+[
+"Ví dụ 5",
+"11H-12-05"
+],
+[
+"Ví dụ 6",
+"11H-12-06"
 ]
 ]
 },
