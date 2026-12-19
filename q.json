@@ -9682,6 +9682,13 @@
 "11H-09-04B": "-xnIkZwZsmw@286",
 "11H-09-04C": "-xnIkZwZsmw@307",
 "11H-09-04D": "-xnIkZwZsmw@330",
+"11H-09-05": "p8qCfkZ-KRw@32",
+"11H-09-05B": "p8qCfkZ-KRw@123",
+"11H-09-05C": "p8qCfkZ-KRw@136",
+"11H-09-05D": "p8qCfkZ-KRw@227",
+"11H-09-06": "p8qCfkZ-KRw@239",
+"11H-09-06B": "p8qCfkZ-KRw@328",
+"11H-09-06C": "p8qCfkZ-KRw@385",
 "11H-09-D1": {
 "ten": "Dạng 1. Góc giữa hai đường thẳng trong hình lập phương, hình hộp chữ nhật",
 "ds": [
@@ -9705,6 +9712,19 @@
 [
 "Ví dụ 4",
 "11H-09-04"
+]
+]
+},
+"11H-09-D3": {
+"ten": "Dạng 3. Chứng minh hai đường thẳng vuông góc",
+"ds": [
+[
+"Ví dụ 5",
+"11H-09-05"
+],
+[
+"Ví dụ 6",
+"11H-09-06"
 ]
 ]
 },
