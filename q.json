@@ -9667,6 +9667,27 @@
 ]
 ]
 },
+"11H-09-01": "i0abX2hlReU@37",
+"11H-09-01B": "i0abX2hlReU@139",
+"11H-09-01C": "i0abX2hlReU@162",
+"11H-09-01D": "i0abX2hlReU@190",
+"11H-09-02": "i0abX2hlReU@246",
+"11H-09-02B": "i0abX2hlReU@333",
+"11H-09-02C": "i0abX2hlReU@363",
+"11H-09-02D": "i0abX2hlReU@423",
+"11H-09-D1": {
+"ten": "Dạng 1. Góc giữa hai đường thẳng trong hình lập phương, hình hộp chữ nhật",
+"ds": [
+[
+"Ví dụ 1",
+"11H-09-01"
+],
+[
+"Ví dụ 2",
+"11H-09-02"
+]
+]
+},
 "12-01-01": "rOEZUxqvFRc@33",
 "12-01-01B": "rOEZUxqvFRc@60",
 "12-01-01C": "rOEZUxqvFRc@69",
