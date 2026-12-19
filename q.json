@@ -9894,6 +9894,27 @@
 ]
 ]
 },
+"11H-13-01": "-o-Ig6feJS8@39",
+"11H-13-01B": "-o-Ig6feJS8@164",
+"11H-13-01C": "-o-Ig6feJS8@225",
+"11H-13-01D": "-o-Ig6feJS8@268",
+"11H-13-02": "-o-Ig6feJS8@333",
+"11H-13-02B": "-o-Ig6feJS8@423",
+"11H-13-02C": "-o-Ig6feJS8@467",
+"11H-13-02D": "-o-Ig6feJS8@498",
+"11H-13-D1": {
+"ten": "Dạng 1. Khoảng cách giữa đường thẳng và mặt phẳng song song, giữa hai mặt phẳng song song",
+"ds": [
+[
+"Ví dụ 1",
+"11H-13-01"
+],
+[
+"Ví dụ 2",
+"11H-13-02"
+]
+]
+},
 "12-01-01": "rOEZUxqvFRc@33",
 "12-01-01B": "rOEZUxqvFRc@60",
 "12-01-01C": "rOEZUxqvFRc@69",
