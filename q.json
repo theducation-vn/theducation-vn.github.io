@@ -15928,6 +15928,16 @@
 "12-NH2F-13": "T0gf2SytTUQ@3270",
 "12-NH2F-14": "T0gf2SytTUQ@3922",
 "12-NH2F-14B": "T0gf2SytTUQ@3959",
+"12-NH2F-BS-01": "t6wisU26kHY@32",
+"12-NH2F-BS-D1": {
+"ten": "Dạng 2.2: Hàm có dạng f(x)=a_1 x+b_1 xa_2 x+b_2 x",
+"ds": [
+[
+"Ví dụ 5b",
+"12-NH2F-BS-01"
+]
+]
+},
 "12-NH2F-D1": {
 "ten": "Dạng 1: Tích phân của các hàm số cơ bản. Tính chất của tích phân",
 "ds": [
