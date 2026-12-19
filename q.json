@@ -9611,6 +9611,24 @@
 ]
 ]
 },
+"11H-08-01": "cjXRl_gdync@36",
+"11H-08-01B": "cjXRl_gdync@169",
+"11H-08-02": "cjXRl_gdync@254",
+"11H-08-02B": "cjXRl_gdync@310",
+"11H-08-02C": "cjXRl_gdync@354",
+"11H-08-D1": {
+"ten": "Dạng 1. Tìm hình chiếu song song của điểm, đoạn thẳng, đa giác",
+"ds": [
+[
+"Ví dụ 1",
+"11H-08-01"
+],
+[
+"Ví dụ 2",
+"11H-08-02"
+]
+]
+},
 "12-01-01": "rOEZUxqvFRc@33",
 "12-01-01B": "rOEZUxqvFRc@60",
 "12-01-01C": "rOEZUxqvFRc@69",
