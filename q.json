@@ -9675,6 +9675,13 @@
 "11H-09-02B": "i0abX2hlReU@333",
 "11H-09-02C": "i0abX2hlReU@363",
 "11H-09-02D": "i0abX2hlReU@423",
+"11H-09-03": "-xnIkZwZsmw@35",
+"11H-09-03B": "-xnIkZwZsmw@117",
+"11H-09-03C": "-xnIkZwZsmw@157",
+"11H-09-04": "-xnIkZwZsmw@223",
+"11H-09-04B": "-xnIkZwZsmw@286",
+"11H-09-04C": "-xnIkZwZsmw@307",
+"11H-09-04D": "-xnIkZwZsmw@330",
 "11H-09-D1": {
 "ten": "Dạng 1. Góc giữa hai đường thẳng trong hình lập phương, hình hộp chữ nhật",
 "ds": [
@@ -9685,6 +9692,19 @@
 [
 "Ví dụ 2",
 "11H-09-02"
+]
+]
+},
+"11H-09-D2": {
+"ten": "Dạng 2. Tính góc nhờ đường trung bình và định lí côsin",
+"ds": [
+[
+"Ví dụ 3",
+"11H-09-03"
+],
+[
+"Ví dụ 4",
+"11H-09-04"
 ]
 ]
 },
