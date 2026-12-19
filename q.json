@@ -9736,6 +9736,13 @@
 "11H-10-02B": "K_5EjXx4Bwo@345",
 "11H-10-02C": "K_5EjXx4Bwo@359",
 "11H-10-02D": "K_5EjXx4Bwo@382",
+"11H-10-03": "vVdTx4ZdLwI@37",
+"11H-10-03B": "vVdTx4ZdLwI@178",
+"11H-10-03C": "vVdTx4ZdLwI@220",
+"11H-10-04": "vVdTx4ZdLwI@243",
+"11H-10-04B": "vVdTx4ZdLwI@322",
+"11H-10-04C": "vVdTx4ZdLwI@354",
+"11H-10-04D": "vVdTx4ZdLwI@372",
 "11H-10-D1": {
 "ten": "Dạng 1. Chứng minh đường thẳng vuông góc với mặt phẳng, suy ra hai đường thẳng vuông góc",
 "ds": [
@@ -9746,6 +9753,19 @@
 [
 "Ví dụ 2",
 "11H-10-02"
+]
+]
+},
+"11H-10-D2": {
+"ten": "Dạng 2. Xác định hình chiếu vuông góc, dựng đường thẳng vuông góc với mặt phẳng",
+"ds": [
+[
+"Ví dụ 3",
+"11H-10-03"
+],
+[
+"Ví dụ 4",
+"11H-10-04"
 ]
 ]
 },
