@@ -9909,6 +9909,12 @@
 "11H-13-04": "388MNa-XUYE@292",
 "11H-13-04B": "388MNa-XUYE@367",
 "11H-13-04C": "388MNa-XUYE@435",
+"11H-13-05": "pi6xMtD1bUs@37",
+"11H-13-05B": "pi6xMtD1bUs@204",
+"11H-13-05C": "pi6xMtD1bUs@257",
+"11H-13-06": "pi6xMtD1bUs@347",
+"11H-13-06B": "pi6xMtD1bUs@437",
+"11H-13-06C": "pi6xMtD1bUs@508",
 "11H-13-D1": {
 "ten": "Dạng 1. Khoảng cách giữa đường thẳng và mặt phẳng song song, giữa hai mặt phẳng song song",
 "ds": [
@@ -9932,6 +9938,19 @@
 [
 "Ví dụ 4",
 "11H-13-04"
+]
+]
+},
+"11H-13-D3": {
+"ten": "Dạng 3. Khoảng cách giữa hai đường thẳng chéo nhau: chuyển về khoảng cách từ điểm đến mặt phẳng",
+"ds": [
+[
+"Ví dụ 5",
+"11H-13-05"
+],
+[
+"Ví dụ 6",
+"11H-13-06"
 ]
 ]
 },
