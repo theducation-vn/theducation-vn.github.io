@@ -8939,8 +8939,14 @@
 "11H-01-01C": "cRfoKXmQrqo@117",
 "11H-01-02": "5hP3ZaaYlhA@193",
 "11H-01-02B": "5hP3ZaaYlhA@313",
-"11H-01-03": "cRfoKXmQrqo@243",
-"11H-01-04": "cRfoKXmQrqo@325",
+"11H-01-03": "oZlClTHGCXk@34",
+"11H-01-03B": "oZlClTHGCXk@143",
+"11H-01-03C": "oZlClTHGCXk@168",
+"11H-01-03D": "oZlClTHGCXk@192",
+"11H-01-04": "oZlClTHGCXk@218",
+"11H-01-04B": "oZlClTHGCXk@314",
+"11H-01-04C": "oZlClTHGCXk@339",
+"11H-01-04D": "oZlClTHGCXk@358",
 "11H-01-05": "cRfoKXmQrqo@370",
 "11H-01-06": "cRfoKXmQrqo@409",
 "11H-01-07": "cRfoKXmQrqo@471",
@@ -9008,47 +9014,15 @@
 ]
 },
 "11H-01-D2": {
-"ten": "Dạng 2. Giao tuyến qua hai điểm chung có sẵn hoặc dễ thấy",
+"ten": "Dạng 2. Giao tuyến khi đã có sẵn điểm chung",
 "ds": [
 [
-"Câu 11",
-"11H-01-11"
+"Ví dụ 3",
+"11H-01-03"
 ],
 [
-"Câu 12",
-"11H-01-12"
-],
-[
-"Câu 13",
-"11H-01-13"
-],
-[
-"Câu 14",
-"11H-01-14"
-],
-[
-"Câu 15",
-"11H-01-15"
-],
-[
-"Câu 16",
-"11H-01-16"
-],
-[
-"Câu 17",
-"11H-01-17"
-],
-[
-"Câu 18",
-"11H-01-18"
-],
-[
-"Câu 19",
-"11H-01-19"
-],
-[
-"Câu 20",
-"11H-01-20"
+"Ví dụ 4",
+"11H-01-04"
 ]
 ]
 },
