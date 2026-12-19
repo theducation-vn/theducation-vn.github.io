@@ -9553,6 +9553,12 @@
 "11H-07-06": "LMztm-RS8y0@241",
 "11H-07-06B": "LMztm-RS8y0@351",
 "11H-07-06C": "LMztm-RS8y0@456",
+"11H-07-07": "0TDI3CMgWUY@31",
+"11H-07-07B": "0TDI3CMgWUY@123",
+"11H-07-07C": "0TDI3CMgWUY@181",
+"11H-07-08": "0TDI3CMgWUY@264",
+"11H-07-08B": "0TDI3CMgWUY@371",
+"11H-07-08C": "0TDI3CMgWUY@447",
 "11H-07-D1": {
 "ten": "Dạng 1. Chứng minh hai mặt phẳng song song",
 "ds": [
@@ -9589,6 +9595,19 @@
 [
 "Ví dụ 6",
 "11H-07-06"
+]
+]
+},
+"11H-07-D4": {
+"ten": "Dạng 4. Hình lăng trụ, hình hộp",
+"ds": [
+[
+"Ví dụ 7",
+"11H-07-07"
+],
+[
+"Ví dụ 8",
+"11H-07-08"
 ]
 ]
 },
