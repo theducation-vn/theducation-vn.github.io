@@ -16714,6 +16714,73 @@
 "12-NH3-P2-30B": "qKjoAkx0O4k@681",
 "12-NH3-P2-30C": "qKjoAkx0O4k@694",
 "12-NH3-P2-30D": "qKjoAkx0O4k@716",
+"12-NH4-01": "QF8nAc0xrNM@33",
+"12-NH4-01B": "QF8nAc0xrNM@112",
+"12-NH4-01C": "QF8nAc0xrNM@153",
+"12-NH4-01D": "QF8nAc0xrNM@182",
+"12-NH4-01E": "QF8nAc0xrNM@231",
+"12-NH4-01F": "QF8nAc0xrNM@293",
+"12-NH4-02": "QF8nAc0xrNM@353",
+"12-NH4-02B": "QF8nAc0xrNM@400",
+"12-NH4-02C": "QF8nAc0xrNM@439",
+"12-NH4-02D": "QF8nAc0xrNM@476",
+"12-NH4-02E": "QF8nAc0xrNM@540",
+"12-NH4-03": "QF8nAc0xrNM@605",
+"12-NH4-03B": "QF8nAc0xrNM@695",
+"12-NH4-03C": "QF8nAc0xrNM@745",
+"12-NH4-03D": "QF8nAc0xrNM@792",
+"12-NH4-03E": "QF8nAc0xrNM@855",
+"12-NH4-04": "QF8nAc0xrNM@925",
+"12-NH4-04B": "QF8nAc0xrNM@1051",
+"12-NH4-04C": "QF8nAc0xrNM@1083",
+"12-NH4-05": "QF8nAc0xrNM@1120",
+"12-NH4-05B": "QF8nAc0xrNM@1258",
+"12-NH4-05C": "QF8nAc0xrNM@1307",
+"12-NH4-05D": "QF8nAc0xrNM@1374",
+"12-NH4-06": "QF8nAc0xrNM@1472",
+"12-NH4-06E": "QF8nAc0xrNM@1546",
+"12-NH4-06F": "QF8nAc0xrNM@1620",
+"12-NH4-06G": "QF8nAc0xrNM@1679",
+"12-NH4-06H": "QF8nAc0xrNM@1803",
+"12-NH4-D1": {
+"ten": "Dạng 1: Thể tích khối tròn xoay sinh ra khi quay hình phẳng giới hạn bởi một đồ thị, trục hoành và hai đường thẳng quanh trục Ox (hoặc Oy)",
+"ds": [
+[
+"Ví dụ 1",
+"12-NH4-01"
+],
+[
+"Ví dụ 2",
+"12-NH4-02"
+]
+]
+},
+"12-NH4-D2": {
+"ten": "Dạng 2: Thể tích khối tròn xoay sinh bởi hình phẳng giới hạn bởi hai đồ thị khi quay quanh trục Ox (hoặc Oy)",
+"ds": [
+[
+"Ví dụ 3",
+"12-NH4-03"
+]
+]
+},
+"12-NH4-D3": {
+"ten": "Dạng 3: Ứng dụng tích phân tính thể tích vật thể khi biết diện tích thiết diện",
+"ds": [
+[
+"Ví dụ 4",
+"12-NH4-04"
+],
+[
+"Ví dụ 5 (ý a–d)",
+"12-NH4-05"
+],
+[
+"Ví dụ 5 (ý e–h)",
+"12-NH4-06"
+]
+]
+},
 "12-NH4-P1": {
 "ten": "Bài 4. Thể tích khối tròn xoay - Phần I trắc nghiệm",
 "ds": [
