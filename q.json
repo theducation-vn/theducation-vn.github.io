@@ -8954,6 +8954,27 @@
 "11H-01-19C": "fEUv6wXfTRc@689",
 "11H-01-19D": "fEUv6wXfTRc@706",
 "11H-01-20": "fEUv6wXfTRc@717",
+"11H-01-21": "R4OSI8xvQqU@34",
+"11H-01-21B": "R4OSI8xvQqU@129",
+"11H-01-21C": "R4OSI8xvQqU@160",
+"11H-01-22": "R4OSI8xvQqU@185",
+"11H-01-22B": "R4OSI8xvQqU@264",
+"11H-01-23": "R4OSI8xvQqU@299",
+"11H-01-23B": "R4OSI8xvQqU@383",
+"11H-01-23C": "R4OSI8xvQqU@429",
+"11H-01-24": "R4OSI8xvQqU@463",
+"11H-01-25": "R4OSI8xvQqU@533",
+"11H-01-26": "R4OSI8xvQqU@607",
+"11H-01-27": "R4OSI8xvQqU@677",
+"11H-01-27B": "R4OSI8xvQqU@720",
+"11H-01-27C": "R4OSI8xvQqU@733",
+"11H-01-27D": "R4OSI8xvQqU@755",
+"11H-01-28": "R4OSI8xvQqU@766",
+"11H-01-28B": "R4OSI8xvQqU@809",
+"11H-01-28C": "R4OSI8xvQqU@827",
+"11H-01-28D": "R4OSI8xvQqU@849",
+"11H-01-29": "R4OSI8xvQqU@869",
+"11H-01-30": "R4OSI8xvQqU@989",
 "11H-01-D2": {
 "ten": "Dạng 2. Giao tuyến qua hai điểm chung có sẵn hoặc dễ thấy",
 "ds": [
@@ -8996,6 +9017,51 @@
 [
 "Câu 20",
 "11H-01-20"
+]
+]
+},
+"11H-01-D3": {
+"ten": "Dạng 3. Giao tuyến nhờ giao điểm của hai đường thẳng đồng phẳng",
+"ds": [
+[
+"Câu 21",
+"11H-01-21"
+],
+[
+"Câu 22",
+"11H-01-22"
+],
+[
+"Câu 23",
+"11H-01-23"
+],
+[
+"Câu 24",
+"11H-01-24"
+],
+[
+"Câu 25",
+"11H-01-25"
+],
+[
+"Câu 26",
+"11H-01-26"
+],
+[
+"Câu 27",
+"11H-01-27"
+],
+[
+"Câu 28",
+"11H-01-28"
+],
+[
+"Câu 29",
+"11H-01-29"
+],
+[
+"Câu 30",
+"11H-01-30"
 ]
 ]
 },
