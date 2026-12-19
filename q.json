@@ -16451,6 +16451,97 @@
 "12-NH2F-P2-44B": "jBK5BvSmZ3g@993",
 "12-NH2F-P2-44C": "jBK5BvSmZ3g@1021",
 "12-NH2F-P2-44D": "jBK5BvSmZ3g@1072",
+"12-NH3-01": "TQ2EDS9EOow@29",
+"12-NH3-01B": "TQ2EDS9EOow@238",
+"12-NH3-01C": "TQ2EDS9EOow@314",
+"12-NH3-02": "TQ2EDS9EOow@392",
+"12-NH3-02B": "TQ2EDS9EOow@494",
+"12-NH3-02C": "TQ2EDS9EOow@591",
+"12-NH3-02D": "TQ2EDS9EOow@663",
+"12-NH3-03": "TQ2EDS9EOow@732",
+"12-NH3-03B": "TQ2EDS9EOow@897",
+"12-NH3-03C": "TQ2EDS9EOow@963",
+"12-NH3-03D": "TQ2EDS9EOow@1010",
+"12-NH3-04": "TQ2EDS9EOow@1083",
+"12-NH3-04B": "TQ2EDS9EOow@1254",
+"12-NH3-04C": "TQ2EDS9EOow@1359",
+"12-NH3-04D": "TQ2EDS9EOow@1432",
+"12-NH3-05": "TQ2EDS9EOow@1509",
+"12-NH3-05B": "TQ2EDS9EOow@1639",
+"12-NH3-05C": "TQ2EDS9EOow@1715",
+"12-NH3-05D": "TQ2EDS9EOow@1798",
+"12-NH3-06": "TQ2EDS9EOow@1916",
+"12-NH3-06B": "TQ2EDS9EOow@2083",
+"12-NH3-06C": "TQ2EDS9EOow@2130",
+"12-NH3-06D": "TQ2EDS9EOow@2250",
+"12-NH3-07": "TQ2EDS9EOow@2315",
+"12-NH3-07B": "TQ2EDS9EOow@2407",
+"12-NH3-07C": "TQ2EDS9EOow@2476",
+"12-NH3-07D": "TQ2EDS9EOow@2545",
+"12-NH3-07E": "TQ2EDS9EOow@2632",
+"12-NH3-07F": "TQ2EDS9EOow@2726",
+"12-NH3-07G": "TQ2EDS9EOow@2790",
+"12-NH3-07H": "TQ2EDS9EOow@2904",
+"12-NH3-07I": "TQ2EDS9EOow@2973",
+"12-NH3-07K": "TQ2EDS9EOow@3083",
+"12-NH3-D1": {
+"ten": "Dạng 1: Ứng dụng tích phân để tính diện tích hình phẳng giới hạn bởi đồ thị hàm số y = f(x), trục hoành Ox và các đường thẳng x = a, x = b",
+"ds": [
+[
+"Ví dụ 3",
+"12-NH3-03"
+]
+]
+},
+"12-NH3-D2": {
+"ten": "Dạng 2: Ứng dụng tích phân tính diện tích hình phẳng giới hạn bởi y = f(x), y = g(x), x = a, x = b",
+"ds": [
+[
+"Ví dụ 4",
+"12-NH3-04"
+]
+]
+},
+"12-NH3-D3": {
+"ten": "Dạng 3: Ứng dụng tích phân tính diện tích hình phẳng giới hạn bởi y = f(x), y = g(x)",
+"ds": [
+[
+"Ví dụ 5",
+"12-NH3-05"
+]
+]
+},
+"12-NH3-D4": {
+"ten": "Dạng 4: Ứng dụng tích phân tính diện tích hình phẳng giới hạn bởi nhiều đồ thị hàm số",
+"ds": [
+[
+"Ví dụ 6",
+"12-NH3-06"
+]
+]
+},
+"12-NH3-D5": {
+"ten": "Dạng 5: Ứng dụng tích phân tính diện tích hình phẳng giải quyết bài toán về đồ thị hàm số",
+"ds": [
+[
+"Ví dụ 7",
+"12-NH3-07"
+]
+]
+},
+"12-NH3-DA": {
+"ten": "Phần A: Tích phân của hàm số có chứa dấu giá trị tuyệt đối",
+"ds": [
+[
+"Ví dụ 1",
+"12-NH3-01"
+],
+[
+"Ví dụ 2",
+"12-NH3-02"
+]
+]
+},
 "12-NH3-P1": {
 "ten": "Bài 3. Diện tích hình phẳng - Phần I trắc nghiệm",
 "ds": [
