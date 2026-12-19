@@ -8934,6 +8934,71 @@
 "11-KT09-P4-01C": "bYxp7cnHhjg@416",
 "11-KT09-P4-02": "bYxp7cnHhjg@424",
 "11-KT09-P4-02B": "bYxp7cnHhjg@456",
+"11H-01-11": "fEUv6wXfTRc@33",
+"11H-01-11B": "fEUv6wXfTRc@105",
+"11H-01-11C": "fEUv6wXfTRc@130",
+"11H-01-12": "fEUv6wXfTRc@152",
+"11H-01-12B": "fEUv6wXfTRc@209",
+"11H-01-13": "fEUv6wXfTRc@238",
+"11H-01-13B": "fEUv6wXfTRc@303",
+"11H-01-14": "fEUv6wXfTRc@343",
+"11H-01-15": "fEUv6wXfTRc@375",
+"11H-01-16": "fEUv6wXfTRc@422",
+"11H-01-17": "fEUv6wXfTRc@488",
+"11H-01-18": "fEUv6wXfTRc@549",
+"11H-01-18B": "fEUv6wXfTRc@586",
+"11H-01-18C": "fEUv6wXfTRc@598",
+"11H-01-18D": "fEUv6wXfTRc@618",
+"11H-01-19": "fEUv6wXfTRc@636",
+"11H-01-19B": "fEUv6wXfTRc@673",
+"11H-01-19C": "fEUv6wXfTRc@689",
+"11H-01-19D": "fEUv6wXfTRc@706",
+"11H-01-20": "fEUv6wXfTRc@717",
+"11H-01-D2": {
+"ten": "Dạng 2. Giao tuyến qua hai điểm chung có sẵn hoặc dễ thấy",
+"ds": [
+[
+"Câu 11",
+"11H-01-11"
+],
+[
+"Câu 12",
+"11H-01-12"
+],
+[
+"Câu 13",
+"11H-01-13"
+],
+[
+"Câu 14",
+"11H-01-14"
+],
+[
+"Câu 15",
+"11H-01-15"
+],
+[
+"Câu 16",
+"11H-01-16"
+],
+[
+"Câu 17",
+"11H-01-17"
+],
+[
+"Câu 18",
+"11H-01-18"
+],
+[
+"Câu 19",
+"11H-01-19"
+],
+[
+"Câu 20",
+"11H-01-20"
+]
+]
+},
 "12-01-01": "rOEZUxqvFRc@33",
 "12-01-01B": "rOEZUxqvFRc@60",
 "12-01-01C": "rOEZUxqvFRc@69",
