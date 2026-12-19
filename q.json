@@ -4150,6 +4150,14 @@
 "10H-01-06": "EwtTbNJNAOU@197",
 "10H-01-06B": "EwtTbNJNAOU@284",
 "10H-01-06C": "EwtTbNJNAOU@328",
+"10H-01-07": "iMPTrFJOsIo@36",
+"10H-01-07B": "iMPTrFJOsIo@134",
+"10H-01-07C": "iMPTrFJOsIo@166",
+"10H-01-07D": "iMPTrFJOsIo@215",
+"10H-01-08": "iMPTrFJOsIo@233",
+"10H-01-08B": "iMPTrFJOsIo@317",
+"10H-01-08C": "iMPTrFJOsIo@337",
+"10H-01-08D": "iMPTrFJOsIo@354",
 "10H-01-D1": {
 "ten": "Dạng 1. Tính giá trị lượng giác của một góc, xét dấu",
 "ds": [
@@ -4186,6 +4194,19 @@
 [
 "Ví dụ 6",
 "10H-01-06"
+]
+]
+},
+"10H-01-D4": {
+"ten": "Dạng 4. Chứng minh đẳng thức, biểu thức trong tam giác",
+"ds": [
+[
+"Ví dụ 7",
+"10H-01-07"
+],
+[
+"Ví dụ 8",
+"10H-01-08"
 ]
 ]
 },
