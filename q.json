@@ -9748,6 +9748,25 @@
 "11H-05-18C": "ATb6ODvmwuY@968",
 "11H-05-18D": "ATb6ODvmwuY@983",
 "11H-05-19": "ATb6ODvmwuY@1000",
+"11H-05-20": "w_pVJEdiPak@34",
+"11H-05-20B": "w_pVJEdiPak@135",
+"11H-05-21": "w_pVJEdiPak@164",
+"11H-05-21B": "w_pVJEdiPak@236",
+"11H-05-22": "w_pVJEdiPak@324",
+"11H-05-22B": "w_pVJEdiPak@410",
+"11H-05-23": "w_pVJEdiPak@449",
+"11H-05-24": "w_pVJEdiPak@485",
+"11H-05-25": "w_pVJEdiPak@531",
+"11H-05-26": "w_pVJEdiPak@599",
+"11H-05-27": "w_pVJEdiPak@664",
+"11H-05-27B": "w_pVJEdiPak@710",
+"11H-05-27C": "w_pVJEdiPak@724",
+"11H-05-27D": "w_pVJEdiPak@740",
+"11H-05-28": "w_pVJEdiPak@765",
+"11H-05-28B": "w_pVJEdiPak@816",
+"11H-05-28C": "w_pVJEdiPak@841",
+"11H-05-28D": "w_pVJEdiPak@862",
+"11H-05-29": "w_pVJEdiPak@907",
 "11H-05-D1": {
 "ten": "Dạng 1. Chứng minh hai mặt phẳng song song",
 "ds": [
@@ -9831,6 +9850,51 @@
 [
 "Câu 19",
 "11H-05-19"
+]
+]
+},
+"11H-05-D3": {
+"ten": "Dạng 3. Hình lăng trụ, hình hộp và định lí Ta-lét trong không gian",
+"ds": [
+[
+"Câu 20",
+"11H-05-20"
+],
+[
+"Câu 21",
+"11H-05-21"
+],
+[
+"Câu 22",
+"11H-05-22"
+],
+[
+"Câu 23",
+"11H-05-23"
+],
+[
+"Câu 24",
+"11H-05-24"
+],
+[
+"Câu 25",
+"11H-05-25"
+],
+[
+"Câu 26",
+"11H-05-26"
+],
+[
+"Câu 27",
+"11H-05-27"
+],
+[
+"Câu 28",
+"11H-05-28"
+],
+[
+"Câu 29",
+"11H-05-29"
 ]
 ]
 },
