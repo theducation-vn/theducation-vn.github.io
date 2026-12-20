@@ -4477,6 +4477,14 @@
 "10H-05-06": "vAGUu4sj3TU@189",
 "10H-05-06B": "vAGUu4sj3TU@257",
 "10H-05-06C": "vAGUu4sj3TU@297",
+"10H-05-07": "MMhz38TTr6A@33",
+"10H-05-07B": "MMhz38TTr6A@129",
+"10H-05-07C": "MMhz38TTr6A@148",
+"10H-05-07D": "MMhz38TTr6A@169",
+"10H-05-08": "MMhz38TTr6A@204",
+"10H-05-08B": "MMhz38TTr6A@282",
+"10H-05-08C": "MMhz38TTr6A@352",
+"10H-05-08D": "MMhz38TTr6A@385",
 "10H-05-D1": {
 "ten": "Dạng 1. Xác định vectơ, vectơ cùng phương, bằng nhau",
 "ds": [
@@ -4513,6 +4521,19 @@
 [
 "Ví dụ 6",
 "10H-05-06"
+]
+]
+},
+"10H-05-D4": {
+"ten": "Dạng 4. Độ dài của vectơ tổng, hiệu",
+"ds": [
+[
+"Ví dụ 7",
+"10H-05-07"
+],
+[
+"Ví dụ 8",
+"10H-05-08"
 ]
 ]
 },
