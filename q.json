@@ -4916,6 +4916,14 @@
 "10H-11-04": "VeX736uD2r8@224",
 "10H-11-04B": "VeX736uD2r8@402",
 "10H-11-04C": "VeX736uD2r8@422",
+"10H-11-05": "msGPEyUawys@35",
+"10H-11-05B": "msGPEyUawys@131",
+"10H-11-05C": "msGPEyUawys@173",
+"10H-11-05D": "msGPEyUawys@227",
+"10H-11-06": "msGPEyUawys@267",
+"10H-11-06B": "msGPEyUawys@351",
+"10H-11-06C": "msGPEyUawys@367",
+"10H-11-06D": "msGPEyUawys@394",
 "10H-11-D1": {
 "ten": "Dạng 1. Nhận dạng phương trình đường tròn, tìm tâm và bán kính",
 "ds": [
@@ -4939,6 +4947,19 @@
 [
 "Ví dụ 4",
 "10H-11-04"
+]
+]
+},
+"10H-11-D3": {
+"ten": "Dạng 3. Vị trí tương đối của đường thẳng và đường tròn",
+"ds": [
+[
+"Ví dụ 5",
+"10H-11-05"
+],
+[
+"Ví dụ 6",
+"10H-11-06"
 ]
 ]
 },
