@@ -18188,6 +18188,14 @@
 "12H-02-05B": "6twzUuTLokg@495",
 "12H-02-05C": "6twzUuTLokg@511",
 "12H-02-05D": "6twzUuTLokg@531",
+"12H-02-06": "Ry4ABBczwNI@35",
+"12H-02-06B": "Ry4ABBczwNI@118",
+"12H-02-06C": "Ry4ABBczwNI@139",
+"12H-02-06D": "Ry4ABBczwNI@183",
+"12H-02-07": "Ry4ABBczwNI@189",
+"12H-02-07B": "Ry4ABBczwNI@273",
+"12H-02-07C": "Ry4ABBczwNI@307",
+"12H-02-07D": "Ry4ABBczwNI@390",
 "12H-02-D1": {
 "ten": "Dạng 1. Một số khối chóp đặc biệt",
 "ds": [
@@ -18215,6 +18223,19 @@
 [
 "Ví dụ 5",
 "12H-02-05"
+]
+]
+},
+"12H-02-D3": {
+"ten": "Dạng 3. Toán thực tế về khối chóp, khối chóp cụt",
+"ds": [
+[
+"Ví dụ 6",
+"12H-02-06"
+],
+[
+"Ví dụ 7",
+"12H-02-07"
 ]
 ]
 },
