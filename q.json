@@ -4679,6 +4679,14 @@
 "10H-08-02B": "kziymeuY49A@375",
 "10H-08-02C": "kziymeuY49A@397",
 "10H-08-02D": "kziymeuY49A@431",
+"10H-08-03": "SFZCXNOc0y0@36",
+"10H-08-03B": "SFZCXNOc0y0@135",
+"10H-08-03C": "SFZCXNOc0y0@152",
+"10H-08-03D": "SFZCXNOc0y0@169",
+"10H-08-04": "SFZCXNOc0y0@243",
+"10H-08-04B": "SFZCXNOc0y0@318",
+"10H-08-04C": "SFZCXNOc0y0@365",
+"10H-08-04D": "SFZCXNOc0y0@393",
 "10H-08-D1": {
 "ten": "Dạng 1. Tọa độ điểm, tọa độ vectơ; trung điểm, trọng tâm, hình bình hành",
 "ds": [
@@ -4689,6 +4697,19 @@
 [
 "Ví dụ 2",
 "10H-08-02"
+]
+]
+},
+"10H-08-D2": {
+"ten": "Dạng 2. Hai vectơ cùng phương, ba điểm thẳng hàng",
+"ds": [
+[
+"Ví dụ 3",
+"10H-08-03"
+],
+[
+"Ví dụ 4",
+"10H-08-04"
 ]
 ]
 },
