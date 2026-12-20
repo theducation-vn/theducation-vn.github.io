@@ -18180,6 +18180,14 @@
 "12H-02-03B": "soQ5t9ftHGU@633",
 "12H-02-03C": "soQ5t9ftHGU@692",
 "12H-02-03D": "soQ5t9ftHGU@708",
+"12H-02-04": "6twzUuTLokg@32",
+"12H-02-04B": "6twzUuTLokg@235",
+"12H-02-04C": "6twzUuTLokg@253",
+"12H-02-04D": "6twzUuTLokg@283",
+"12H-02-05": "6twzUuTLokg@321",
+"12H-02-05B": "6twzUuTLokg@495",
+"12H-02-05C": "6twzUuTLokg@511",
+"12H-02-05D": "6twzUuTLokg@531",
 "12H-02-D1": {
 "ten": "Dạng 1. Một số khối chóp đặc biệt",
 "ds": [
@@ -18194,6 +18202,19 @@
 [
 "Ví dụ 3",
 "12H-02-03"
+]
+]
+},
+"12H-02-D2": {
+"ten": "Dạng 2. Khối chóp cụt đều",
+"ds": [
+[
+"Ví dụ 4",
+"12H-02-04"
+],
+[
+"Ví dụ 5",
+"12H-02-05"
 ]
 ]
 },
