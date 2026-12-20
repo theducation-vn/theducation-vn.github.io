@@ -4671,6 +4671,27 @@
 ]
 ]
 },
+"10H-08-01": "kziymeuY49A@38",
+"10H-08-01B": "kziymeuY49A@135",
+"10H-08-01C": "kziymeuY49A@159",
+"10H-08-01D": "kziymeuY49A@197",
+"10H-08-02": "kziymeuY49A@249",
+"10H-08-02B": "kziymeuY49A@375",
+"10H-08-02C": "kziymeuY49A@397",
+"10H-08-02D": "kziymeuY49A@431",
+"10H-08-D1": {
+"ten": "Dạng 1. Tọa độ điểm, tọa độ vectơ; trung điểm, trọng tâm, hình bình hành",
+"ds": [
+[
+"Ví dụ 1",
+"10H-08-01"
+],
+[
+"Ví dụ 2",
+"10H-08-02"
+]
+]
+},
 "11-01-01": "Ivw37Z85Yu4@28",
 "11-01-01B": "Ivw37Z85Yu4@49",
 "11-01-01C": "Ivw37Z85Yu4@58",
