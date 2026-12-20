@@ -9761,6 +9761,13 @@
 "11H-11-04": "2zuX85rePn4@303",
 "11H-11-04B": "2zuX85rePn4@396",
 "11H-11-04C": "2zuX85rePn4@432",
+"11H-11-05": "KutmRWkVGYo@35",
+"11H-11-05B": "KutmRWkVGYo@137",
+"11H-11-05C": "KutmRWkVGYo@156",
+"11H-11-05D": "KutmRWkVGYo@175",
+"11H-11-06": "KutmRWkVGYo@226",
+"11H-11-06B": "KutmRWkVGYo@325",
+"11H-11-06C": "KutmRWkVGYo@390",
 "11H-11-D1": {
 "ten": "Dạng 1. Chứng minh hai mặt phẳng vuông góc",
 "ds": [
@@ -9784,6 +9791,19 @@
 [
 "Ví dụ 4",
 "11H-11-04"
+]
+]
+},
+"11H-11-D3": {
+"ten": "Dạng 3. Hình lăng trụ đứng, hình chóp đều, hình chóp cụt đều",
+"ds": [
+[
+"Ví dụ 5",
+"11H-11-05"
+],
+[
+"Ví dụ 6",
+"11H-11-06"
 ]
 ]
 },
