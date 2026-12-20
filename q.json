@@ -4471,6 +4471,12 @@
 "10H-05-04C": "E1MG9qJ8mmE@281",
 "10H-05-04D": "E1MG9qJ8mmE@298",
 "10H-05-04E": "E1MG9qJ8mmE@310",
+"10H-05-05": "vAGUu4sj3TU@32",
+"10H-05-05B": "vAGUu4sj3TU@135",
+"10H-05-05C": "vAGUu4sj3TU@170",
+"10H-05-06": "vAGUu4sj3TU@189",
+"10H-05-06B": "vAGUu4sj3TU@257",
+"10H-05-06C": "vAGUu4sj3TU@297",
 "10H-05-D1": {
 "ten": "Dạng 1. Xác định vectơ, vectơ cùng phương, bằng nhau",
 "ds": [
@@ -4494,6 +4500,19 @@
 [
 "Ví dụ 4",
 "10H-05-04"
+]
+]
+},
+"10H-05-D3": {
+"ten": "Dạng 3. Chứng minh đẳng thức vectơ",
+"ds": [
+[
+"Ví dụ 5",
+"10H-05-05"
+],
+[
+"Ví dụ 6",
+"10H-05-06"
 ]
 ]
 },
