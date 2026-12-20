@@ -4687,6 +4687,14 @@
 "10H-08-04B": "SFZCXNOc0y0@318",
 "10H-08-04C": "SFZCXNOc0y0@365",
 "10H-08-04D": "SFZCXNOc0y0@393",
+"10H-08-05": "5zeLn8bYOpM@36",
+"10H-08-05B": "5zeLn8bYOpM@140",
+"10H-08-05C": "5zeLn8bYOpM@184",
+"10H-08-05D": "5zeLn8bYOpM@210",
+"10H-08-06": "5zeLn8bYOpM@278",
+"10H-08-06B": "5zeLn8bYOpM@355",
+"10H-08-06C": "5zeLn8bYOpM@421",
+"10H-08-06D": "5zeLn8bYOpM@451",
 "10H-08-D1": {
 "ten": "Dạng 1. Tọa độ điểm, tọa độ vectơ; trung điểm, trọng tâm, hình bình hành",
 "ds": [
@@ -4710,6 +4718,19 @@
 [
 "Ví dụ 4",
 "10H-08-04"
+]
+]
+},
+"10H-08-D3": {
+"ten": "Dạng 3. Tích vô hướng và góc giữa hai vectơ",
+"ds": [
+[
+"Ví dụ 5",
+"10H-08-05"
+],
+[
+"Ví dụ 6",
+"10H-08-06"
 ]
 ]
 },
