@@ -5009,6 +5009,17 @@
 "10H-12-07": "Sfw4LpEUegM@523",
 "10H-12-07B": "Sfw4LpEUegM@591",
 "10H-12-07C": "Sfw4LpEUegM@647",
+"10H-12-08": "2FqzeV2fZMo@32",
+"10H-12-08B": "2FqzeV2fZMo@101",
+"10H-12-08C": "2FqzeV2fZMo@119",
+"10H-12-08D": "2FqzeV2fZMo@150",
+"10H-12-09": "2FqzeV2fZMo@159",
+"10H-12-09B": "2FqzeV2fZMo@246",
+"10H-12-09C": "2FqzeV2fZMo@303",
+"10H-12-10": "2FqzeV2fZMo@327",
+"10H-12-10B": "2FqzeV2fZMo@388",
+"10H-12-10C": "2FqzeV2fZMo@398",
+"10H-12-10D": "2FqzeV2fZMo@422",
 "10H-12-D1": {
 "ten": "Dạng 1. Đọc các yếu tố của conic từ phương trình",
 "ds": [
@@ -5049,6 +5060,23 @@
 [
 "Ví dụ 7",
 "10H-12-07"
+]
+]
+},
+"10H-12-D4": {
+"ten": "Dạng 4. Bài toán thực tế về ba đường conic",
+"ds": [
+[
+"Ví dụ 8",
+"10H-12-08"
+],
+[
+"Ví dụ 9",
+"10H-12-09"
+],
+[
+"Ví dụ 10",
+"10H-12-10"
 ]
 ]
 },
