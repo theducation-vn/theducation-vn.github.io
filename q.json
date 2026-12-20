@@ -4600,6 +4600,27 @@
 ]
 ]
 },
+"10H-07-01": "hZA_AJIx_cQ@36",
+"10H-07-01B": "hZA_AJIx_cQ@165",
+"10H-07-01C": "hZA_AJIx_cQ@224",
+"10H-07-01D": "hZA_AJIx_cQ@241",
+"10H-07-02": "hZA_AJIx_cQ@255",
+"10H-07-02B": "hZA_AJIx_cQ@348",
+"10H-07-02C": "hZA_AJIx_cQ@366",
+"10H-07-02D": "hZA_AJIx_cQ@426",
+"10H-07-D1": {
+"ten": "Dạng 1. Phân tích vectơ theo hai vectơ không cùng phương",
+"ds": [
+[
+"Ví dụ 1",
+"10H-07-01"
+],
+[
+"Ví dụ 2",
+"10H-07-02"
+]
+]
+},
 "11-01-01": "Ivw37Z85Yu4@28",
 "11-01-01B": "Ivw37Z85Yu4@49",
 "11-01-01C": "Ivw37Z85Yu4@58",
