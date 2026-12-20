@@ -4453,6 +4453,27 @@
 ]
 ]
 },
+"10H-05-01": "HsoQ0CbxNu8@35",
+"10H-05-01B": "HsoQ0CbxNu8@126",
+"10H-05-01C": "HsoQ0CbxNu8@166",
+"10H-05-01D": "HsoQ0CbxNu8@205",
+"10H-05-02": "HsoQ0CbxNu8@233",
+"10H-05-02B": "HsoQ0CbxNu8@319",
+"10H-05-02C": "HsoQ0CbxNu8@351",
+"10H-05-02D": "HsoQ0CbxNu8@372",
+"10H-05-D1": {
+"ten": "Dạng 1. Xác định vectơ, vectơ cùng phương, bằng nhau",
+"ds": [
+[
+"Ví dụ 1",
+"10H-05-01"
+],
+[
+"Ví dụ 2",
+"10H-05-02"
+]
+]
+},
 "11-01-01": "Ivw37Z85Yu4@28",
 "11-01-01B": "Ivw37Z85Yu4@49",
 "11-01-01C": "Ivw37Z85Yu4@58",
