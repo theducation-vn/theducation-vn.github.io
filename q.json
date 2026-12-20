@@ -4695,6 +4695,14 @@
 "10H-08-06B": "5zeLn8bYOpM@355",
 "10H-08-06C": "5zeLn8bYOpM@421",
 "10H-08-06D": "5zeLn8bYOpM@451",
+"10H-08-07": "CEr4u8I33GQ@40",
+"10H-08-07B": "CEr4u8I33GQ@165",
+"10H-08-07C": "CEr4u8I33GQ@187",
+"10H-08-07D": "CEr4u8I33GQ@254",
+"10H-08-08": "CEr4u8I33GQ@285",
+"10H-08-08B": "CEr4u8I33GQ@371",
+"10H-08-08C": "CEr4u8I33GQ@399",
+"10H-08-08D": "CEr4u8I33GQ@482",
 "10H-08-D1": {
 "ten": "Dạng 1. Tọa độ điểm, tọa độ vectơ; trung điểm, trọng tâm, hình bình hành",
 "ds": [
@@ -4731,6 +4739,19 @@
 [
 "Ví dụ 6",
 "10H-08-06"
+]
+]
+},
+"10H-08-D4": {
+"ten": "Dạng 4. Ứng dụng tích vô hướng: góc, độ dài, vuông góc, chân đường cao, trực tâm",
+"ds": [
+[
+"Ví dụ 7",
+"10H-08-07"
+],
+[
+"Ví dụ 8",
+"10H-08-08"
 ]
 ]
 },
