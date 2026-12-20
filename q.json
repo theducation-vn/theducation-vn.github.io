@@ -4461,6 +4461,16 @@
 "10H-05-02B": "HsoQ0CbxNu8@319",
 "10H-05-02C": "HsoQ0CbxNu8@351",
 "10H-05-02D": "HsoQ0CbxNu8@372",
+"10H-05-03": "E1MG9qJ8mmE@36",
+"10H-05-03B": "E1MG9qJ8mmE@115",
+"10H-05-03C": "E1MG9qJ8mmE@127",
+"10H-05-03D": "E1MG9qJ8mmE@136",
+"10H-05-03E": "E1MG9qJ8mmE@168",
+"10H-05-04": "E1MG9qJ8mmE@186",
+"10H-05-04B": "E1MG9qJ8mmE@264",
+"10H-05-04C": "E1MG9qJ8mmE@281",
+"10H-05-04D": "E1MG9qJ8mmE@298",
+"10H-05-04E": "E1MG9qJ8mmE@310",
 "10H-05-D1": {
 "ten": "Dạng 1. Xác định vectơ, vectơ cùng phương, bằng nhau",
 "ds": [
@@ -4471,6 +4481,19 @@
 [
 "Ví dụ 2",
 "10H-05-02"
+]
+]
+},
+"10H-05-D2": {
+"ten": "Dạng 2. Tổng, hiệu hai vectơ, rút gọn biểu thức vectơ",
+"ds": [
+[
+"Ví dụ 3",
+"10H-05-03"
+],
+[
+"Ví dụ 4",
+"10H-05-04"
 ]
 ]
 },
