@@ -18326,6 +18326,13 @@
 "12H-04-05B": "08iNCnJAhwI@679",
 "12H-04-05C": "08iNCnJAhwI@734",
 "12H-04-05D": "08iNCnJAhwI@788",
+"12H-04-06": "whdLdgGECvk@34",
+"12H-04-06B": "whdLdgGECvk@120",
+"12H-04-06C": "whdLdgGECvk@163",
+"12H-04-06D": "whdLdgGECvk@215",
+"12H-04-07": "whdLdgGECvk@249",
+"12H-04-07B": "whdLdgGECvk@334",
+"12H-04-07C": "whdLdgGECvk@419",
 "12H-04-D1": {
 "ten": "Dạng 1. Tỉ số thể tích khối chóp tam giác",
 "ds": [
@@ -18353,6 +18360,19 @@
 [
 "Ví dụ 5",
 "12H-04-05"
+]
+]
+},
+"12H-04-D3": {
+"ten": "Dạng 3. Tỉ số thể tích trong khối lăng trụ, khối hộp",
+"ds": [
+[
+"Ví dụ 6",
+"12H-04-06"
+],
+[
+"Ví dụ 7",
+"12H-04-07"
 ]
 ]
 },
