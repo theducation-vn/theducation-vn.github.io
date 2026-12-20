@@ -4842,6 +4842,13 @@
 "10H-10-06B": "EWqEHxsptM8@352",
 "10H-10-06C": "EWqEHxsptM8@404",
 "10H-10-06D": "EWqEHxsptM8@424",
+"10H-10-07": "M11Vz3LrNwc@35",
+"10H-10-07B": "M11Vz3LrNwc@163",
+"10H-10-07C": "M11Vz3LrNwc@291",
+"10H-10-08": "M11Vz3LrNwc@370",
+"10H-10-08B": "M11Vz3LrNwc@442",
+"10H-10-08C": "M11Vz3LrNwc@479",
+"10H-10-08D": "M11Vz3LrNwc@530",
 "10H-10-D1": {
 "ten": "Dạng 1. Vị trí tương đối của hai đường thẳng, giao điểm",
 "ds": [
@@ -4878,6 +4885,19 @@
 [
 "Ví dụ 6",
 "10H-10-06"
+]
+]
+},
+"10H-10-D4": {
+"ten": "Dạng 4. Đường thẳng cách điểm một khoảng cho trước, đường phân giác",
+"ds": [
+[
+"Ví dụ 7",
+"10H-10-07"
+],
+[
+"Ví dụ 8",
+"10H-10-08"
 ]
 ]
 },
