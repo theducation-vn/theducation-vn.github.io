@@ -18113,6 +18113,14 @@
 "12H-01-02B": "6yLBCsVoUds@428",
 "12H-01-02C": "6yLBCsVoUds@471",
 "12H-01-02D": "6yLBCsVoUds@512",
+"12H-01-03": "z9ds3VcMcek@34",
+"12H-01-03B": "z9ds3VcMcek@153",
+"12H-01-03C": "z9ds3VcMcek@181",
+"12H-01-03D": "z9ds3VcMcek@213",
+"12H-01-04": "z9ds3VcMcek@315",
+"12H-01-04B": "z9ds3VcMcek@395",
+"12H-01-04C": "z9ds3VcMcek@433",
+"12H-01-04D": "z9ds3VcMcek@477",
 "12H-01-D1": {
 "ten": "Dạng 1. Khối chóp có cạnh bên vuông góc với đáy",
 "ds": [
@@ -18123,6 +18131,19 @@
 [
 "Ví dụ 2",
 "12H-01-02"
+]
+]
+},
+"12H-01-D2": {
+"ten": "Dạng 2. Khối chóp có mặt bên vuông góc với đáy",
+"ds": [
+[
+"Ví dụ 3",
+"12H-01-03"
+],
+[
+"Ví dụ 4",
+"12H-01-04"
 ]
 ]
 },
