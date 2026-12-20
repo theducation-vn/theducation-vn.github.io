@@ -4553,6 +4553,14 @@
 "10H-06-04B": "VidR6OsF3Mk@351",
 "10H-06-04C": "VidR6OsF3Mk@406",
 "10H-06-04D": "VidR6OsF3Mk@421",
+"10H-06-05": "xiMDpZJ9Mi8@37",
+"10H-06-05B": "xiMDpZJ9Mi8@147",
+"10H-06-05C": "xiMDpZJ9Mi8@173",
+"10H-06-05D": "xiMDpZJ9Mi8@224",
+"10H-06-06": "xiMDpZJ9Mi8@252",
+"10H-06-06B": "xiMDpZJ9Mi8@332",
+"10H-06-06C": "xiMDpZJ9Mi8@358",
+"10H-06-06D": "xiMDpZJ9Mi8@376",
 "10H-06-D1": {
 "ten": "Dạng 1. Dựng vectơ, rút gọn biểu thức và tính độ dài",
 "ds": [
@@ -4576,6 +4584,19 @@
 [
 "Ví dụ 4",
 "10H-06-04"
+]
+]
+},
+"10H-06-D3": {
+"ten": "Dạng 3. Chứng minh ba điểm thẳng hàng, hai đường thẳng song song",
+"ds": [
+[
+"Ví dụ 5",
+"10H-06-05"
+],
+[
+"Ví dụ 6",
+"10H-06-06"
 ]
 ]
 },
