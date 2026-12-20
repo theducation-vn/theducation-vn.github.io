@@ -9438,6 +9438,13 @@
 "11H-06-02": "jZPn1yLHRFc@248",
 "11H-06-02B": "jZPn1yLHRFc@392",
 "11H-06-02C": "jZPn1yLHRFc@440",
+"11H-06-03": "d7_lgSMGD1I@37",
+"11H-06-03B": "d7_lgSMGD1I@143",
+"11H-06-03C": "d7_lgSMGD1I@192",
+"11H-06-04": "d7_lgSMGD1I@238",
+"11H-06-04B": "d7_lgSMGD1I@316",
+"11H-06-04C": "d7_lgSMGD1I@346",
+"11H-06-04D": "d7_lgSMGD1I@432",
 "11H-06-05": "wF96lj2M3Zg@35",
 "11H-06-05B": "wF96lj2M3Zg@169",
 "11H-06-05C": "wF96lj2M3Zg@200",
@@ -9454,6 +9461,19 @@
 [
 "Ví dụ 2",
 "11H-06-02"
+]
+]
+},
+"11H-06-D2": {
+"ten": "Dạng 2. Tìm giao tuyến nhờ đường thẳng song song với mặt phẳng",
+"ds": [
+[
+"Ví dụ 3",
+"11H-06-03"
+],
+[
+"Ví dụ 4",
+"11H-06-04"
 ]
 ]
 },
