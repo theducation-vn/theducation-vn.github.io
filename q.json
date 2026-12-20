@@ -18183,6 +18183,16 @@
 "12H-03-04B": "BBeRwlVyi68@362",
 "12H-03-04C": "BBeRwlVyi68@386",
 "12H-03-04D": "BBeRwlVyi68@415",
+"12H-03-05": "rvag9vBxbLM@34",
+"12H-03-05B": "rvag9vBxbLM@170",
+"12H-03-05C": "rvag9vBxbLM@210",
+"12H-03-05D": "rvag9vBxbLM@227",
+"12H-03-06": "rvag9vBxbLM@283",
+"12H-03-06B": "rvag9vBxbLM@367",
+"12H-03-06C": "rvag9vBxbLM@389",
+"12H-03-07": "rvag9vBxbLM@455",
+"12H-03-07B": "rvag9vBxbLM@534",
+"12H-03-07C": "rvag9vBxbLM@565",
 "12H-03-D1": {
 "ten": "Dạng 1. Khối lăng trụ đứng, khối lăng trụ đều",
 "ds": [
@@ -18206,6 +18216,23 @@
 [
 "Ví dụ 4",
 "12H-03-04"
+]
+]
+},
+"12H-03-D3": {
+"ten": "Dạng 3. Khối lăng trụ xiên, khối hộp xiên",
+"ds": [
+[
+"Ví dụ 5",
+"12H-03-05"
+],
+[
+"Ví dụ 6",
+"12H-03-06"
+],
+[
+"Ví dụ 7",
+"12H-03-07"
 ]
 ]
 },
