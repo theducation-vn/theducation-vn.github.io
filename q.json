@@ -18105,6 +18105,27 @@
 "12-OT91-48": "eSmZgiksAec@4778",
 "12-OT91-49": "eSmZgiksAec@4896",
 "12-OT91-50": "eSmZgiksAec@5029",
+"12H-01-01": "6yLBCsVoUds@34",
+"12H-01-01B": "6yLBCsVoUds@144",
+"12H-01-01C": "6yLBCsVoUds@173",
+"12H-01-01D": "6yLBCsVoUds@274",
+"12H-01-02": "6yLBCsVoUds@331",
+"12H-01-02B": "6yLBCsVoUds@428",
+"12H-01-02C": "6yLBCsVoUds@471",
+"12H-01-02D": "6yLBCsVoUds@512",
+"12H-01-D1": {
+"ten": "Dạng 1. Khối chóp có cạnh bên vuông góc với đáy",
+"ds": [
+[
+"Ví dụ 1",
+"12H-01-01"
+],
+[
+"Ví dụ 2",
+"12H-01-02"
+]
+]
+},
 "5-01-01": "xON07xgghKM@32",
 "5-01-01B": "xON07xgghKM@88",
 "5-01-02": "xON07xgghKM@122",
