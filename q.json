@@ -18175,6 +18175,14 @@
 "12H-03-02": "MvdmzVkgRUg@281",
 "12H-03-02B": "MvdmzVkgRUg@366",
 "12H-03-02C": "MvdmzVkgRUg@422",
+"12H-03-03": "BBeRwlVyi68@35",
+"12H-03-03B": "BBeRwlVyi68@129",
+"12H-03-03C": "BBeRwlVyi68@174",
+"12H-03-03D": "BBeRwlVyi68@233",
+"12H-03-04": "BBeRwlVyi68@267",
+"12H-03-04B": "BBeRwlVyi68@362",
+"12H-03-04C": "BBeRwlVyi68@386",
+"12H-03-04D": "BBeRwlVyi68@415",
 "12H-03-D1": {
 "ten": "Dạng 1. Khối lăng trụ đứng, khối lăng trụ đều",
 "ds": [
@@ -18185,6 +18193,19 @@
 [
 "Ví dụ 2",
 "12H-03-02"
+]
+]
+},
+"12H-03-D2": {
+"ten": "Dạng 2. Khối hộp đứng, khối hộp chữ nhật, khối lập phương",
+"ds": [
+[
+"Ví dụ 3",
+"12H-03-03"
+],
+[
+"Ví dụ 4",
+"12H-03-04"
 ]
 ]
 },
