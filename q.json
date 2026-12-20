@@ -4393,6 +4393,14 @@
 "10H-04-06": "RzmDqwXKbtI@201",
 "10H-04-06B": "RzmDqwXKbtI@275",
 "10H-04-06C": "RzmDqwXKbtI@303",
+"10H-04-07": "mJR6NzsHJ44@32",
+"10H-04-07B": "mJR6NzsHJ44@112",
+"10H-04-07C": "mJR6NzsHJ44@129",
+"10H-04-07D": "mJR6NzsHJ44@177",
+"10H-04-08": "mJR6NzsHJ44@197",
+"10H-04-08B": "mJR6NzsHJ44@287",
+"10H-04-08C": "mJR6NzsHJ44@299",
+"10H-04-08D": "mJR6NzsHJ44@323",
 "10H-04-D1": {
 "ten": "Dạng 1. Đo chiều cao (góc nâng, góc hạ)",
 "ds": [
@@ -4429,6 +4437,19 @@
 [
 "Ví dụ 6",
 "10H-04-06"
+]
+]
+},
+"10H-04-D4": {
+"ten": "Dạng 4. Diện tích, chu vi mảnh đất",
+"ds": [
+[
+"Ví dụ 7",
+"10H-04-07"
+],
+[
+"Ví dụ 8",
+"10H-04-08"
 ]
 ]
 },
