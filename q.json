@@ -4616,6 +4616,18 @@
 "10H-07-04B": "aEp-saUf9YU@312",
 "10H-07-04C": "aEp-saUf9YU@327",
 "10H-07-04D": "aEp-saUf9YU@352",
+"10H-07-05": "wF4lL1LVu1E@36",
+"10H-07-05B": "wF4lL1LVu1E@129",
+"10H-07-05C": "wF4lL1LVu1E@147",
+"10H-07-06": "wF4lL1LVu1E@238",
+"10H-07-06B": "wF4lL1LVu1E@315",
+"10H-07-06C": "wF4lL1LVu1E@386",
+"10H-07-06D": "wF4lL1LVu1E@396",
+"10H-07-07": "wF4lL1LVu1E@465",
+"10H-07-07B": "wF4lL1LVu1E@525",
+"10H-07-07C": "wF4lL1LVu1E@551",
+"10H-07-07D": "wF4lL1LVu1E@580",
+"10H-07-07E": "wF4lL1LVu1E@596",
 "10H-07-D1": {
 "ten": "Dạng 1. Phân tích vectơ theo hai vectơ không cùng phương",
 "ds": [
@@ -4639,6 +4651,23 @@
 [
 "Ví dụ 4",
 "10H-07-04"
+]
+]
+},
+"10H-07-D3": {
+"ten": "Dạng 3. Thẳng hàng, tỉ số bằng phân tích vectơ; tập hợp điểm",
+"ds": [
+[
+"Ví dụ 5",
+"10H-07-05"
+],
+[
+"Ví dụ 6",
+"10H-07-06"
+],
+[
+"Ví dụ 7",
+"10H-07-07"
 ]
 ]
 },
