@@ -18928,6 +18928,13 @@
 "12H-12-06": "cZ1amv6xFUQ@237",
 "12H-12-06B": "cZ1amv6xFUQ@368",
 "12H-12-06C": "cZ1amv6xFUQ@420",
+"12H-12-07": "kYpEAs9rG0c@39",
+"12H-12-07B": "kYpEAs9rG0c@180",
+"12H-12-07C": "kYpEAs9rG0c@234",
+"12H-12-08": "kYpEAs9rG0c@289",
+"12H-12-08B": "kYpEAs9rG0c@402",
+"12H-12-08C": "kYpEAs9rG0c@437",
+"12H-12-08D": "kYpEAs9rG0c@490",
 "12H-12-D1": {
 "ten": "Dạng 1. Góc giữa hai đường thẳng",
 "ds": [
@@ -18964,6 +18971,19 @@
 [
 "Ví dụ 6",
 "12H-12-06"
+]
+]
+},
+"12H-12-D4": {
+"ten": "Dạng 4. Gắn hệ trục tọa độ để tính góc trong hình chóp, lăng trụ",
+"ds": [
+[
+"Ví dụ 7",
+"12H-12-07"
+],
+[
+"Ví dụ 8",
+"12H-12-08"
 ]
 ]
 },
