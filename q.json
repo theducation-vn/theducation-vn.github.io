@@ -18767,6 +18767,13 @@
 "12H-10-06B": "H-U9OQm0eGg@363",
 "12H-10-06C": "H-U9OQm0eGg@429",
 "12H-10-06D": "H-U9OQm0eGg@461",
+"12H-10-07": "0sutDIfDtvg@32",
+"12H-10-07B": "0sutDIfDtvg@124",
+"12H-10-07C": "0sutDIfDtvg@168",
+"12H-10-07D": "0sutDIfDtvg@190",
+"12H-10-08": "0sutDIfDtvg@220",
+"12H-10-08B": "0sutDIfDtvg@318",
+"12H-10-08C": "0sutDIfDtvg@346",
 "12H-10-D1": {
 "ten": "Dạng 1. Vectơ pháp tuyến, cặp vectơ chỉ phương",
 "ds": [
@@ -18803,6 +18810,19 @@
 [
 "Ví dụ 6",
 "12H-10-06"
+]
+]
+},
+"12H-10-D4": {
+"ten": "Dạng 4. Khoảng cách từ một điểm đến một mặt phẳng",
+"ds": [
+[
+"Ví dụ 7",
+"12H-10-07"
+],
+[
+"Ví dụ 8",
+"12H-10-08"
 ]
 ]
 },
