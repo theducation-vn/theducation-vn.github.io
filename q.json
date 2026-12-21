@@ -18994,6 +18994,13 @@
 "12H-13-02B": "rcLHJhJCM_A@351",
 "12H-13-02C": "rcLHJhJCM_A@383",
 "12H-13-02D": "rcLHJhJCM_A@402",
+"12H-13-03": "XM5TZ1BUxUA@31",
+"12H-13-03B": "XM5TZ1BUxUA@122",
+"12H-13-03C": "XM5TZ1BUxUA@137",
+"12H-13-03D": "XM5TZ1BUxUA@189",
+"12H-13-04": "XM5TZ1BUxUA@242",
+"12H-13-04B": "XM5TZ1BUxUA@323",
+"12H-13-04C": "XM5TZ1BUxUA@390",
 "12H-13-D1": {
 "ten": "Dạng 1. Tâm, bán kính, nhận dạng phương trình mặt cầu",
 "ds": [
@@ -19004,6 +19011,19 @@
 [
 "Ví dụ 2",
 "12H-13-02"
+]
+]
+},
+"12H-13-D2": {
+"ten": "Dạng 2. Lập phương trình mặt cầu",
+"ds": [
+[
+"Ví dụ 3",
+"12H-13-03"
+],
+[
+"Ví dụ 4",
+"12H-13-04"
 ]
 ]
 },
