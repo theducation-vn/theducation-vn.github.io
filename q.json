@@ -18506,6 +18506,13 @@
 "12H-07-02B": "-PflNmDxjNk@206",
 "12H-07-02C": "-PflNmDxjNk@223",
 "12H-07-02D": "-PflNmDxjNk@260",
+"12H-07-03": "feJDiA5HueQ@31",
+"12H-07-03B": "feJDiA5HueQ@100",
+"12H-07-03C": "feJDiA5HueQ@140",
+"12H-07-03D": "feJDiA5HueQ@160",
+"12H-07-04": "feJDiA5HueQ@181",
+"12H-07-04B": "feJDiA5HueQ@273",
+"12H-07-04C": "feJDiA5HueQ@305",
 "12H-07-D1": {
 "ten": "Dạng 1. Tọa độ của điểm, hình chiếu, điểm đối xứng",
 "ds": [
@@ -18516,6 +18523,19 @@
 [
 "Ví dụ 2",
 "12H-07-02"
+]
+]
+},
+"12H-07-D2": {
+"ten": "Dạng 2. Tọa độ của vectơ",
+"ds": [
+[
+"Ví dụ 3",
+"12H-07-03"
+],
+[
+"Ví dụ 4",
+"12H-07-04"
 ]
 ]
 },
