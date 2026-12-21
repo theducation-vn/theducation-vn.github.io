@@ -18392,6 +18392,14 @@
 "12H-05-04B": "hq_a1mL59RQ@365",
 "12H-05-04C": "hq_a1mL59RQ@376",
 "12H-05-04D": "hq_a1mL59RQ@413",
+"12H-05-05": "vnRoeZL9Q7U@36",
+"12H-05-05B": "vnRoeZL9Q7U@135",
+"12H-05-05C": "vnRoeZL9Q7U@166",
+"12H-05-05D": "vnRoeZL9Q7U@209",
+"12H-05-06": "vnRoeZL9Q7U@287",
+"12H-05-06B": "vnRoeZL9Q7U@384",
+"12H-05-06C": "vnRoeZL9Q7U@428",
+"12H-05-06D": "vnRoeZL9Q7U@504",
 "12H-05-D1": {
 "ten": "Dạng 1. Khối hộp, khối lăng trụ và khối ghép",
 "ds": [
@@ -18415,6 +18423,19 @@
 [
 "Ví dụ 4",
 "12H-05-04"
+]
+]
+},
+"12H-05-D3": {
+"ten": "Dạng 3. Cắt, gấp tấm bìa, tấm tôn để được thể tích lớn nhất",
+"ds": [
+[
+"Ví dụ 5",
+"12H-05-05"
+],
+[
+"Ví dụ 6",
+"12H-05-06"
 ]
 ]
 },
