@@ -18921,6 +18921,13 @@
 "12H-12-04": "P3upzw9oCAQ@244",
 "12H-12-04B": "P3upzw9oCAQ@298",
 "12H-12-04C": "P3upzw9oCAQ@324",
+"12H-12-05": "cZ1amv6xFUQ@35",
+"12H-12-05B": "cZ1amv6xFUQ@149",
+"12H-12-05C": "cZ1amv6xFUQ@170",
+"12H-12-05D": "cZ1amv6xFUQ@184",
+"12H-12-06": "cZ1amv6xFUQ@237",
+"12H-12-06B": "cZ1amv6xFUQ@368",
+"12H-12-06C": "cZ1amv6xFUQ@420",
 "12H-12-D1": {
 "ten": "Dạng 1. Góc giữa hai đường thẳng",
 "ds": [
@@ -18944,6 +18951,19 @@
 [
 "Ví dụ 4",
 "12H-12-04"
+]
+]
+},
+"12H-12-D3": {
+"ten": "Dạng 3. Góc giữa hai mặt phẳng, ứng dụng thực tế",
+"ds": [
+[
+"Ví dụ 5",
+"12H-12-05"
+],
+[
+"Ví dụ 6",
+"12H-12-06"
 ]
 ]
 },
