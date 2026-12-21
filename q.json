@@ -18598,6 +18598,14 @@
 "12H-08-04": "cpuqmbDe5g8@199",
 "12H-08-04B": "cpuqmbDe5g8@317",
 "12H-08-04C": "cpuqmbDe5g8@353",
+"12H-08-05": "3vgpNGLPHLs@36",
+"12H-08-05B": "3vgpNGLPHLs@133",
+"12H-08-05C": "3vgpNGLPHLs@145",
+"12H-08-05D": "3vgpNGLPHLs@184",
+"12H-08-06": "3vgpNGLPHLs@199",
+"12H-08-06B": "3vgpNGLPHLs@291",
+"12H-08-06C": "3vgpNGLPHLs@325",
+"12H-08-06D": "3vgpNGLPHLs@339",
 "12H-08-D1": {
 "ten": "Dạng 1. Phép toán vectơ, trung điểm, trọng tâm",
 "ds": [
@@ -18621,6 +18629,19 @@
 [
 "Ví dụ 4",
 "12H-08-04"
+]
+]
+},
+"12H-08-D3": {
+"ten": "Dạng 3. Tích vô hướng, độ dài, góc, hình dạng tam giác",
+"ds": [
+[
+"Ví dụ 5",
+"12H-08-05"
+],
+[
+"Ví dụ 6",
+"12H-08-06"
 ]
 ]
 },
