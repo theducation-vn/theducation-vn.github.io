@@ -19059,6 +19059,13 @@
 "12H-14-03B": "ePdd62H_Dg0@509",
 "12H-14-03C": "ePdd62H_Dg0@555",
 "12H-14-03D": "ePdd62H_Dg0@585",
+"12H-14-04": "mMVIA2VnkMU@36",
+"12H-14-04B": "mMVIA2VnkMU@134",
+"12H-14-04C": "mMVIA2VnkMU@177",
+"12H-14-04D": "mMVIA2VnkMU@234",
+"12H-14-05": "mMVIA2VnkMU@263",
+"12H-14-05B": "mMVIA2VnkMU@406",
+"12H-14-05C": "mMVIA2VnkMU@445",
 "12H-14-D1": {
 "ten": "Dạng 1. Cực trị độ dài, tổng khoảng cách",
 "ds": [
@@ -19073,6 +19080,19 @@
 [
 "Ví dụ 3",
 "12H-14-03"
+]
+]
+},
+"12H-14-D2": {
+"ten": "Dạng 2. Cực trị biểu thức vectơ, mặt cầu",
+"ds": [
+[
+"Ví dụ 4",
+"12H-14-04"
+],
+[
+"Ví dụ 5",
+"12H-14-05"
 ]
 ]
 },
