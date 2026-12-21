@@ -19001,6 +19001,14 @@
 "12H-13-04": "XM5TZ1BUxUA@242",
 "12H-13-04B": "XM5TZ1BUxUA@323",
 "12H-13-04C": "XM5TZ1BUxUA@390",
+"12H-13-05": "DQ4MXQNeZQ0@33",
+"12H-13-05B": "DQ4MXQNeZQ0@139",
+"12H-13-05C": "DQ4MXQNeZQ0@171",
+"12H-13-05D": "DQ4MXQNeZQ0@194",
+"12H-13-06": "DQ4MXQNeZQ0@241",
+"12H-13-06B": "DQ4MXQNeZQ0@293",
+"12H-13-06C": "DQ4MXQNeZQ0@314",
+"12H-13-06D": "DQ4MXQNeZQ0@340",
 "12H-13-D1": {
 "ten": "Dạng 1. Tâm, bán kính, nhận dạng phương trình mặt cầu",
 "ds": [
@@ -19024,6 +19032,19 @@
 [
 "Ví dụ 4",
 "12H-13-04"
+]
+]
+},
+"12H-13-D3": {
+"ten": "Dạng 3. Vị trí tương đối, toán thực tế",
+"ds": [
+[
+"Ví dụ 5",
+"12H-13-05"
+],
+[
+"Ví dụ 6",
+"12H-13-06"
 ]
 ]
 },
