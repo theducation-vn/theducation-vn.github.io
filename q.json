@@ -18513,6 +18513,12 @@
 "12H-07-04": "feJDiA5HueQ@181",
 "12H-07-04B": "feJDiA5HueQ@273",
 "12H-07-04C": "feJDiA5HueQ@305",
+"12H-07-05": "1Kg6OUNJIRk@33",
+"12H-07-05B": "1Kg6OUNJIRk@133",
+"12H-07-05C": "1Kg6OUNJIRk@151",
+"12H-07-06": "1Kg6OUNJIRk@198",
+"12H-07-06B": "1Kg6OUNJIRk@261",
+"12H-07-06C": "1Kg6OUNJIRk@304",
 "12H-07-D1": {
 "ten": "Dạng 1. Tọa độ của điểm, hình chiếu, điểm đối xứng",
 "ds": [
@@ -18536,6 +18542,19 @@
 [
 "Ví dụ 4",
 "12H-07-04"
+]
+]
+},
+"12H-07-D3": {
+"ten": "Dạng 3. Tọa độ các đỉnh của hình hộp",
+"ds": [
+[
+"Ví dụ 5",
+"12H-07-05"
+],
+[
+"Ví dụ 6",
+"12H-07-06"
 ]
 ]
 },
