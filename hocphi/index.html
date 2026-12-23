@@ -139,7 +139,7 @@ td.r,th.r{text-align:right;white-space:nowrap}td small{color:var(--gray);font-si
   <div id="hsInfo"></div>
   <div id="uuDai"></div>
   <div class="hd"><ul>
-    <li id="liMoi">Chọn <b>ngày con bắt đầu học</b> (kể cả buổi học thử). Học phí tính theo số ca từ ngày đó đến hết kỳ (<span id="kyDen"></span>). Vào giữa kỳ thì con được học bù phần còn thiếu với trợ giảng, trung tâm trao đổi riêng.</li>
+    <li id="liMoi">Chọn <b>ngày con bắt đầu học</b> (kể cả buổi học thử). Học phí tính theo số ca từ ngày đó đến hết kỳ (<span id="kyDen"></span>). Phụ huynh muốn con <b>học bù riêng</b> những bài chưa học thì trao đổi với giáo viên hoặc nhắn Zalo thầy Hoàng <b>0379 250 568</b>.</li>
     <li>Mỗi môn chọn <b>lớp</b> (không học thì chọn <b>Không học</b>) và <b>hình thức học</b>. Giá trên nút là học phí một ca 90 phút.</li>
     <li id="goiY">Lớp và hình thức đã <b>đánh dấu sẵn</b> theo việc học hiện tại của con, chỉ sửa nếu có thay đổi.</li>
     <li>Ba hình thức học:<ul>
@@ -304,14 +304,6 @@ function chep(t,b){(navigator.clipboard?navigator.clipboard.writeText(t):Promise
 function phieu(p){
   var hanTxt=p.qrs&&p.qrs.length?p.qrs[0].han:p.han, moi=S.hs&&S.hs.moi;
   var h='<h2>Bước 3. Phiếu báo học phí</h2><p class="sub">'+esc(p.ky)+' · Đăng ký lúc '+esc(p.luc)+'</p>';
-  var thang=p.qrs&&p.qrs.length>1;
-  h+='<div class="hd"><ul>'+(p.tong>0?
-    '<li><b>Chuyển khoản</b>: quét mã QR bên dưới bằng ứng dụng ngân hàng (hoặc chép số tài khoản, số tiền, nội dung). <b>Giữ nguyên nội dung</b> chuyển khoản. Hạn nộp: <b>'+esc(hanTxt)+'</b>.</li>'+
-    (thang?'<li><b>Tháng sau</b>: lưu mã QR tháng sau, chuyển khoản muộn nhất ngày mùng 5 của tháng đó. Mất mã thì vào lại trang này để tạo lại.</li>':'')+
-    '<li><b>Lưu phiếu</b>: chụp màn hình hoặc bấm giữ mã QR để lưu ảnh. Học phí được ghi nhận khi tiền đã vào tài khoản trung tâm.</li>':
-    '<li>Kỳ này con không phải nộp thêm học phí.</li>')+
-    (moi?'<li><b>Học sinh mới</b>: nhắn Zalo thầy Hoàng <b>0379 250 568</b> (họ tên, khối của con) để vào nhóm lớp. Lịch học ở cuối phiếu, bấm giữ ảnh để lưu.</li>':'')+
-    '<li>Đổi lớp, đổi hình thức: vào lại trang này đăng ký lại trước khi chuyển khoản. Anh chị em ruột: mỗi con đăng ký riêng.</li></ul></div>';
   h+='<div class="chip"><div><div class="ph"><span>Học sinh</span><b>'+esc(p.hs.ten)+'</b></div><div class="ph"><span>Mã học sinh</span><b>'+esc(p.hs.ma)+' – khối '+p.hs.khoi+'</b></div>'+
     (p.bat_dau?'<div class="ph"><span>Bắt đầu học</span><b>'+esc(p.bat_dau)+'</b></div>':'')+'</div></div>';
   h+='<table><tr><th>Lớp</th><th class="r">Số ca × đơn giá</th><th class="r">Thành tiền</th></tr>';
@@ -330,9 +322,9 @@ function phieu(p){
       h+='<div class="note'+(i?' x':'')+'">Số tiền <b>'+vnd(q.so*1000)+'</b>, hạn nộp: <b>'+esc(q.han)+'</b>.</div>';
       h+=tkH(q.so,q.nd);dsQr.push(['qr'+i,q.qr])});
   }
-  else if(p.qr){h+='<div class="qrt">Quét mã QR để chuyển khoản</div><div id="qr0" class="qrb"></div>';
+  else if(p.qr){h+='<div class="qrt">Quét mã QR để chuyển khoản</div><div id="qr0" class="qrb"></div><div class="note">Hạn nộp: <b>'+esc(p.han)+'</b>. Giữ nguyên nội dung chuyển khoản.</div>';
     h+=tkH(p.so_qr,p.nd);dsQr.push(['qr0',p.qr])}
-  if(moi)h+='<div class="qrt">Lịch học khối '+p.hs.khoi+'</div>'+anhLich(p.hs.khoi);
+  else h+='<div class="note">Kỳ này con không phải nộp thêm học phí.</div>';
   $('phieu').innerHTML=h;
   dsQr.forEach(function(x){try{var q=qrcode(0,'M');q.addData(x[1]);q.make();$(x[0]).innerHTML=q.createImgTag(8,8)}catch(e){$(x[0]).innerHTML='<div class="err">Không hiện được mã QR, phụ huynh chuyển khoản theo thông tin bên dưới.</div>'}});
   ve(3);
