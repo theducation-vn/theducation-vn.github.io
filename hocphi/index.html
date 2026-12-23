@@ -104,17 +104,8 @@ td.r,th.r{text-align:right;white-space:nowrap}td small{color:var(--gray);font-si
 .hide{display:none!important}
 .hd{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;margin:6px 0 4px;font-size:14.5px;line-height:1.55;color:#22314f}
 .hd .t{font-weight:800;color:var(--navy);margin-bottom:6px;font-size:15px}
-.hd ol{margin:0;padding-left:20px}.hd li{margin:4px 0}
-.ht3{display:grid;gap:8px;margin-top:12px}
-.ht3 .h{border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.5;border:1.5px solid var(--line);background:#fff}
-.ht3 .h b.n{display:inline-block;min-width:22px;height:22px;border-radius:11px;text-align:center;line-height:22px;font-size:12.5px;margin-right:6px;background:var(--navy);color:#fff}
-.ht3 .h.k{border-color:#2e8b57;background:#effaf3}.ht3 .h.k b.n{background:#2e8b57}
-.ht3 .h.v{border-color:#d9a441;background:#fffaf0}.ht3 .h.v b.n{background:#b7791f}
-.ht3 .h .tg{font-size:12px;font-weight:700;border-radius:6px;padding:1px 7px;margin-left:6px}
-.ht3 .h.k .tg{background:#2e8b57;color:#fff}.ht3 .h.v .tg{background:#f3e0b5;color:#7a4b00}
+.hd ul{margin:0;padding-left:18px}.hd li{margin:5px 0}.hd ul ul{margin-top:3px}.hd ul ul li{margin:2px 0}
 .lichimg{display:block;width:100%;border-radius:12px;margin-top:10px;border:1px solid var(--line)}
-.tiep{background:#effaf3;border:1.5px solid #2e8b57;border-radius:14px;padding:12px 14px;margin-top:14px;font-size:14.5px;line-height:1.55}
-.tiep .t{font-weight:800;color:#1f6b41;margin-bottom:6px;font-size:15.5px}.tiep ol{margin:0;padding-left:20px}.tiep li{margin:5px 0}
 </style></head><body>
 <div class="top"><div class="in">
   <div class="brand">
@@ -130,10 +121,10 @@ td.r,th.r{text-align:right;white-space:nowrap}td small{color:var(--gray);font-si
 <!-- B1: tìm học sinh -->
 <div class="card" id="b1">
   <h2>Bước 1. Tìm tên con</h2>
-  <div class="hd"><div class="t">Phụ huynh làm như sau:</div><ol>
-    <li>Bấm chọn <b>khối con đang học</b> trong năm học 2026–2027.</li>
-    <li>Gõ <b>họ và tên đầy đủ</b> của con, rồi bấm <b>Tìm</b>.</li>
-    <li>Thấy tên con: bấm vào tên rồi bấm <b>Tiếp theo</b>. Con là <b>học sinh mới</b>: trang sẽ hiện nút đăng ký học sinh mới.</li></ol></div>
+  <div class="hd"><ul>
+    <li>Chọn <b>khối</b> con học năm 2026–2027, gõ <b>họ tên</b> của con, bấm <b>Tìm</b>.</li>
+    <li>Thấy tên con: bấm vào tên, rồi bấm <b>Tiếp theo</b>.</li>
+    <li>Không thấy tên con, <b>kể cả khi con đã học ở trung tâm trước đây</b>: bấm <b>Đăng ký học sinh mới</b> và đăng ký như học sinh mới.</li></ul></div>
   <label class="lb">Con học khối</label>
   <input type="hidden" id="khoi"><div class="kh"><button type="button" onclick="chonKhoi(this,5)">5</button><button type="button" onclick="chonKhoi(this,6)">6</button><button type="button" onclick="chonKhoi(this,7)">7</button><button type="button" onclick="chonKhoi(this,8)">8</button><button type="button" onclick="chonKhoi(this,9)">9</button><button type="button" onclick="chonKhoi(this,10)">10</button><button type="button" onclick="chonKhoi(this,11)">11</button><button type="button" onclick="chonKhoi(this,12)">12</button></div>
   <label class="lb" for="hoTen">Họ và tên của con (có dấu hoặc không dấu)</label>
@@ -147,25 +138,21 @@ td.r,th.r{text-align:right;white-space:nowrap}td small{color:var(--gray);font-si
   <h2>Bước 2. Chọn lớp và hình thức học</h2>
   <div id="hsInfo"></div>
   <div id="uuDai"></div>
+  <div class="hd"><ul>
+    <li id="liMoi">Chọn <b>ngày con bắt đầu học</b> (kể cả buổi học thử). Học phí tính theo số ca từ ngày đó đến hết kỳ (<span id="kyDen"></span>). Vào giữa kỳ thì con được học bù phần còn thiếu với trợ giảng, trung tâm trao đổi riêng.</li>
+    <li>Mỗi môn chọn <b>lớp</b> (không học thì chọn <b>Không học</b>) và <b>hình thức học</b>. Giá trên nút là học phí một ca 90 phút.</li>
+    <li id="goiY">Lớp và hình thức đã <b>đánh dấu sẵn</b> theo việc học hiện tại của con, chỉ sửa nếu có thay đổi.</li>
+    <li>Ba hình thức học:<ul>
+      <li><b>Trực tiếp</b>: đến lớp tại trung tâm. Có từ một buổi học ở lớp là tính trực tiếp.</li>
+      <li><b>Online</b>: học qua Zoom cùng giờ với lớp, bật mic hoặc chat để hỏi bài. Chỉ chọn khi con học online <b>tất cả</b> các buổi.</li>
+      <li><b>Video</b>: xem video quay buổi học, hỏi bài trợ giảng vào buổi tối. Chỉ chọn khi con không sắp xếp được lịch.</li></ul></li>
+    <li>Kiểm tra <b>Tạm tính</b>, nhập số điện thoại, bấm <b>Xác nhận và lấy mã QR</b>.</li></ul></div>
   <div id="khuMoi" class="hide">
-    <label class="lb">Ngày con bắt đầu học (buổi học đầu tiên, kể cả buổi học thử)</label>
+    <label class="lb">Ngày con bắt đầu học</label>
     <div class="ngay3"><select id="bdNgay" onchange="datNgay()" aria-label="Ngày"></select><select id="bdThang" onchange="datNgay()" aria-label="Tháng"></select><select id="bdNam" onchange="datNgay()" aria-label="Năm"></select></div>
     <input type="hidden" id="batDau">
-    <div class="note x" style="margin-top:8px">Học phí tính theo số ca từ ngày bắt đầu học đến hết kỳ (<span id="kyDen"></span>).</div>
-    <div class="note x">Học sinh mới vào giữa kỳ được học bù riêng với trợ giảng hoặc giáo viên phần nội dung còn thiếu, chi phí phải chăng (trung tâm trao đổi riêng với phụ huynh).</div>
   </div>
-  <details class="tkb" id="tkb"><summary><span>Lịch học khối <span id="tkbKhoi"></span> (bấm giữ ảnh để lưu)</span></summary><div id="tkbNd"></div></details>
-  <div class="hd"><div class="t">Phụ huynh làm như sau:</div><ol>
-    <li>Với từng môn, bấm chọn <b>lớp con sẽ học</b> (môn con không học thì chọn <b>Không học</b>).</li>
-    <li>Ngay dưới tên lớp, bấm chọn <b>hình thức học</b>: Trực tiếp, Online hoặc Video (giải thích bên dưới). Giá ghi trên nút là học phí <b>một ca 90 phút</b>.</li>
-    <li>Kiểm tra số <b>Tạm tính</b>, nhập <b>số điện thoại phụ huynh</b>, rồi bấm <b>Xác nhận và lấy mã QR</b>.</li></ol>
-    <div id="goiY" style="margin-top:6px">Các lớp và hình thức đã được <b>đánh dấu sẵn</b> theo việc học hiện tại của con; phụ huynh chỉ sửa nếu có thay đổi.</div></div>
-  <div class="ht3">
-    <div class="h k"><b class="n">1</b><b>Trực tiếp</b><span class="tg">Khuyến khích</span><br>Con đến học tại trung tâm theo lịch của lớp, được thầy cô giảng và chữa bài trực tiếp. Chỉ cần có buổi học ở lớp là tính hình thức trực tiếp.</div>
-    <div class="h"><b class="n">2</b><b>Online qua Zoom</b><br>Con học cùng giờ với lớp qua Zoom, xem thầy cô giảng trực tiếp, bật mic hoặc chat để hỏi bài. Chỉ chọn online khi con học online <b>toàn bộ</b> các buổi trong kỳ.</div>
-    <div class="h v"><b class="n">3</b><b>Học qua video</b><span class="tg">Không khuyến khích</span><br>Con xem video quay lại buổi học, không hỏi bài được ngay trong giờ học. Chỉ chọn khi con không thể sắp xếp được lịch học trực tiếp hay online.</div>
-    <div class="note x" style="margin-top:0">Mọi buổi học đều được quay video; trợ giảng hỗ trợ hỏi bài mỗi tối cho học sinh cả ba hình thức.</div>
-  </div>
+  <details class="tkb" id="tkb"><summary><span>Lịch học khối <span id="tkbKhoi"></span></span></summary><div id="tkbNd"></div></details>
   <div id="dsMon"></div>
   <label class="lb" for="sdt">Số điện thoại phụ huynh</label>
   <input type="tel" id="sdt" inputmode="tel" placeholder="Số điện thoại để Trung tâm liên hệ">
@@ -190,7 +177,7 @@ var THU = {T2:'Thứ 2',T3:'Thứ 3',T4:'Thứ 4',T5:'Thứ 5',T6:'Thứ 6',T7:'
 function $(i){return document.getElementById(i)}
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function vnd(n){return Number(n).toLocaleString('vi-VN')+' đ'}
-function ve(b){$('khuyen').classList.toggle('hide',b===3);['b1','b2','b3'].forEach(function(x,i){$(x).classList.toggle('hide',i+1!==b)});
+function ve(b){$('khuyen').classList.toggle('hide',b!==1);['b1','b2','b3'].forEach(function(x,i){$(x).classList.toggle('hide',i+1!==b)});
   [1,2,3].forEach(function(i){$('s'+i).className='st'+(i===b?' on':i<b?' xong':'')});window.scrollTo(0,0)}
 var API='https://script.google.com/macros/s/AKfycbyNskQAQNkakyvFx1AVCwwidWsRONwOr_wSYKeXIpX9qb1Vsr7vaZAd2IHU7q5KvERY/exec', ANH_LICH='https://theducation-vn.github.io/hocphi/lich/khoi';
 function goi(fn,args,ok,nut){if(nut)nut.disabled=true;
@@ -227,11 +214,10 @@ function tim(){
       h+='<label class="lb">'+(r.ds.length>1?'Chọn đúng tên của con:':'Đã tìm thấy:')+'</label>';
       r.ds.forEach(function(x,i){h+='<div class="hs" id="hs'+i+'" onclick="chonHs('+i+')"><span class="o"></span><div><b>'+esc(x.ten)+'</b>'+(x.phan_biet?' – '+esc(x.phan_biet):'')+'<small>'+(x.lop?'Đang học: '+esc(x.lop):'')+'</small></div></div>'});
       h+='<button class="btn p" id="btTiep" onclick="tiep()" disabled>Tiếp theo</button>';
-      h+='<div class="note x">Không thấy đúng tên con? Phụ huynh kiểm tra lại khối, họ tên đầy đủ có dấu, hoặc nhắn Zalo 0379 250 568.</div>';
+      h+='<button class="btn l" onclick="hsMoi()">Không có tên con – Đăng ký học sinh mới</button>';
     } else {
-      h+='<div class="note">Chưa tìm thấy <b>'+esc(t)+'</b> trong danh sách học sinh khối '+k+' của Trung tâm. Phụ huynh kiểm tra lại khối và họ tên đầy đủ có dấu.</div>';
-      h+='<div class="note x">Nếu con là <b>học sinh mới</b>, bấm nút dưới để xác nhận và đăng ký lớp học.</div>';
-      h+='<button class="btn g" onclick="hsMoi()">Con là học sinh mới – Đăng ký ngay<small>'+esc(t)+' – khối '+k+'</small></button>';
+      h+='<div class="note">Chưa tìm thấy <b>'+esc(t)+'</b> trong khối '+k+'.</div>';
+      h+='<button class="btn g" onclick="hsMoi()">Đăng ký học sinh mới<small>'+esc(t)+' – khối '+k+'</small></button>';
     }
     $('kqTim').innerHTML=h;
     if(r.ds.length===1)chonHs(0);
@@ -256,8 +242,8 @@ function moB2(r){
   if(u.dieu_chinh)ud.push((u.dieu_chinh<0?'trừ ':'cộng thêm ')+'<b>'+vnd(Math.abs(u.dieu_chinh)*1000)+'</b>'+(u.ly_do?' ('+esc(u.ly_do)+')':' (điều chỉnh kỳ trước)'));
   Object.keys(S.db).forEach(function(l){ud.push(esc(l)+' theo thỏa thuận ('+esc(S.db[l].mo_ta)+')')});
   $('uuDai').innerHTML=(ud.length?'<div class="note">Học phí của con được áp dụng: '+ud.join('; ')+'. Số tạm tính bên dưới đã tính phần này.</div>':'')+
-    (S.theoThang?'<div class="note">Con <b>đóng học phí theo tháng</b>. Phiếu sẽ có mã QR của tháng này và mã QR tháng sau; học phí tháng sau nộp muộn nhất ngày mùng 5 của tháng đó.</div>':'');
-  $('khuMoi').classList.toggle('hide',!r.hs.moi);$('goiY').classList.toggle('hide',!!r.hs.moi);
+    (S.theoThang?'<div class="note">Con <b>đóng học phí theo tháng</b>: phiếu sẽ có mã QR tháng này và tháng sau.</div>':'');
+  $('khuMoi').classList.toggle('hide',!r.hs.moi);$('goiY').classList.toggle('hide',!!r.hs.moi);$('liMoi').classList.toggle('hide',!r.hs.moi);
   $('tkbKhoi').textContent=r.hs.khoi;$('tkbNd').innerHTML=anhLich(r.hs.khoi);$('tkb').open=!!r.hs.moi;
   if(r.hs.moi){moNgay();$('kyDen').textContent=r.ky_den}
   var nhom={},thu=[];S.lop.forEach(function(l){if(!nhom[l.mon]){nhom[l.mon]=[];thu.push(l.mon)}nhom[l.mon].push(l)});
@@ -317,13 +303,15 @@ function bangChu(n){if(n<=0)return'Không đồng';var dv=['','nghìn','triệu'
 function chep(t,b){(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Đã chép'},function(){prompt('Chép nội dung:',t)})}
 function phieu(p){
   var hanTxt=p.qrs&&p.qrs.length?p.qrs[0].han:p.han, moi=S.hs&&S.hs.moi;
-  var h='<h2>Bước 3. Phiếu báo học phí</h2><p class="sub">'+esc(p.ky)+'</p>';
-  if(p.tong>0)h+='<div class="tiep"><div class="t">Việc phụ huynh cần làm tiếp theo</div><ol>'+
-    '<li><b>Chuyển khoản</b>: mở ứng dụng ngân hàng, quét mã QR bên dưới (hoặc chép số tài khoản, số tiền, nội dung). <b>Giữ nguyên nội dung chuyển khoản</b> để trung tâm ghi nhận đúng cho con.</li>'+
-    '<li><b>Hạn nộp</b>: muộn nhất ngày '+esc(hanTxt)+'.</li>'+
-    '<li><b>Lưu phiếu</b>: chụp màn hình phiếu này hoặc bấm giữ mã QR để lưu ảnh. Học phí được ghi nhận khi tiền đã vào tài khoản trung tâm.</li>'+
-    (moi?'<li><b>Học sinh mới</b>: nhắn Zalo thầy Hoàng <b>0379 250 568</b> (ghi họ tên, khối của con) để được thêm vào nhóm lớp và hẹn lịch học bù nếu con vào giữa kỳ. Lịch học của khối ở cuối phiếu.</li>':'')+
-    '<li>Cần đổi lớp, đổi hình thức hoặc có thắc mắc: vào lại trang này đăng ký lại trước khi chuyển khoản, hoặc nhắn Zalo 0379 250 568.</li></ol></div>';
+  var h='<h2>Bước 3. Phiếu báo học phí</h2><p class="sub">'+esc(p.ky)+' · Đăng ký lúc '+esc(p.luc)+'</p>';
+  var thang=p.qrs&&p.qrs.length>1;
+  h+='<div class="hd"><ul>'+(p.tong>0?
+    '<li><b>Chuyển khoản</b>: quét mã QR bên dưới bằng ứng dụng ngân hàng (hoặc chép số tài khoản, số tiền, nội dung). <b>Giữ nguyên nội dung</b> chuyển khoản. Hạn nộp: <b>'+esc(hanTxt)+'</b>.</li>'+
+    (thang?'<li><b>Tháng sau</b>: lưu mã QR tháng sau, chuyển khoản muộn nhất ngày mùng 5 của tháng đó. Mất mã thì vào lại trang này để tạo lại.</li>':'')+
+    '<li><b>Lưu phiếu</b>: chụp màn hình hoặc bấm giữ mã QR để lưu ảnh. Học phí được ghi nhận khi tiền đã vào tài khoản trung tâm.</li>':
+    '<li>Kỳ này con không phải nộp thêm học phí.</li>')+
+    (moi?'<li><b>Học sinh mới</b>: nhắn Zalo thầy Hoàng <b>0379 250 568</b> (họ tên, khối của con) để vào nhóm lớp. Lịch học ở cuối phiếu, bấm giữ ảnh để lưu.</li>':'')+
+    '<li>Đổi lớp, đổi hình thức: vào lại trang này đăng ký lại trước khi chuyển khoản. Anh chị em ruột: mỗi con đăng ký riêng.</li></ul></div>';
   h+='<div class="chip"><div><div class="ph"><span>Học sinh</span><b>'+esc(p.hs.ten)+'</b></div><div class="ph"><span>Mã học sinh</span><b>'+esc(p.hs.ma)+' – khối '+p.hs.khoi+'</b></div>'+
     (p.bat_dau?'<div class="ph"><span>Bắt đầu học</span><b>'+esc(p.bat_dau)+'</b></div>':'')+'</div></div>';
   h+='<table><tr><th>Lớp</th><th class="r">Số ca × đơn giá</th><th class="r">Thành tiền</th></tr>';
@@ -339,14 +327,12 @@ function phieu(p){
   if(p.qrs&&p.qrs.length){
     p.qrs.forEach(function(q,i){var th='tháng '+Number(q.thang.split('/')[0])+'/'+q.thang.split('/')[1];
       h+='<div class="qrt">'+(i===0?'Quét mã QR để chuyển khoản học phí '+th:'Mã QR học phí '+th)+'</div><div id="qr'+i+'" class="qrb"></div>';
-      h+='<div class="note'+(i?' x':'')+'">Số tiền <b>'+vnd(q.so*1000)+'</b>, hạn nộp: <b>muộn nhất ngày '+esc(q.han)+'</b>.'+(i===0?' Mở ứng dụng ngân hàng, chọn <b>Quét QR</b>; số tiền và nội dung đã có sẵn, phụ huynh <b>giữ nguyên nội dung chuyển khoản</b>.':' Phụ huynh <b>bấm giữ vào mã QR để lưu ảnh</b> và chuyển khoản trước hạn này; nếu chưa lưu, sau này vào lại link đăng ký, tìm tên con và bấm xác nhận để tạo lại mã QR.')+'</div>';
+      h+='<div class="note'+(i?' x':'')+'">Số tiền <b>'+vnd(q.so*1000)+'</b>, hạn nộp: <b>'+esc(q.han)+'</b>.</div>';
       h+=tkH(q.so,q.nd);dsQr.push(['qr'+i,q.qr])});
-    if(p.qrs.length>1)h+='<div class="note">Con đóng học phí theo tháng. Đề nghị phụ huynh hoàn thành học phí của tháng sau <b>muộn nhất ngày mùng 5 của tháng đó</b>. Mã QR tháng sau đã có ở trên: phụ huynh lưu ảnh lại, hoặc sau này vào lại link này để tạo lại mã.</div>'}
-  else if(p.qr){h+='<div class="qrt">Quét mã QR để chuyển khoản</div><div id="qr0" class="qrb"></div><div class="note">Mở ứng dụng ngân hàng, chọn <b>Quét QR</b>. Số tiền và nội dung đã có sẵn, phụ huynh <b>giữ nguyên nội dung chuyển khoản</b>. Có thể bấm giữ vào mã QR để lưu ảnh. Hạn nộp: <b>'+esc(p.han)+'</b>.</div>';
+  }
+  else if(p.qr){h+='<div class="qrt">Quét mã QR để chuyển khoản</div><div id="qr0" class="qrb"></div>';
     h+=tkH(p.so_qr,p.nd);dsQr.push(['qr0',p.qr])}
-  else h+='<div class="note">Kỳ này con không phải nộp thêm học phí.</div>';
-  h+='<div class="note x">Đăng ký lúc '+esc(p.luc)+'. Trung tâm đã nhận đăng ký. Nếu cần đổi lớp hoặc hình thức học, phụ huynh vào lại trang này, tìm tên con và đăng ký lại trước khi chuyển khoản. Anh chị em ruột: mỗi con đăng ký và chuyển khoản riêng.</div>';
-  if(moi)h+='<div class="qrt">Lịch học khối '+p.hs.khoi+'</div><div class="note x">Bấm giữ vào ảnh để lưu lịch học của con.</div>'+anhLich(p.hs.khoi);
+  if(moi)h+='<div class="qrt">Lịch học khối '+p.hs.khoi+'</div>'+anhLich(p.hs.khoi);
   $('phieu').innerHTML=h;
   dsQr.forEach(function(x){try{var q=qrcode(0,'M');q.addData(x[1]);q.make();$(x[0]).innerHTML=q.createImgTag(8,8)}catch(e){$(x[0]).innerHTML='<div class="err">Không hiện được mã QR, phụ huynh chuyển khoản theo thông tin bên dưới.</div>'}});
   ve(3);
