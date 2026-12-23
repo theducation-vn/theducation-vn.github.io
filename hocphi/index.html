@@ -76,6 +76,17 @@ details.tkb summary:after{content:'Xem';font-size:13px;font-weight:600;color:var
 .op:first-of-type{border-top:0}.op input{width:19px;height:19px;margin-top:2px;accent-color:var(--navy);flex:none}
 .op .i{flex:1}.op .i b{color:#1d2433}.op .i small{display:block;color:var(--gray);font-size:13px;margin-top:3px;line-height:1.45}
 .op .i small.ca{color:var(--brown);font-weight:600}
+.op{border-radius:12px;padding:11px 8px;margin:0 -4px;border-top:0;transition:background .15s}
+.op+.op{margin-top:2px}.op:has(input:checked){background:#f1f5fc;box-shadow:inset 0 0 0 1.5px #c9d6ee}
+.op .t1{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.op .t1 b{font-size:15.5px}
+.op .t1 .ca{flex:none;font-size:12px;font-weight:700;color:#8a5a00;background:#fff3d6;border-radius:999px;padding:3px 9px;white-space:nowrap}
+.lh{display:grid;grid-template-columns:auto 1fr;column-gap:8px;row-gap:5px;margin-top:8px;font-size:13.5px;align-items:center}
+.lh .d{font-weight:700;color:var(--navy);background:#e8eef8;border-radius:6px;padding:2px 7px;font-size:12.5px;text-align:center;white-space:nowrap}
+.lh .g{color:#2b3448;font-weight:600;white-space:nowrap}
+.lh .gc{display:flex;flex-wrap:wrap;column-gap:8px;align-items:baseline;min-width:0}.lh .c{color:var(--gray);font-size:12px;white-space:nowrap}
+td .lh{margin-top:0}
+@media(max-width:385px){.op .t1 b{font-size:15px}.op .t1 .ca{font-size:11px;padding:2px 7px}.seg button{font-size:13px}.seg button small.gia{font-size:10.5px}}
 .seg{display:flex;gap:6px;margin-top:9px}
 .seg button{flex:1;padding:9px 4px;border-radius:10px;border:1.5px solid #d3d9e4;background:#fff;font-size:14px;color:var(--navy);font-weight:600;cursor:pointer;line-height:1.3}
 .seg button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
@@ -189,7 +200,7 @@ function goi(fn,args,ok,nut){if(nut)nut.disabled=true;
 function anhLich(k){return '<img class="lichimg" src="'+ANH_LICH+k+'.jpg" alt="Lịch học khối '+k+' – TH Education" loading="lazy">'}
 function gio(l){return String(l.gio||'').split(';').map(function(x){x=x.trim();var i=x.indexOf(' ');return i>0?{d:x.slice(0,i),g:x.slice(i+1)}:null}).filter(Boolean)}
 function caThu(l,d){var m=String(l.lich||'').match(new RegExp(d+':\\s*\\d+\\s*buổi\\s*x\\s*(\\d+)\\s*ca'));return m?+m[1]:0}
-function gioHtml(l){var g=gio(l);if(!g.length)return esc(l.lich);return g.map(function(x){var c=caThu(l,x.d);return esc((THU[x.d]||x.d)+': '+x.g+(c?' ('+c+' ca – '+c*90+' phút)':''))}).join('<br>')}
+function gioHtml(l){var g=gio(l);if(!g.length)return '<div class="lh"><span class="g">'+esc(l.lich)+'</span></div>';return '<div class="lh">'+g.map(function(x){var c=caThu(l,x.d);return '<span class="d">'+esc(THU[x.d]||x.d)+'</span><span class="gc"><span class="g">'+esc(x.g)+'</span><span class="c">'+(c?c+' ca · '+c*90+' phút':'')+'</span></span>'}).join('')+'</div>'}
 function gioTxt(l){var g=gio(l);return g.length?g.map(function(x){return (THU[x.d]||x.d)+': '+x.g}).join(' · '):l.lich}
 function ngay(s){var p=String(s).split('/');return Date.UTC(+p[2],+p[1]-1,+p[0])}
 function tuNgay(){if(!S.hs||!S.hs.moi)return 0;var v=$('batDau').value;if(!v)return 0;var p=v.split('-');var t=Date.UTC(+p[0],+p[1]-1,+p[2]);return t>ngay(S.kyTu)?t:0}
@@ -253,7 +264,7 @@ function moB2(r){
     h+='<div class="mon"><div class="mt">'+esc(TEN_MON[m]||m)+'</div>';
     h+='<label class="op"><input type="radio" name="m'+mi+'" value="" onchange="doiLop('+mi+',\'\')"'+(nhom[m].some(function(l){return S.chon[l.lop]})?'':' checked')+'><div class="i">Không học</div></label>';
     nhom[m].forEach(function(l){var c=S.chon[l.lop];
-      h+='<label class="op"><input type="radio" name="m'+mi+'" value="'+esc(l.lop)+'" onchange="doiLop('+mi+',this.value)"'+(c?' checked':'')+'><div class="i"><b>'+esc(l.lop)+'</b><small>'+gioHtml(l)+'</small><small class="ca" data-ca="'+esc(l.lop)+'"></small>'+
+      h+='<label class="op"><input type="radio" name="m'+mi+'" value="'+esc(l.lop)+'" onchange="doiLop('+mi+',this.value)"'+(c?' checked':'')+'><div class="i"><div class="t1"><b>'+esc(l.lop)+'</b><span class="ca" data-ca="'+esc(l.lop)+'"></span></div>'+gioHtml(l)+
         '<div class="seg" data-lop="'+esc(l.lop)+'"'+(c?'':' style="display:none"')+'>'+(S.db[l.lop]?'<button type="button" data-ht="Theo thỏa thuận" class="tt'+(c==='Theo thỏa thuận'?' on':'')+'" onclick="doiHt(this,\'Theo thỏa thuận\')">Theo thỏa thuận: '+vnd(S.db[l.lop].tien*1000)+'<small>'+esc(S.db[l.lop].mo_ta)+' · '+esc(S.db[l.lop].ct)+'</small></button>':'')+'<button type="button" data-ht="Trực tiếp" class="'+(c==='Trực tiếp'||!c?'on':'')+'" onclick="doiHt(this,\'Trực tiếp\')">Trực tiếp<small class=\"gia\">'+(S.gia.tt*1000).toLocaleString('vi-VN')+'đ/ca</small></button>'+
         '<button type="button" data-ht="Online" class="'+(c==='Online'?'on':'')+'" onclick="doiHt(this,\'Online\')">Online<small class=\"gia\">'+(S.gia.ol*1000).toLocaleString('vi-VN')+'đ/ca</small></button><button type="button" data-ht="Video" class="'+(c==='Video'?'on':'')+'" onclick="doiHt(this,\'Video\')">Video<small class=\"gia\">'+(S.gia.vd*1000).toLocaleString('vi-VN')+'đ/ca</small></button></div></div></label>'});
     h+='</div>'});
@@ -276,7 +287,7 @@ function doiHt(b,ht){var sg=b.parentNode;sg.querySelectorAll('button').forEach(f
 function tinhTam(){
   if(!S.lop)return;var t=0,tu=tuNgay();
   S.lop.forEach(function(l){var n=soCa(l),e=document.querySelector('[data-ca="'+l.lop+'"]');
-    if(e)e.textContent=tu?n+' ca từ '+$('batDau').value.split('-').reverse().slice(0,2).join('/')+' đến hết kỳ':n+' ca trong kỳ';
+    if(e)e.textContent=tu?n+' ca từ '+$('batDau').value.split('-').reverse().slice(0,2).join('/'):n+' ca/kỳ';
     var c=S.chon[l.lop];if(c==='Theo thỏa thuận'&&S.db[l.lop])t+=S.db[l.lop].tien;else if(c)t+=n*(c==='Online'?S.gia.ol:c==='Video'?S.gia.vd:S.gia.tt)});
   var u=S.ud||{},sau=u.thoa_thuan||t,ct=[];
   if(u.thoa_thuan)ct.push('Học phí thỏa thuận '+vnd(u.thoa_thuan*1000));else if(u.giam||u.dieu_chinh)ct.push('Cộng học phí '+vnd(t*1000));
@@ -309,7 +320,7 @@ function phieu(p){
   h+='<div class="chip"><div><div class="ph"><span>Học sinh</span><b>'+esc(p.hs.ten)+'</b></div><div class="ph"><span>Mã học sinh</span><b>'+esc(p.hs.ma)+' – khối '+p.hs.khoi+'</b></div>'+
     (p.bat_dau?'<div class="ph"><span>Bắt đầu học</span><b>'+esc(p.bat_dau)+'</b></div>':'')+'</div></div>';
   h+='<table><tr><th>Lớp</th><th class="r">Số ca × đơn giá</th><th class="r">Thành tiền</th></tr>';
-  p.dong.forEach(function(d){h+='<tr class="l1"><td><b>'+esc(d.lop)+'</b><br><small>'+esc(d.ht)+'</small></td><td class="r">'+(d.ct?esc(d.ct):d.so_ca+' × '+(d.don_gia*1000).toLocaleString('vi-VN'))+'</td><td class="r">'+vnd(d.tien*1000)+'</td></tr><tr><td colspan="3" style="padding-top:0"><small>'+gioHtml(d)+'</small></td></tr>'});
+  p.dong.forEach(function(d){h+='<tr><td><b>'+esc(d.lop)+'</b><br><small>'+esc(d.ht)+'</small></td><td class="r">'+(d.ct?esc(d.ct):d.so_ca+' × '+(d.don_gia*1000).toLocaleString('vi-VN'))+'</td><td class="r">'+vnd(d.tien*1000)+'</td></tr>'});
   h+='<tr><td colspan="2"><b>Cộng học phí</b></td><td class="r"><b>'+vnd(p.tam*1000)+'</b></td></tr>';
   p.them.forEach(function(t){h+='<tr><td colspan="2">'+esc(t.nd)+'</td><td class="r">'+(t.so>0?'+':'')+vnd(t.so*1000)+'</td></tr>'});
   h+='</table><div class="tongbox"><div class="a">Tổng phải nộp</div><div class="b">'+vnd(p.tong*1000)+'</div><div class="chu">('+bangChu(p.tong*1000)+')</div></div>';
