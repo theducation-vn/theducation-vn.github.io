@@ -345,7 +345,7 @@ function luuQr(i){var x=QRS[i],ten='QR_hoc_phi_'+x.ma+'_'+x.th.replace(/\W+/g,'_
 function moApp(i){var x=QRS[i],u=function(id){return 'https://dl.vietqr.io/pay?app='+id+'&ba='+encodeURIComponent(x.stk+'@'+x.nh.toLowerCase())+'&am='+x.so+'&tn='+encodeURIComponent(x.nd)};
   moOv('<h3>Chọn ứng dụng ngân hàng</h3><p class="gy"><b>B1.</b> Lưu ảnh QR về máy (nếu chưa lưu).<br><b>B2.</b> Bấm vào app ngân hàng của phụ huynh, đăng nhập.<br><b>B3.</b> Trong app chọn <b>Quét QR</b> → biểu tượng <b>ảnh</b> → chọn ảnh QR vừa lưu. Số tài khoản, số tiền, nội dung tự điền, phụ huynh chỉ cần xác nhận.</p><button class="btn l" style="margin:0 0 14px" onclick="luuQr('+i+')">Lưu ảnh QR</button><div class="bk">'+
     NH.map(function(n){return '<a href="'+u(n[0])+'"><img src="https://cdn.vietqr.io/bank-app-icon/'+n[0]+'-android.webp" alt="" loading="lazy" referrerpolicy="no-referrer">'+n[1]+'</a>'}).join('')+'</div>')}
-function nutQr(i){return '<div class="qrbt"><button class="s" onclick="luuQr('+i+')">Lưu ảnh QR</button><button class="o" onclick="moApp('+i+')">Mở app ngân hàng</button></div><div class="qrgy">Lưu ảnh QR, mở app ngân hàng, chọn Quét QR rồi chọn ảnh vừa lưu: thông tin tự điền, chỉ cần xác nhận.</div>'}
+function nutQr(i){return '<div class="qrbt"><button class="o" style="font-size:17px;padding:15px" onclick="luuQr('+i+')">LƯU ẢNH</button></div><div class="qrgy">Lưu ảnh, mở app ngân hàng, chọn Quét QR rồi chọn ảnh vừa lưu: thông tin tự điền, chỉ cần xác nhận.</div>'}
 function phieu(p){
   var hanTxt=p.qrs&&p.qrs.length?p.qrs[0].han:p.han, moi=S.hs&&S.hs.moi;
   var h='<h2>Bước 3. Phiếu báo học phí</h2><p class="sub">'+esc(p.ky)+' · Đăng ký lúc '+esc(p.luc)+'</p>';
