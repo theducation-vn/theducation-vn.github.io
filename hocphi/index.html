@@ -146,7 +146,7 @@ td.r,th.r{text-align:right;white-space:nowrap}td small{color:var(--gray);font-si
       <li><b>Trực tiếp</b>: đến lớp tại trung tâm. Có từ một buổi học ở lớp là tính trực tiếp.</li>
       <li><b>Online</b>: học qua Zoom cùng giờ với lớp, bật mic hoặc chat để hỏi bài. Chỉ chọn khi con học online <b>tất cả</b> các buổi.</li>
       <li><b>Video</b>: xem video quay buổi học, hỏi bài trợ giảng vào buổi tối. Chỉ chọn khi con không sắp xếp được lịch.</li></ul></li>
-    <li>Kiểm tra <b>Tạm tính</b>, nhập số điện thoại, bấm <b>Xác nhận và lấy mã QR</b>.</li></ul></div>
+    <li>Kiểm tra <b>Tạm tính</b>, bấm <b>Xác nhận và lấy mã QR</b>.</li></ul></div>
   <div id="khuMoi" class="hide">
     <label class="lb">Ngày con bắt đầu học</label>
     <div class="ngay3"><select id="bdNgay" onchange="datNgay()" aria-label="Ngày"></select><select id="bdThang" onchange="datNgay()" aria-label="Tháng"></select><select id="bdNam" onchange="datNgay()" aria-label="Năm"></select></div>
@@ -154,7 +154,7 @@ td.r,th.r{text-align:right;white-space:nowrap}td small{color:var(--gray);font-si
   </div>
   <details class="tkb" id="tkb"><summary><span>Lịch học khối <span id="tkbKhoi"></span></span></summary><div id="tkbNd"></div></details>
   <div id="dsMon"></div>
-  <label class="lb" for="sdt">Số điện thoại phụ huynh</label>
+  <label class="lb" for="sdt">Số điện thoại phụ huynh (không bắt buộc)</label>
   <input type="tel" id="sdt" inputmode="tel" placeholder="Số điện thoại để Trung tâm liên hệ">
   <label class="lb" for="loiNhan">Lời nhắn cho Trung tâm (nếu có)</label>
   <textarea id="loiNhan" rows="2" placeholder="Ví dụ: con đi học muộn 15 phút vào thứ 6..."></textarea>
@@ -286,7 +286,7 @@ function xacNhan(){
   var chon={};S.lop.forEach(function(l){if(S.chon[l.lop])chon[l.lop]=S.chon[l.lop]});
   if(!Object.keys(chon).length){$('loi2').innerHTML='<div class="err">Vui lòng chọn ít nhất một lớp.</div>';return}
   if(S.hs.moi&&!$('batDau').value){$('loi2').innerHTML='<div class="err">Vui lòng chọn ngày con bắt đầu học.</div>';$('bdNgay').focus();return}
-  var sdt=$('sdt').value.replace(/\D/g,'');if(sdt.length<9){$('loi2').innerHTML='<div class="err">Vui lòng nhập số điện thoại phụ huynh.</div>';return}
+  var sdt=$('sdt').value.replace(/\D/g,'');if(sdt&&(sdt.length<9||sdt.length>11)){$('loi2').innerHTML='<div class="err">Số điện thoại chưa đúng. Phụ huynh sửa lại hoặc để trống.</div>';return}
   goi('dangKy',[{ma:S.hs.ma,moiTen:S.hs.moi&&!S.hs.ma?S.hs.ten:'',moiKhoi:S.hs.khoi,chon:chon,sdt:sdt,batDau:S.hs.moi?$('batDau').value:'',loiNhan:$('loiNhan').value}],function(r){
     if(r.loi){$('loi2').innerHTML='<div class="err">'+esc(r.loi)+'</div>';return}
     if(!S.hs.ma)S.hs.ma=r.phieu.hs.ma;
