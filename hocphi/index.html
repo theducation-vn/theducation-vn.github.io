@@ -87,7 +87,7 @@ details.tkb summary:after{content:'Xem';font-size:13px;font-weight:600;color:var
 table{width:100%;border-collapse:collapse;font-size:14px;margin-top:10px}
 td,th{padding:9px 4px;border-bottom:1px solid #edf0f5;text-align:left;vertical-align:top}
 th{color:var(--gray);font-weight:600;font-size:12.5px;text-transform:uppercase;letter-spacing:.03em}
-td.r,th.r{text-align:right;white-space:nowrap}td small{color:var(--gray);font-size:12.5px;line-height:1.45}
+td.r,th.r{text-align:right;white-space:nowrap}tr.l1 td{border-bottom:0;padding-bottom:3px}td small{color:var(--gray);font-size:12.5px;line-height:1.45}
 .tongbox{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#fff;border-radius:16px;padding:14px 16px;margin-top:14px;text-align:right}
 .tongbox .a{font-size:13px;color:var(--gold3);font-weight:600;text-transform:uppercase;letter-spacing:.06em}
 .tongbox .b{font-size:26px;font-weight:800;color:var(--gold);margin-top:2px}
@@ -188,6 +188,8 @@ function goi(fn,args,ok,nut){if(nut)nut.disabled=true;
     .then(function(x){if(x&&x.loi_he_thong)hong(x.loi_he_thong);else xong(x)},function(e){hong(e&&e.message)})}
 function anhLich(k){return '<img class="lichimg" src="'+ANH_LICH+k+'.jpg" alt="Lịch học khối '+k+' – TH Education" loading="lazy">'}
 function gio(l){return String(l.gio||'').split(';').map(function(x){x=x.trim();var i=x.indexOf(' ');return i>0?{d:x.slice(0,i),g:x.slice(i+1)}:null}).filter(Boolean)}
+function caThu(l,d){var m=String(l.lich||'').match(new RegExp(d+':\\s*\\d+\\s*buổi\\s*x\\s*(\\d+)\\s*ca'));return m?+m[1]:0}
+function gioHtml(l){var g=gio(l);if(!g.length)return esc(l.lich);return g.map(function(x){var c=caThu(l,x.d);return esc((THU[x.d]||x.d)+': '+x.g+(c?' ('+c+' ca – '+c*90+' phút)':''))}).join('<br>')}
 function gioTxt(l){var g=gio(l);return g.length?g.map(function(x){return (THU[x.d]||x.d)+': '+x.g}).join(' · '):l.lich}
 function ngay(s){var p=String(s).split('/');return Date.UTC(+p[2],+p[1]-1,+p[0])}
 function tuNgay(){if(!S.hs||!S.hs.moi)return 0;var v=$('batDau').value;if(!v)return 0;var p=v.split('-');var t=Date.UTC(+p[0],+p[1]-1,+p[2]);return t>ngay(S.kyTu)?t:0}
@@ -251,7 +253,7 @@ function moB2(r){
     h+='<div class="mon"><div class="mt">'+esc(TEN_MON[m]||m)+'</div>';
     h+='<label class="op"><input type="radio" name="m'+mi+'" value="" onchange="doiLop('+mi+',\'\')"'+(nhom[m].some(function(l){return S.chon[l.lop]})?'':' checked')+'><div class="i">Không học</div></label>';
     nhom[m].forEach(function(l){var c=S.chon[l.lop];
-      h+='<label class="op"><input type="radio" name="m'+mi+'" value="'+esc(l.lop)+'" onchange="doiLop('+mi+',this.value)"'+(c?' checked':'')+'><div class="i"><b>'+esc(l.lop)+'</b><small>'+esc(gioTxt(l))+'</small><small class="ca" data-ca="'+esc(l.lop)+'"></small>'+
+      h+='<label class="op"><input type="radio" name="m'+mi+'" value="'+esc(l.lop)+'" onchange="doiLop('+mi+',this.value)"'+(c?' checked':'')+'><div class="i"><b>'+esc(l.lop)+'</b><small>'+gioHtml(l)+'</small><small class="ca" data-ca="'+esc(l.lop)+'"></small>'+
         '<div class="seg" data-lop="'+esc(l.lop)+'"'+(c?'':' style="display:none"')+'>'+(S.db[l.lop]?'<button type="button" data-ht="Theo thỏa thuận" class="tt'+(c==='Theo thỏa thuận'?' on':'')+'" onclick="doiHt(this,\'Theo thỏa thuận\')">Theo thỏa thuận: '+vnd(S.db[l.lop].tien*1000)+'<small>'+esc(S.db[l.lop].mo_ta)+' · '+esc(S.db[l.lop].ct)+'</small></button>':'')+'<button type="button" data-ht="Trực tiếp" class="'+(c==='Trực tiếp'||!c?'on':'')+'" onclick="doiHt(this,\'Trực tiếp\')">Trực tiếp<small class=\"gia\">'+(S.gia.tt*1000).toLocaleString('vi-VN')+'đ/ca</small></button>'+
         '<button type="button" data-ht="Online" class="'+(c==='Online'?'on':'')+'" onclick="doiHt(this,\'Online\')">Online<small class=\"gia\">'+(S.gia.ol*1000).toLocaleString('vi-VN')+'đ/ca</small></button><button type="button" data-ht="Video" class="'+(c==='Video'?'on':'')+'" onclick="doiHt(this,\'Video\')">Video<small class=\"gia\">'+(S.gia.vd*1000).toLocaleString('vi-VN')+'đ/ca</small></button></div></div></label>'});
     h+='</div>'});
@@ -307,7 +309,7 @@ function phieu(p){
   h+='<div class="chip"><div><div class="ph"><span>Học sinh</span><b>'+esc(p.hs.ten)+'</b></div><div class="ph"><span>Mã học sinh</span><b>'+esc(p.hs.ma)+' – khối '+p.hs.khoi+'</b></div>'+
     (p.bat_dau?'<div class="ph"><span>Bắt đầu học</span><b>'+esc(p.bat_dau)+'</b></div>':'')+'</div></div>';
   h+='<table><tr><th>Lớp</th><th class="r">Số ca × đơn giá</th><th class="r">Thành tiền</th></tr>';
-  p.dong.forEach(function(d){h+='<tr><td><b>'+esc(d.lop)+'</b><br><small>'+esc(d.ht)+' · '+esc(gioTxt(d))+'</small></td><td class="r">'+(d.ct?esc(d.ct):d.so_ca+' × '+(d.don_gia*1000).toLocaleString('vi-VN'))+'</td><td class="r">'+vnd(d.tien*1000)+'</td></tr>'});
+  p.dong.forEach(function(d){h+='<tr class="l1"><td><b>'+esc(d.lop)+'</b><br><small>'+esc(d.ht)+'</small></td><td class="r">'+(d.ct?esc(d.ct):d.so_ca+' × '+(d.don_gia*1000).toLocaleString('vi-VN'))+'</td><td class="r">'+vnd(d.tien*1000)+'</td></tr><tr><td colspan="3" style="padding-top:0"><small>'+gioHtml(d)+'</small></td></tr>'});
   h+='<tr><td colspan="2"><b>Cộng học phí</b></td><td class="r"><b>'+vnd(p.tam*1000)+'</b></td></tr>';
   p.them.forEach(function(t){h+='<tr><td colspan="2">'+esc(t.nd)+'</td><td class="r">'+(t.so>0?'+':'')+vnd(t.so*1000)+'</td></tr>'});
   h+='</table><div class="tongbox"><div class="a">Tổng phải nộp</div><div class="b">'+vnd(p.tong*1000)+'</div><div class="chu">('+bangChu(p.tong*1000)+')</div></div>';
