@@ -242,7 +242,7 @@ function moB2(r){
   if(u.dieu_chinh)ud.push((u.dieu_chinh<0?'trừ ':'cộng thêm ')+'<b>'+vnd(Math.abs(u.dieu_chinh)*1000)+'</b>'+(u.ly_do?' ('+esc(u.ly_do)+')':' (điều chỉnh kỳ trước)'));
   Object.keys(S.db).forEach(function(l){ud.push(esc(l)+' theo thỏa thuận ('+esc(S.db[l].mo_ta)+')')});
   $('uuDai').innerHTML=(ud.length?'<div class="note">Học phí của con được áp dụng: '+ud.join('; ')+'. Số tạm tính bên dưới đã tính phần này.</div>':'')+
-    (S.theoThang?'<div class="note">Con <b>đóng học phí theo tháng</b>: phiếu sẽ có mã QR tháng này và tháng sau.</div>':'');
+    (S.theoThang?'<div class="note">Con <b>đóng học phí theo tháng</b>: phiếu sẽ có mã QR tháng này và tháng sau. '+esc(r.ghi_thang||'')+'</div>':'');
   $('khuMoi').classList.toggle('hide',!r.hs.moi);$('goiY').classList.toggle('hide',!!r.hs.moi);$('liMoi').classList.toggle('hide',!r.hs.moi);
   $('tkbKhoi').textContent=r.hs.khoi;$('tkbNd').innerHTML=anhLich(r.hs.khoi);$('tkb').open=!!r.hs.moi;
   if(r.hs.moi){moNgay();$('kyDen').textContent=r.ky_den}
@@ -319,7 +319,7 @@ function phieu(p){
   if(p.qrs&&p.qrs.length){
     p.qrs.forEach(function(q,i){var th='tháng '+Number(q.thang.split('/')[0])+'/'+q.thang.split('/')[1];
       h+='<div class="qrt">'+(i===0?'Quét mã QR để chuyển khoản học phí '+th:'Mã QR học phí '+th)+'</div><div id="qr'+i+'" class="qrb"></div>';
-      h+='<div class="note'+(i?' x':'')+'">Số tiền <b>'+vnd(q.so*1000)+'</b>, hạn nộp: <b>'+esc(q.han)+'</b>.</div>';
+      h+='<div class="note'+(i?' x':'')+'">Số tiền <b>'+vnd(q.so*1000)+'</b>, hạn nộp: <b>'+esc(q.han)+'</b>'+(q.ghi?' ('+esc(q.ghi)+')':'')+'.</div>';
       h+=tkH(q.so,q.nd);dsQr.push(['qr'+i,q.qr])});
   }
   else if(p.qr){h+='<div class="qrt">Quét mã QR để chuyển khoản</div><div id="qr0" class="qrb"></div><div class="note">Hạn nộp: <b>'+esc(p.han)+'</b>. Giữ nguyên nội dung chuyển khoản.</div>';
