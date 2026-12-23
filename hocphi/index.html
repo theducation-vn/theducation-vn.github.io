@@ -107,6 +107,17 @@ td.r,th.r{text-align:right;white-space:nowrap}tr.l1 td{border-bottom:0;padding-b
 .qrb{text-align:center;margin:14px auto 6px;padding:12px;background:#fff;border:2px solid var(--gold);border-radius:18px;width:max-content;max-width:100%}
 .qrb img{width:236px;height:236px;image-rendering:pixelated;display:block}
 .qrt{text-align:center;font-weight:700;color:var(--navy);margin-top:16px}
+.qrbt{display:flex;gap:8px;margin:10px 0 4px}.qrbt button{flex:1;border:0;border-radius:12px;padding:12px 6px;font-size:14.5px;font-weight:700;cursor:pointer}
+.qrbt .s{background:var(--soft);color:var(--navy)}.qrbt .o{background:var(--navy);color:#fff}
+.qrgy{text-align:center;color:var(--gray);font-size:12.5px;line-height:1.45;margin:2px 4px 8px}
+.ov{position:fixed;inset:0;background:rgba(15,23,42,.55);z-index:50;display:flex;align-items:flex-end;justify-content:center}
+.ov .bx{background:#fff;width:100%;max-width:480px;max-height:88vh;overflow:auto;border-radius:20px 20px 0 0;padding:18px 16px 22px}
+.ov h3{margin:0 0 4px;color:var(--navy);font-size:17px}.ov .gy{color:var(--gray);font-size:13px;line-height:1.45;margin:0 0 12px}
+.ov img.anh{display:block;width:100%;max-width:340px;margin:0 auto;border-radius:12px;border:1px solid var(--line)}
+.bk{display:grid;grid-template-columns:repeat(4,1fr);gap:10px 6px}
+.bk a{display:flex;flex-direction:column;align-items:center;gap:5px;text-decoration:none;color:#1d2433;font-size:11.5px;text-align:center;line-height:1.25}
+.bk img{width:48px;height:48px;border-radius:12px;border:1px solid var(--line);background:#fff}
+.ov .dong{display:block;width:100%;border:0;background:var(--soft);color:var(--navy);border-radius:12px;padding:12px;font-weight:700;font-size:15px;margin-top:14px;cursor:pointer}
 .tk{margin-top:10px}.tk div{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 0;border-bottom:1px solid #edf0f5;font-size:14.5px}
 .tk span{color:var(--gray);flex:none}.tk b{text-align:right;word-break:break-word}
 .cp{border:0;background:var(--soft);color:var(--navy);border-radius:8px;padding:5px 10px;font-size:13px;font-weight:600;margin-left:8px;cursor:pointer}
@@ -314,6 +325,27 @@ function ba(n,du){var tr=Math.floor(n/100),ch=Math.floor(n/10)%10,dv=n%10,o=[];i
 function bangChu(n){if(n<=0)return'Không đồng';var dv=['','nghìn','triệu','tỷ'],g=[],w=[];while(n){g.push(n%1000);n=Math.floor(n/1000)}
   for(var i=g.length-1;i>=0;i--)if(g[i]){w=w.concat(ba(g[i],i<g.length-1));if(dv[i])w.push(dv[i])}var s=w.join(' ');return s[0].toUpperCase()+s.slice(1)+' đồng'}
 function chep(t,b){(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Đã chép'},function(){prompt('Chép nội dung:',t)})}
+var QRS=[],NH=[['mb','MB Bank'],['vcb','Vietcombank'],['bidv','BIDV'],['icb','VietinBank'],['vba','Agribank'],['tcb','Techcombank'],['vpb','VPBank'],['acb','ACB'],['tpb','TPBank'],['cake','Cake'],['timo','Timo'],['ocb','OCB'],['lpb','LPBank'],['hdb','HDBank'],['shb','SHB'],['vib-2','VIB'],['seab','SeABank'],['abb','ABBank'],['eib','Eximbank'],['scb','SCB']];
+function moOv(h){var o=document.createElement('div');o.className='ov';o.innerHTML='<div class="bx">'+h+'<button class="dong" onclick="this.closest(\'.ov\').remove()">Đóng</button></div>';o.onclick=function(e){if(e.target===o)o.remove()};document.body.appendChild(o);return o}
+function veAnhQr(i,cb){var lg=new Image(),sv=document.querySelector('.brand svg');lg.onload=lg.onerror=function(){veAnhQr2(i,cb,lg.width?lg:null)};if(sv)lg.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(new XMLSerializer().serializeToString(sv));else lg.onload()}
+function veAnhQr2(i,cb,lg){var x=QRS[i],q=qrcode(0,'M');q.addData(x.qr);q.make();var im=new Image();im.onload=function(){
+  var W=720,H=1060,c=document.createElement('canvas');c.width=W;c.height=H;var g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,W,H);
+  g.fillStyle='#1b2a5a';g.fillRect(0,0,W,120);g.fillStyle='#f2b632';g.fillRect(0,120,W,8);
+  if(lg)g.drawImage(lg,36,20,84,84);g.textAlign='left';g.fillStyle='#fff';g.font='bold 40px sans-serif';g.fillText('TH EDUCATION',140,60);g.fillStyle='#f2b632';g.font='26px sans-serif';g.fillText('Phiếu học phí '+x.th,140,98);g.textAlign='center';
+  g.fillStyle='#1d2433';g.font='bold 34px sans-serif';g.fillText(x.ten,W/2,186);g.fillStyle='#6b7383';g.font='24px sans-serif';g.fillText('Mã học sinh '+x.ma,W/2,222);
+  g.strokeStyle='#f2b632';g.lineWidth=6;g.strokeRect(150,250,420,420);g.imageSmoothingEnabled=false;g.drawImage(im,165,265,390,390);
+  g.fillStyle='#1b2a5a';g.font='bold 44px sans-serif';g.fillText(x.tien,W/2,740);
+  g.textAlign='left';var y=800;[['Ngân hàng',x.nh],['Số tài khoản',x.stk],['Chủ tài khoản',x.ctk],['Nội dung',x.nd],['Hạn nộp',x.han]].forEach(function(r){g.fillStyle='#6b7383';g.font='24px sans-serif';g.fillText(r[0],60,y);g.fillStyle='#1d2433';g.font='bold 24px sans-serif';g.textAlign='right';g.fillText(r[1],W-60,y);g.textAlign='left';y+=44});
+  g.textAlign='center';g.fillStyle='#1b2a5a';g.fillRect(0,H-56,W,56);g.fillStyle='#fff';g.font='20px sans-serif';g.fillText('Vững bước hôm nay, tỏa sáng ngày mai · Zalo 0379 250 568',W/2,H-21);
+  c.toBlob(function(b){cb(b,c.toDataURL('image/png'))},'image/png')};im.src=q.createDataURL(10,0)}
+function luuQr(i){var x=QRS[i],ten='QR_hoc_phi_'+x.ma+'_'+x.th.replace(/\W+/g,'_')+'.png';veAnhQr(i,function(b,u){
+  var fi=null;try{fi=new File([b],ten,{type:'image/png'})}catch(e){}
+  if(fi&&navigator.canShare&&navigator.canShare({files:[fi]})){navigator.share({files:[fi]}).catch(function(){});return}
+  moOv('<h3>Lưu ảnh mã QR</h3><p class="gy">Nhấn giữ vào ảnh bên dưới rồi chọn <b>Lưu ảnh</b> (hoặc <b>Tải ảnh xuống</b>).</p><img class="anh" src="'+u+'" alt="Mã QR học phí"><a class="btn l" style="text-align:center;text-decoration:none" href="'+u+'" download="'+ten+'">Tải ảnh về máy</a>')})}
+function moApp(i){var x=QRS[i],u=function(id){return 'https://dl.vietqr.io/pay?app='+id+'&ba='+encodeURIComponent(x.stk+'@'+x.nh.toLowerCase())+'&am='+x.so+'&tn='+encodeURIComponent(x.nd)};
+  moOv('<h3>Chọn ứng dụng ngân hàng</h3><p class="gy">Một số app (MB Bank, BIDV, VietinBank, ACB, OCB) tự điền sẵn thông tin chuyển khoản. App khác chỉ mở lên: phụ huynh chọn <b>Quét QR</b> rồi chọn <b>ảnh QR đã lưu</b>, hoặc dán số tài khoản và nội dung đã chép.</p><div class="bk">'+
+    NH.map(function(n){return '<a href="'+u(n[0])+'"><img src="https://cdn.vietqr.io/bank-app-icon/'+n[0]+'-android.webp" alt="" loading="lazy" referrerpolicy="no-referrer">'+n[1]+'</a>'}).join('')+'</div>')}
+function nutQr(i){return '<div class="qrbt"><button class="s" onclick="luuQr('+i+')">Lưu ảnh QR</button><button class="o" onclick="moApp('+i+')">Mở app ngân hàng</button></div><div class="qrgy">Lưu ảnh QR, mở app ngân hàng, chọn Quét QR rồi chọn ảnh vừa lưu.</div>'}
 function phieu(p){
   var hanTxt=p.qrs&&p.qrs.length?p.qrs[0].han:p.han, moi=S.hs&&S.hs.moi;
   var h='<h2>Bước 3. Phiếu báo học phí</h2><p class="sub">'+esc(p.ky)+' · Đăng ký lúc '+esc(p.luc)+'</p>';
@@ -328,14 +360,14 @@ function phieu(p){
   var tkH=function(so,nd){return '<div class="tk"><div><span>Ngân hàng</span><b>'+esc(p.tk.ngan_hang)+'</b></div><div><span>Số tài khoản</span><b>'+esc(p.tk.so)+'<button class="cp" onclick="chep(\''+esc(p.tk.so)+'\',this)">Chép</button></b></div>'+
       '<div><span>Chủ tài khoản</span><b>'+esc(p.tk.ten)+'</b></div><div><span>Số tiền</span><b>'+(so*1000).toLocaleString('vi-VN')+'<button class="cp" onclick="chep(\''+(so*1000)+'\',this)">Chép</button></b></div>'+
       '<div><span>Nội dung</span><b>'+esc(nd)+'<button class="cp" onclick="chep(\''+esc(nd)+'\',this)">Chép</button></b></div></div>'};
-  var dsQr=[];
+  var dsQr=[];QRS=[];var qi=function(qr,so,nd,th,han){QRS.push({qr:qr,so:so*1000,tien:vnd(so*1000),nd:nd,th:th,han:han,ten:p.hs.ten,ma:p.hs.ma,nh:p.tk.ngan_hang,stk:p.tk.so,ctk:p.tk.ten});return nutQr(QRS.length-1)};
   if(p.qrs&&p.qrs.length){
     p.qrs.forEach(function(q,i){var th='tháng '+Number(q.thang.split('/')[0])+'/'+q.thang.split('/')[1];
-      h+='<div class="qrt">'+(i===0?'Quét mã QR để chuyển khoản học phí '+th:'Mã QR học phí '+th)+'</div><div id="qr'+i+'" class="qrb"></div>';
+      h+='<div class="qrt">'+(i===0?'Quét mã QR để chuyển khoản học phí '+th:'Mã QR học phí '+th)+'</div><div id="qr'+i+'" class="qrb"></div>'+qi(q.qr,q.so,q.nd,th,q.han);
       h+='<div class="note'+(i?' x':'')+'">Số tiền <b>'+vnd(q.so*1000)+'</b>, hạn nộp: <b>'+esc(q.han)+'</b>'+(q.ghi?' ('+esc(q.ghi)+')':'')+'.</div>';
       h+=tkH(q.so,q.nd);dsQr.push(['qr'+i,q.qr])});
   }
-  else if(p.qr){h+='<div class="qrt">Quét mã QR để chuyển khoản</div><div id="qr0" class="qrb"></div><div class="note">Hạn nộp: <b>'+esc(p.han)+'</b>. Giữ nguyên nội dung chuyển khoản.</div>';
+  else if(p.qr){h+='<div class="qrt">Quét mã QR để chuyển khoản</div><div id="qr0" class="qrb"></div>'+qi(p.qr,p.so_qr,p.nd,p.ky,p.han)+'<div class="note">Hạn nộp: <b>'+esc(p.han)+'</b>. Giữ nguyên nội dung chuyển khoản.</div>';
     h+=tkH(p.so_qr,p.nd);dsQr.push(['qr0',p.qr])}
   else h+='<div class="note">Kỳ này con không phải nộp thêm học phí.</div>';
   $('phieu').innerHTML=h;
