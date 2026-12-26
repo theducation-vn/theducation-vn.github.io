@@ -11282,6 +11282,23 @@
 "11-ML4-14D": "KoVCKfX5hJ8@455",
 "11-ML4-15": "KoVCKfX5hJ8@473",
 "11-ML4-16": "KoVCKfX5hJ8@521",
+"11-ML4-17": "Uyk1DeHlxF0@23",
+"11-ML4-17B": "Uyk1DeHlxF0@100",
+"11-ML4-17C": "Uyk1DeHlxF0@125",
+"11-ML4-17D": "Uyk1DeHlxF0@146",
+"11-ML4-18": "Uyk1DeHlxF0@177",
+"11-ML4-18B": "Uyk1DeHlxF0@214",
+"11-ML4-18C": "Uyk1DeHlxF0@247",
+"11-ML4-18D": "Uyk1DeHlxF0@284",
+"11-ML4-19": "Uyk1DeHlxF0@321",
+"11-ML4-20": "Uyk1DeHlxF0@359",
+"11-ML4-21": "Uyk1DeHlxF0@394",
+"11-ML4-22": "Uyk1DeHlxF0@445",
+"11-ML4-22B": "Uyk1DeHlxF0@476",
+"11-ML4-22C": "Uyk1DeHlxF0@490",
+"11-ML4-22D": "Uyk1DeHlxF0@502",
+"11-ML4-23": "Uyk1DeHlxF0@514",
+"11-ML4-24": "Uyk1DeHlxF0@556",
 "11-ML4-D1": {
 "ten": "Dạng 1: Phương trình mũ, phương trình lôgarit cơ bản",
 "ds": [
@@ -11353,6 +11370,43 @@
 [
 "Câu 16",
 "11-ML4-16"
+]
+]
+},
+"11-ML4-D3": {
+"ten": "Dạng 3: Đặt ẩn phụ giải phương trình mũ",
+"ds": [
+[
+"Câu 17",
+"11-ML4-17"
+],
+[
+"Câu 18",
+"11-ML4-18"
+],
+[
+"Câu 19",
+"11-ML4-19"
+],
+[
+"Câu 20",
+"11-ML4-20"
+],
+[
+"Câu 21",
+"11-ML4-21"
+],
+[
+"Câu 22",
+"11-ML4-22"
+],
+[
+"Câu 23",
+"11-ML4-23"
+],
+[
+"Câu 24",
+"11-ML4-24"
 ]
 ]
 },
