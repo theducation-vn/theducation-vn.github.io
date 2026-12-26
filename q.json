@@ -9918,6 +9918,25 @@
 "11-ML1-19": "Wo633zmOPfk@1476",
 "11-ML1-20": "Wo633zmOPfk@1518",
 "11-ML1-21": "Wo633zmOPfk@1571",
+"11-ML1-22": "vbdTlrm4IHE@23",
+"11-ML1-22B": "vbdTlrm4IHE@79",
+"11-ML1-22C": "vbdTlrm4IHE@92",
+"11-ML1-22D": "vbdTlrm4IHE@114",
+"11-ML1-22E": "vbdTlrm4IHE@134",
+"11-ML1-22F": "vbdTlrm4IHE@158",
+"11-ML1-23": "vbdTlrm4IHE@190",
+"11-ML1-23B": "vbdTlrm4IHE@267",
+"11-ML1-23C": "vbdTlrm4IHE@285",
+"11-ML1-24": "vbdTlrm4IHE@316",
+"11-ML1-25": "vbdTlrm4IHE@368",
+"11-ML1-26": "vbdTlrm4IHE@396",
+"11-ML1-27": "vbdTlrm4IHE@452",
+"11-ML1-28": "vbdTlrm4IHE@500",
+"11-ML1-29": "vbdTlrm4IHE@568",
+"11-ML1-30": "vbdTlrm4IHE@654",
+"11-ML1-31": "vbdTlrm4IHE@703",
+"11-ML1-32": "vbdTlrm4IHE@765",
+"11-ML1-33": "vbdTlrm4IHE@828",
 "11-ML1-D1": {
 "ten": "Dạng 1: Rút gọn và tính giá trị của biểu thức",
 "ds": [
@@ -10004,6 +10023,59 @@
 [
 "Câu 21",
 "11-ML1-21"
+]
+]
+},
+"11-ML1-D2": {
+"ten": "Dạng 2: So sánh các lũy thừa",
+"ds": [
+[
+"Câu 22",
+"11-ML1-22"
+],
+[
+"Câu 23",
+"11-ML1-23"
+],
+[
+"Câu 24",
+"11-ML1-24"
+],
+[
+"Câu 25",
+"11-ML1-25"
+],
+[
+"Câu 26",
+"11-ML1-26"
+],
+[
+"Câu 27",
+"11-ML1-27"
+],
+[
+"Câu 28",
+"11-ML1-28"
+],
+[
+"Câu 29",
+"11-ML1-29"
+],
+[
+"Câu 30",
+"11-ML1-30"
+],
+[
+"Câu 31",
+"11-ML1-31"
+],
+[
+"Câu 32",
+"11-ML1-32"
+],
+[
+"Câu 33",
+"11-ML1-33"
 ]
 ]
 },
