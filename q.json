@@ -10971,6 +10971,28 @@
 "11-ML3-08C": "Qg5hYMHPyTo@608",
 "11-ML3-08D": "Qg5hYMHPyTo@626",
 "11-ML3-09": "Qg5hYMHPyTo@655",
+"11-ML3-10": "kV92BddMdkY@25",
+"11-ML3-10B": "kV92BddMdkY@69",
+"11-ML3-10C": "kV92BddMdkY@78",
+"11-ML3-10D": "kV92BddMdkY@88",
+"11-ML3-10E": "kV92BddMdkY@96",
+"11-ML3-10F": "kV92BddMdkY@106",
+"11-ML3-11": "kV92BddMdkY@112",
+"11-ML3-11B": "kV92BddMdkY@140",
+"11-ML3-11C": "kV92BddMdkY@164",
+"11-ML3-12": "kV92BddMdkY@176",
+"11-ML3-12B": "kV92BddMdkY@199",
+"11-ML3-12C": "kV92BddMdkY@207",
+"11-ML3-12D": "kV92BddMdkY@222",
+"11-ML3-13": "kV92BddMdkY@243",
+"11-ML3-14": "kV92BddMdkY@285",
+"11-ML3-15": "kV92BddMdkY@333",
+"11-ML3-16": "kV92BddMdkY@367",
+"11-ML3-17": "kV92BddMdkY@406",
+"11-ML3-17B": "kV92BddMdkY@431",
+"11-ML3-17C": "kV92BddMdkY@444",
+"11-ML3-17D": "kV92BddMdkY@457",
+"11-ML3-18": "kV92BddMdkY@476",
 "11-ML3-D1": {
 "ten": "Dạng 1: Tìm tập xác định của hàm số",
 "ds": [
@@ -11009,6 +11031,47 @@
 [
 "Câu 9",
 "11-ML3-09"
+]
+]
+},
+"11-ML3-D2": {
+"ten": "Dạng 2: Tính đồng biến, nghịch biến và so sánh",
+"ds": [
+[
+"Câu 10",
+"11-ML3-10"
+],
+[
+"Câu 11",
+"11-ML3-11"
+],
+[
+"Câu 12",
+"11-ML3-12"
+],
+[
+"Câu 13",
+"11-ML3-13"
+],
+[
+"Câu 14",
+"11-ML3-14"
+],
+[
+"Câu 15",
+"11-ML3-15"
+],
+[
+"Câu 16",
+"11-ML3-16"
+],
+[
+"Câu 17",
+"11-ML3-17"
+],
+[
+"Câu 18",
+"11-ML3-18"
 ]
 ]
 },
