@@ -11363,6 +11363,16 @@
 "11-ML4-53B": "8XcUeT3z66w@400",
 "11-ML4-53C": "8XcUeT3z66w@411",
 "11-ML4-53D": "8XcUeT3z66w@424",
+"11-ML4-54": "K3vGZ_KSifw@22",
+"11-ML4-54B": "K3vGZ_KSifw@113",
+"11-ML4-55": "K3vGZ_KSifw@134",
+"11-ML4-56": "K3vGZ_KSifw@189",
+"11-ML4-57": "K3vGZ_KSifw@248",
+"11-ML4-58": "K3vGZ_KSifw@309",
+"11-ML4-58B": "K3vGZ_KSifw@345",
+"11-ML4-58C": "K3vGZ_KSifw@364",
+"11-ML4-58D": "K3vGZ_KSifw@386",
+"11-ML4-59": "K3vGZ_KSifw@410",
 "11-ML4-D1": {
 "ten": "Dạng 1: Phương trình mũ, phương trình lôgarit cơ bản",
 "ds": [
@@ -11607,6 +11617,35 @@
 [
 "Câu 53",
 "11-ML4-53"
+]
+]
+},
+"11-ML4-D8": {
+"ten": "Dạng 8: Bài toán thực tế",
+"ds": [
+[
+"Câu 54",
+"11-ML4-54"
+],
+[
+"Câu 55",
+"11-ML4-55"
+],
+[
+"Câu 56",
+"11-ML4-56"
+],
+[
+"Câu 57",
+"11-ML4-57"
+],
+[
+"Câu 58",
+"11-ML4-58"
+],
+[
+"Câu 59",
+"11-ML4-59"
 ]
 ]
 },
