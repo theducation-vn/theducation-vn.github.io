@@ -2837,6 +2837,20 @@
 "10-BH1-32B": "rxnUJQVI0Gg@622",
 "10-BH1-32C": "rxnUJQVI0Gg@644",
 "10-BH1-32D": "rxnUJQVI0Gg@663",
+"10-BH1-33": "ixJtM_sbGPI@23",
+"10-BH1-33B": "ixJtM_sbGPI@89",
+"10-BH1-33C": "ixJtM_sbGPI@96",
+"10-BH1-34": "ixJtM_sbGPI@106",
+"10-BH1-34B": "ixJtM_sbGPI@136",
+"10-BH1-35": "ixJtM_sbGPI@149",
+"10-BH1-36": "ixJtM_sbGPI@187",
+"10-BH1-37": "ixJtM_sbGPI@231",
+"10-BH1-38": "ixJtM_sbGPI@270",
+"10-BH1-38B": "ixJtM_sbGPI@292",
+"10-BH1-38C": "ixJtM_sbGPI@304",
+"10-BH1-38D": "ixJtM_sbGPI@317",
+"10-BH1-39": "ixJtM_sbGPI@330",
+"10-BH1-40": "ixJtM_sbGPI@379",
 "10-BH1-D1": {
 "ten": "Dạng 1: Sự biến thiên, đồ thị và giao điểm",
 "ds": [
@@ -2982,6 +2996,43 @@
 [
 "Câu 32",
 "10-BH1-32"
+]
+]
+},
+"10-BH1-D5": {
+"ten": "Dạng 5: Tính đồng biến, nghịch biến của hàm số bậc hai",
+"ds": [
+[
+"Câu 33",
+"10-BH1-33"
+],
+[
+"Câu 34",
+"10-BH1-34"
+],
+[
+"Câu 35",
+"10-BH1-35"
+],
+[
+"Câu 36",
+"10-BH1-36"
+],
+[
+"Câu 37",
+"10-BH1-37"
+],
+[
+"Câu 38",
+"10-BH1-38"
+],
+[
+"Câu 39",
+"10-BH1-39"
+],
+[
+"Câu 40",
+"10-BH1-40"
 ]
 ]
 },
