@@ -11240,6 +11240,67 @@
 ]
 ]
 },
+"11-ML4-01": "GaBbD9bGtwc@26",
+"11-ML4-01B": "GaBbD9bGtwc@74",
+"11-ML4-01C": "GaBbD9bGtwc@84",
+"11-ML4-01D": "GaBbD9bGtwc@106",
+"11-ML4-01E": "GaBbD9bGtwc@118",
+"11-ML4-01F": "GaBbD9bGtwc@134",
+"11-ML4-01G": "GaBbD9bGtwc@149",
+"11-ML4-02": "GaBbD9bGtwc@186",
+"11-ML4-02B": "GaBbD9bGtwc@206",
+"11-ML4-02C": "GaBbD9bGtwc@212",
+"11-ML4-02D": "GaBbD9bGtwc@223",
+"11-ML4-02E": "GaBbD9bGtwc@232",
+"11-ML4-02F": "GaBbD9bGtwc@246",
+"11-ML4-02G": "GaBbD9bGtwc@259",
+"11-ML4-02H": "GaBbD9bGtwc@322",
+"11-ML4-03": "GaBbD9bGtwc@355",
+"11-ML4-04": "GaBbD9bGtwc@378",
+"11-ML4-05": "GaBbD9bGtwc@412",
+"11-ML4-05B": "GaBbD9bGtwc@443",
+"11-ML4-05C": "GaBbD9bGtwc@458",
+"11-ML4-05D": "GaBbD9bGtwc@471",
+"11-ML4-06": "GaBbD9bGtwc@480",
+"11-ML4-07": "GaBbD9bGtwc@515",
+"11-ML4-08": "GaBbD9bGtwc@547",
+"11-ML4-D1": {
+"ten": "Dạng 1: Phương trình mũ, phương trình lôgarit cơ bản",
+"ds": [
+[
+"Câu 1",
+"11-ML4-01"
+],
+[
+"Câu 2",
+"11-ML4-02"
+],
+[
+"Câu 3",
+"11-ML4-03"
+],
+[
+"Câu 4",
+"11-ML4-04"
+],
+[
+"Câu 5",
+"11-ML4-05"
+],
+[
+"Câu 6",
+"11-ML4-06"
+],
+[
+"Câu 7",
+"11-ML4-07"
+],
+[
+"Câu 8",
+"11-ML4-08"
+]
+]
+},
 "11H-01-01": "x8xHxt4WaVc@34",
 "11H-01-01B": "x8xHxt4WaVc@157",
 "11H-01-02": "x8xHxt4WaVc@198",
