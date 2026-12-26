@@ -3217,6 +3217,19 @@
 "10-BH3-23B": "-8P5poeql_k@456",
 "10-BH3-23C": "-8P5poeql_k@472",
 "10-BH3-23D": "-8P5poeql_k@482",
+"10-BH3-24": "endq1OkuDdQ@23",
+"10-BH3-24B": "endq1OkuDdQ@79",
+"10-BH3-24C": "endq1OkuDdQ@121",
+"10-BH3-24D": "endq1OkuDdQ@160",
+"10-BH3-25": "endq1OkuDdQ@238",
+"10-BH3-26": "endq1OkuDdQ@275",
+"10-BH3-27": "endq1OkuDdQ@311",
+"10-BH3-27B": "endq1OkuDdQ@337",
+"10-BH3-27C": "endq1OkuDdQ@346",
+"10-BH3-27D": "endq1OkuDdQ@370",
+"10-BH3-28": "endq1OkuDdQ@380",
+"10-BH3-29": "endq1OkuDdQ@422",
+"10-BH3-30": "endq1OkuDdQ@484",
 "10-BH3-D1": {
 "ten": "Dạng 1: Xét dấu tam thức bậc hai",
 "ds": [
@@ -3321,6 +3334,39 @@
 [
 "Câu 23",
 "10-BH3-23"
+]
+]
+},
+"10-BH3-D4": {
+"ten": "Dạng 4: Bất phương trình tích, thương, chứa ẩn ở mẫu",
+"ds": [
+[
+"Câu 24",
+"10-BH3-24"
+],
+[
+"Câu 25",
+"10-BH3-25"
+],
+[
+"Câu 26",
+"10-BH3-26"
+],
+[
+"Câu 27",
+"10-BH3-27"
+],
+[
+"Câu 28",
+"10-BH3-28"
+],
+[
+"Câu 29",
+"10-BH3-29"
+],
+[
+"Câu 30",
+"10-BH3-30"
 ]
 ]
 },
