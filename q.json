@@ -10993,6 +10993,25 @@
 "11-ML3-17C": "kV92BddMdkY@444",
 "11-ML3-17D": "kV92BddMdkY@457",
 "11-ML3-18": "kV92BddMdkY@476",
+"11-ML3-19": "sOR5xPYbwR4@24",
+"11-ML3-19B": "sOR5xPYbwR4@96",
+"11-ML3-19C": "sOR5xPYbwR4@121",
+"11-ML3-19D": "sOR5xPYbwR4@137",
+"11-ML3-20": "sOR5xPYbwR4@157",
+"11-ML3-20B": "sOR5xPYbwR4@190",
+"11-ML3-21": "sOR5xPYbwR4@214",
+"11-ML3-21B": "sOR5xPYbwR4@274",
+"11-ML3-21C": "sOR5xPYbwR4@287",
+"11-ML3-21D": "sOR5xPYbwR4@298",
+"11-ML3-22": "sOR5xPYbwR4@310",
+"11-ML3-23": "sOR5xPYbwR4@360",
+"11-ML3-24": "sOR5xPYbwR4@407",
+"11-ML3-25": "sOR5xPYbwR4@447",
+"11-ML3-26": "sOR5xPYbwR4@489",
+"11-ML3-27": "sOR5xPYbwR4@531",
+"11-ML3-27B": "sOR5xPYbwR4@559",
+"11-ML3-27C": "sOR5xPYbwR4@577",
+"11-ML3-27D": "sOR5xPYbwR4@599",
 "11-ML3-D1": {
 "ten": "Dạng 1: Tìm tập xác định của hàm số",
 "ds": [
@@ -11072,6 +11091,47 @@
 [
 "Câu 18",
 "11-ML3-18"
+]
+]
+},
+"11-ML3-D3": {
+"ten": "Dạng 3: Vẽ đồ thị và biến đổi đồ thị",
+"ds": [
+[
+"Câu 19",
+"11-ML3-19"
+],
+[
+"Câu 20",
+"11-ML3-20"
+],
+[
+"Câu 21",
+"11-ML3-21"
+],
+[
+"Câu 22",
+"11-ML3-22"
+],
+[
+"Câu 23",
+"11-ML3-23"
+],
+[
+"Câu 24",
+"11-ML3-24"
+],
+[
+"Câu 25",
+"11-ML3-25"
+],
+[
+"Câu 26",
+"11-ML3-26"
+],
+[
+"Câu 27",
+"11-ML3-27"
 ]
 ]
 },
