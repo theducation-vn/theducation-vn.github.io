@@ -3532,6 +3532,21 @@
 "10-BH4-07B": "zB1lYNgndJs@499",
 "10-BH4-07C": "zB1lYNgndJs@516",
 "10-BH4-07D": "zB1lYNgndJs@528",
+"10-BH4-08": "4WvfxSWk3eY@30",
+"10-BH4-08B": "4WvfxSWk3eY@96",
+"10-BH4-08C": "4WvfxSWk3eY@128",
+"10-BH4-08D": "4WvfxSWk3eY@152",
+"10-BH4-08E": "4WvfxSWk3eY@177",
+"10-BH4-08F": "4WvfxSWk3eY@206",
+"10-BH4-09": "4WvfxSWk3eY@229",
+"10-BH4-10": "4WvfxSWk3eY@295",
+"10-BH4-11": "4WvfxSWk3eY@337",
+"10-BH4-12": "4WvfxSWk3eY@378",
+"10-BH4-13": "4WvfxSWk3eY@429",
+"10-BH4-14": "4WvfxSWk3eY@486",
+"10-BH4-14B": "4WvfxSWk3eY@517",
+"10-BH4-14C": "4WvfxSWk3eY@534",
+"10-BH4-14D": "4WvfxSWk3eY@557",
 "10-BH4-D1": {
 "ten": "Dạng 1: Phương trình dạng \\ √ax²+bx+c=√dx²+ex+f",
 "ds": [
@@ -3562,6 +3577,39 @@
 [
 "Câu 7",
 "10-BH4-07"
+]
+]
+},
+"10-BH4-D2": {
+"ten": "Dạng 2: Phương trình dạng \\ √ax²+bx+c=dx+e",
+"ds": [
+[
+"Câu 8",
+"10-BH4-08"
+],
+[
+"Câu 9",
+"10-BH4-09"
+],
+[
+"Câu 10",
+"10-BH4-10"
+],
+[
+"Câu 11",
+"10-BH4-11"
+],
+[
+"Câu 12",
+"10-BH4-12"
+],
+[
+"Câu 13",
+"10-BH4-13"
+],
+[
+"Câu 14",
+"10-BH4-14"
 ]
 ]
 },
