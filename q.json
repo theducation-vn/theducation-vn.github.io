@@ -20223,6 +20223,21 @@
 "12-XS1-07C": "5hczo42OtKU@428",
 "12-XS1-07D": "5hczo42OtKU@444",
 "12-XS1-08": "5hczo42OtKU@461",
+"12-XS1-09": "lU512QePSyo@24",
+"12-XS1-09B": "lU512QePSyo@117",
+"12-XS1-10": "lU512QePSyo@165",
+"12-XS1-10B": "lU512QePSyo@202",
+"12-XS1-10C": "lU512QePSyo@216",
+"12-XS1-10D": "lU512QePSyo@228",
+"12-XS1-11": "lU512QePSyo@254",
+"12-XS1-12": "lU512QePSyo@312",
+"12-XS1-13": "lU512QePSyo@354",
+"12-XS1-14": "lU512QePSyo@400",
+"12-XS1-15": "lU512QePSyo@450",
+"12-XS1-15B": "lU512QePSyo@492",
+"12-XS1-15C": "lU512QePSyo@505",
+"12-XS1-15D": "lU512QePSyo@522",
+"12-XS1-16": "lU512QePSyo@537",
 "12-XS1-D1": {
 "ten": "Dạng 1: Tính xác suất có điều kiện bằng cách đếm trực tiếp",
 "ds": [
@@ -20257,6 +20272,43 @@
 [
 "Câu 8",
 "12-XS1-08"
+]
+]
+},
+"12-XS1-D2": {
+"ten": "Dạng 2: Tính xác suất có điều kiện bằng công thức",
+"ds": [
+[
+"Câu 9",
+"12-XS1-09"
+],
+[
+"Câu 10",
+"12-XS1-10"
+],
+[
+"Câu 11",
+"12-XS1-11"
+],
+[
+"Câu 12",
+"12-XS1-12"
+],
+[
+"Câu 13",
+"12-XS1-13"
+],
+[
+"Câu 14",
+"12-XS1-14"
+],
+[
+"Câu 15",
+"12-XS1-15"
+],
+[
+"Câu 16",
+"12-XS1-16"
 ]
 ]
 },
