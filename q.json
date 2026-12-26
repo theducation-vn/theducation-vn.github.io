@@ -20207,6 +20207,59 @@
 "12-OT91-48": "QBCCM4T-ltg@4780",
 "12-OT91-49": "QBCCM4T-ltg@4898",
 "12-OT91-50": "QBCCM4T-ltg@5031",
+"12-XS1-01": "5hczo42OtKU@25",
+"12-XS1-01B": "5hczo42OtKU@98",
+"12-XS1-01C": "5hczo42OtKU@110",
+"12-XS1-02": "5hczo42OtKU@124",
+"12-XS1-02B": "5hczo42OtKU@164",
+"12-XS1-02C": "5hczo42OtKU@177",
+"12-XS1-02D": "5hczo42OtKU@191",
+"12-XS1-03": "5hczo42OtKU@204",
+"12-XS1-04": "5hczo42OtKU@245",
+"12-XS1-05": "5hczo42OtKU@301",
+"12-XS1-06": "5hczo42OtKU@333",
+"12-XS1-07": "5hczo42OtKU@373",
+"12-XS1-07B": "5hczo42OtKU@408",
+"12-XS1-07C": "5hczo42OtKU@428",
+"12-XS1-07D": "5hczo42OtKU@444",
+"12-XS1-08": "5hczo42OtKU@461",
+"12-XS1-D1": {
+"ten": "Dạng 1: Tính xác suất có điều kiện bằng cách đếm trực tiếp",
+"ds": [
+[
+"Câu 1",
+"12-XS1-01"
+],
+[
+"Câu 2",
+"12-XS1-02"
+],
+[
+"Câu 3",
+"12-XS1-03"
+],
+[
+"Câu 4",
+"12-XS1-04"
+],
+[
+"Câu 5",
+"12-XS1-05"
+],
+[
+"Câu 6",
+"12-XS1-06"
+],
+[
+"Câu 7",
+"12-XS1-07"
+],
+[
+"Câu 8",
+"12-XS1-08"
+]
+]
+},
 "12H-01-01": "t-RqPj3gUj4@34",
 "12H-01-01B": "t-RqPj3gUj4@145",
 "12H-01-01C": "t-RqPj3gUj4@175",
