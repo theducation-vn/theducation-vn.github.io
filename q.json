@@ -12363,6 +12363,22 @@
 "11-ML5-14D": "PDyWXFQz4ak@531",
 "11-ML5-15": "PDyWXFQz4ak@539",
 "11-ML5-16": "PDyWXFQz4ak@594",
+"11-ML5-17": "IbGXKkeOw9g@25",
+"11-ML5-17B": "IbGXKkeOw9g@110",
+"11-ML5-17C": "IbGXKkeOw9g@131",
+"11-ML5-17D": "IbGXKkeOw9g@178",
+"11-ML5-18": "IbGXKkeOw9g@207",
+"11-ML5-18B": "IbGXKkeOw9g@260",
+"11-ML5-18C": "IbGXKkeOw9g@293",
+"11-ML5-19": "IbGXKkeOw9g@347",
+"11-ML5-20": "IbGXKkeOw9g@390",
+"11-ML5-20B": "IbGXKkeOw9g@424",
+"11-ML5-20C": "IbGXKkeOw9g@440",
+"11-ML5-20D": "IbGXKkeOw9g@466",
+"11-ML5-21": "IbGXKkeOw9g@473",
+"11-ML5-22": "IbGXKkeOw9g@532",
+"11-ML5-23": "IbGXKkeOw9g@598",
+"11-ML5-24": "IbGXKkeOw9g@682",
 "11-ML5-D1": {
 "ten": "Dạng 1: Bất phương trình mũ cơ bản, đưa về cùng cơ số",
 "ds": [
@@ -12434,6 +12450,43 @@
 [
 "Câu 16",
 "11-ML5-16"
+]
+]
+},
+"11-ML5-D3": {
+"ten": "Dạng 3: Đặt ẩn phụ giải bất phương trình mũ",
+"ds": [
+[
+"Câu 17",
+"11-ML5-17"
+],
+[
+"Câu 18",
+"11-ML5-18"
+],
+[
+"Câu 19",
+"11-ML5-19"
+],
+[
+"Câu 20",
+"11-ML5-20"
+],
+[
+"Câu 21",
+"11-ML5-21"
+],
+[
+"Câu 22",
+"11-ML5-22"
+],
+[
+"Câu 23",
+"11-ML5-23"
+],
+[
+"Câu 24",
+"11-ML5-24"
 ]
 ]
 },
