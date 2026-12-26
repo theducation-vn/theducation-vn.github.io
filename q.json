@@ -3589,6 +3589,18 @@
 "10-BH4-35B": "OIdCUi3XhLo@508",
 "10-BH4-35C": "OIdCUi3XhLo@524",
 "10-BH4-35D": "OIdCUi3XhLo@537",
+"10-BH4-36": "UAT92Aa6iAo@24",
+"10-BH4-36B": "UAT92Aa6iAo@118",
+"10-BH4-36C": "UAT92Aa6iAo@127",
+"10-BH4-37": "UAT92Aa6iAo@193",
+"10-BH4-38": "UAT92Aa6iAo@244",
+"10-BH4-39": "UAT92Aa6iAo@297",
+"10-BH4-40": "UAT92Aa6iAo@357",
+"10-BH4-41": "UAT92Aa6iAo@412",
+"10-BH4-42": "UAT92Aa6iAo@518",
+"10-BH4-42B": "UAT92Aa6iAo@569",
+"10-BH4-42C": "UAT92Aa6iAo@588",
+"10-BH4-42D": "UAT92Aa6iAo@605",
 "10-BH4-D1": {
 "ten": "Dạng 1: Phương trình dạng \\ √ax²+bx+c=√dx²+ex+f",
 "ds": [
@@ -3751,6 +3763,39 @@
 [
 "Câu 35",
 "10-BH4-35"
+]
+]
+},
+"10-BH4-D6": {
+"ten": "Dạng 6: Phương trình chứa tham số",
+"ds": [
+[
+"Câu 36",
+"10-BH4-36"
+],
+[
+"Câu 37",
+"10-BH4-37"
+],
+[
+"Câu 38",
+"10-BH4-38"
+],
+[
+"Câu 39",
+"10-BH4-39"
+],
+[
+"Câu 40",
+"10-BH4-40"
+],
+[
+"Câu 41",
+"10-BH4-41"
+],
+[
+"Câu 42",
+"10-BH4-42"
 ]
 ]
 },
