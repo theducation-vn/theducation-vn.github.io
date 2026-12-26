@@ -2820,6 +2820,23 @@
 "10-BH1-23B": "DchO9EZ8Qf0@412",
 "10-BH1-23C": "DchO9EZ8Qf0@424",
 "10-BH1-23D": "DchO9EZ8Qf0@438",
+"10-BH1-24": "rxnUJQVI0Gg@25",
+"10-BH1-24B": "rxnUJQVI0Gg@105",
+"10-BH1-24C": "rxnUJQVI0Gg@128",
+"10-BH1-24D": "rxnUJQVI0Gg@157",
+"10-BH1-24E": "rxnUJQVI0Gg@195",
+"10-BH1-24F": "rxnUJQVI0Gg@223",
+"10-BH1-25": "rxnUJQVI0Gg@266",
+"10-BH1-26": "rxnUJQVI0Gg@307",
+"10-BH1-27": "rxnUJQVI0Gg@359",
+"10-BH1-28": "rxnUJQVI0Gg@405",
+"10-BH1-29": "rxnUJQVI0Gg@443",
+"10-BH1-30": "rxnUJQVI0Gg@493",
+"10-BH1-31": "rxnUJQVI0Gg@529",
+"10-BH1-32": "rxnUJQVI0Gg@588",
+"10-BH1-32B": "rxnUJQVI0Gg@622",
+"10-BH1-32C": "rxnUJQVI0Gg@644",
+"10-BH1-32D": "rxnUJQVI0Gg@663",
 "10-BH1-D1": {
 "ten": "Dạng 1: Sự biến thiên, đồ thị và giao điểm",
 "ds": [
@@ -2924,6 +2941,47 @@
 [
 "Câu 23",
 "10-BH1-23"
+]
+]
+},
+"10-BH1-D4": {
+"ten": "Dạng 4: Đồ thị chứa giá trị tuyệt đối, số nghiệm của phương trình",
+"ds": [
+[
+"Câu 24",
+"10-BH1-24"
+],
+[
+"Câu 25",
+"10-BH1-25"
+],
+[
+"Câu 26",
+"10-BH1-26"
+],
+[
+"Câu 27",
+"10-BH1-27"
+],
+[
+"Câu 28",
+"10-BH1-28"
+],
+[
+"Câu 29",
+"10-BH1-29"
+],
+[
+"Câu 30",
+"10-BH1-30"
+],
+[
+"Câu 31",
+"10-BH1-31"
+],
+[
+"Câu 32",
+"10-BH1-32"
 ]
 ]
 },
