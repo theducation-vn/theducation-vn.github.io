@@ -3517,6 +3517,54 @@
 ]
 ]
 },
+"10-BH4-01": "zB1lYNgndJs@37",
+"10-BH4-01B": "zB1lYNgndJs@94",
+"10-BH4-01C": "zB1lYNgndJs@118",
+"10-BH4-01D": "zB1lYNgndJs@141",
+"10-BH4-01E": "zB1lYNgndJs@163",
+"10-BH4-01F": "zB1lYNgndJs@188",
+"10-BH4-02": "zB1lYNgndJs@218",
+"10-BH4-03": "zB1lYNgndJs@268",
+"10-BH4-04": "zB1lYNgndJs@316",
+"10-BH4-05": "zB1lYNgndJs@359",
+"10-BH4-06": "zB1lYNgndJs@406",
+"10-BH4-07": "zB1lYNgndJs@467",
+"10-BH4-07B": "zB1lYNgndJs@499",
+"10-BH4-07C": "zB1lYNgndJs@516",
+"10-BH4-07D": "zB1lYNgndJs@528",
+"10-BH4-D1": {
+"ten": "Dạng 1: Phương trình dạng \\ √ax²+bx+c=√dx²+ex+f",
+"ds": [
+[
+"Câu 1",
+"10-BH4-01"
+],
+[
+"Câu 2",
+"10-BH4-02"
+],
+[
+"Câu 3",
+"10-BH4-03"
+],
+[
+"Câu 4",
+"10-BH4-04"
+],
+[
+"Câu 5",
+"10-BH4-05"
+],
+[
+"Câu 6",
+"10-BH4-06"
+],
+[
+"Câu 7",
+"10-BH4-07"
+]
+]
+},
 "10-D11": {
 "ten": "Đề ôn tập HK1 - Đề số 1",
 "ds": [
