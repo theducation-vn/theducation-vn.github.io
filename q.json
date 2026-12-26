@@ -11299,6 +11299,19 @@
 "11-ML4-22D": "Uyk1DeHlxF0@502",
 "11-ML4-23": "Uyk1DeHlxF0@514",
 "11-ML4-24": "Uyk1DeHlxF0@556",
+"11-ML4-25": "LXP38hkRBqk@25",
+"11-ML4-25B": "LXP38hkRBqk@134",
+"11-ML4-25C": "LXP38hkRBqk@176",
+"11-ML4-25D": "LXP38hkRBqk@223",
+"11-ML4-26": "LXP38hkRBqk@298",
+"11-ML4-27": "LXP38hkRBqk@349",
+"11-ML4-28": "LXP38hkRBqk@390",
+"11-ML4-29": "LXP38hkRBqk@428",
+"11-ML4-30": "LXP38hkRBqk@471",
+"11-ML4-30B": "LXP38hkRBqk@501",
+"11-ML4-30C": "LXP38hkRBqk@513",
+"11-ML4-30D": "LXP38hkRBqk@533",
+"11-ML4-31": "LXP38hkRBqk@539",
 "11-ML4-D1": {
 "ten": "Dạng 1: Phương trình mũ, phương trình lôgarit cơ bản",
 "ds": [
@@ -11407,6 +11420,39 @@
 [
 "Câu 24",
 "11-ML4-24"
+]
+]
+},
+"11-ML4-D4": {
+"ten": "Dạng 4: Đặt ẩn phụ giải phương trình lôgarit",
+"ds": [
+[
+"Câu 25",
+"11-ML4-25"
+],
+[
+"Câu 26",
+"11-ML4-26"
+],
+[
+"Câu 27",
+"11-ML4-27"
+],
+[
+"Câu 28",
+"11-ML4-28"
+],
+[
+"Câu 29",
+"11-ML4-29"
+],
+[
+"Câu 30",
+"11-ML4-30"
+],
+[
+"Câu 31",
+"11-ML4-31"
 ]
 ]
 },
