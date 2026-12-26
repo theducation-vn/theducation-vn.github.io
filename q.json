@@ -12328,6 +12328,60 @@
 ]
 ]
 },
+"11-ML5-01": "L6cHGxcUD3k@26",
+"11-ML5-01B": "L6cHGxcUD3k@92",
+"11-ML5-01C": "L6cHGxcUD3k@129",
+"11-ML5-01D": "L6cHGxcUD3k@143",
+"11-ML5-01E": "L6cHGxcUD3k@167",
+"11-ML5-01F": "L6cHGxcUD3k@180",
+"11-ML5-02": "L6cHGxcUD3k@199",
+"11-ML5-02B": "L6cHGxcUD3k@255",
+"11-ML5-03": "L6cHGxcUD3k@285",
+"11-ML5-04": "L6cHGxcUD3k@331",
+"11-ML5-05": "L6cHGxcUD3k@378",
+"11-ML5-06": "L6cHGxcUD3k@438",
+"11-ML5-06B": "L6cHGxcUD3k@472",
+"11-ML5-06C": "L6cHGxcUD3k@488",
+"11-ML5-06D": "L6cHGxcUD3k@509",
+"11-ML5-07": "L6cHGxcUD3k@519",
+"11-ML5-08": "L6cHGxcUD3k@577",
+"11-ML5-D1": {
+"ten": "Dạng 1: Bất phương trình mũ cơ bản, đưa về cùng cơ số",
+"ds": [
+[
+"Câu 1",
+"11-ML5-01"
+],
+[
+"Câu 2",
+"11-ML5-02"
+],
+[
+"Câu 3",
+"11-ML5-03"
+],
+[
+"Câu 4",
+"11-ML5-04"
+],
+[
+"Câu 5",
+"11-ML5-05"
+],
+[
+"Câu 6",
+"11-ML5-06"
+],
+[
+"Câu 7",
+"11-ML5-07"
+],
+[
+"Câu 8",
+"11-ML5-08"
+]
+]
+},
 "11H-01-01": "x8xHxt4WaVc@34",
 "11H-01-01B": "x8xHxt4WaVc@157",
 "11H-01-02": "x8xHxt4WaVc@198",
