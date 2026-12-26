@@ -11025,6 +11025,24 @@
 "11-ML3-33C": "hGcQoLteHaE@422",
 "11-ML3-33D": "hGcQoLteHaE@443",
 "11-ML3-34": "hGcQoLteHaE@454",
+"11-ML3-35": "WQE2g7EPCpk@25",
+"11-ML3-35B": "WQE2g7EPCpk@103",
+"11-ML3-35C": "WQE2g7EPCpk@147",
+"11-ML3-36": "WQE2g7EPCpk@176",
+"11-ML3-36B": "WQE2g7EPCpk@224",
+"11-ML3-36C": "WQE2g7EPCpk@267",
+"11-ML3-36D": "WQE2g7EPCpk@314",
+"11-ML3-37": "WQE2g7EPCpk@360",
+"11-ML3-37B": "WQE2g7EPCpk@437",
+"11-ML3-38": "WQE2g7EPCpk@491",
+"11-ML3-39": "WQE2g7EPCpk@530",
+"11-ML3-39B": "WQE2g7EPCpk@571",
+"11-ML3-39C": "WQE2g7EPCpk@589",
+"11-ML3-39D": "WQE2g7EPCpk@607",
+"11-ML3-40": "WQE2g7EPCpk@624",
+"11-ML3-41": "WQE2g7EPCpk@699",
+"11-ML3-42": "WQE2g7EPCpk@772",
+"11-ML3-43": "WQE2g7EPCpk@867",
 "11-ML3-D1": {
 "ten": "Dạng 1: Tìm tập xác định của hàm số",
 "ds": [
@@ -11178,6 +11196,47 @@
 [
 "Câu 34",
 "11-ML3-34"
+]
+]
+},
+"11-ML3-D5": {
+"ten": "Dạng 5: Giá trị lớn nhất, giá trị nhỏ nhất",
+"ds": [
+[
+"Câu 35",
+"11-ML3-35"
+],
+[
+"Câu 36",
+"11-ML3-36"
+],
+[
+"Câu 37",
+"11-ML3-37"
+],
+[
+"Câu 38",
+"11-ML3-38"
+],
+[
+"Câu 39",
+"11-ML3-39"
+],
+[
+"Câu 40",
+"11-ML3-40"
+],
+[
+"Câu 41",
+"11-ML3-41"
+],
+[
+"Câu 42",
+"11-ML3-42"
+],
+[
+"Câu 43",
+"11-ML3-43"
 ]
 ]
 },
