@@ -12379,6 +12379,21 @@
 "11-ML5-22": "IbGXKkeOw9g@532",
 "11-ML5-23": "IbGXKkeOw9g@598",
 "11-ML5-24": "IbGXKkeOw9g@682",
+"11-ML5-25": "lkTTDW2-1Og@26",
+"11-ML5-25B": "lkTTDW2-1Og@107",
+"11-ML5-25C": "lkTTDW2-1Og@135",
+"11-ML5-25D": "lkTTDW2-1Og@190",
+"11-ML5-25E": "lkTTDW2-1Og@231",
+"11-ML5-26": "lkTTDW2-1Og@309",
+"11-ML5-26B": "lkTTDW2-1Og@392",
+"11-ML5-27": "lkTTDW2-1Og@426",
+"11-ML5-28": "lkTTDW2-1Og@469",
+"11-ML5-29": "lkTTDW2-1Og@525",
+"11-ML5-29B": "lkTTDW2-1Og@552",
+"11-ML5-29C": "lkTTDW2-1Og@567",
+"11-ML5-29D": "lkTTDW2-1Og@579",
+"11-ML5-30": "lkTTDW2-1Og@603",
+"11-ML5-31": "lkTTDW2-1Og@659",
 "11-ML5-D1": {
 "ten": "Dạng 1: Bất phương trình mũ cơ bản, đưa về cùng cơ số",
 "ds": [
@@ -12487,6 +12502,39 @@
 [
 "Câu 24",
 "11-ML5-24"
+]
+]
+},
+"11-ML5-D4": {
+"ten": "Dạng 4: Đặt ẩn phụ giải bất phương trình lôgarit",
+"ds": [
+[
+"Câu 25",
+"11-ML5-25"
+],
+[
+"Câu 26",
+"11-ML5-26"
+],
+[
+"Câu 27",
+"11-ML5-27"
+],
+[
+"Câu 28",
+"11-ML5-28"
+],
+[
+"Câu 29",
+"11-ML5-29"
+],
+[
+"Câu 30",
+"11-ML5-30"
+],
+[
+"Câu 31",
+"11-ML5-31"
 ]
 ]
 },
