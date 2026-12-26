@@ -20251,6 +20251,19 @@
 "12-XS1-22D": "xLlnSe88yj0@444",
 "12-XS1-23": "xLlnSe88yj0@469",
 "12-XS1-24": "xLlnSe88yj0@526",
+"12-XS1-25": "pY-LL5oDzbA@26",
+"12-XS1-26": "pY-LL5oDzbA@90",
+"12-XS1-26B": "pY-LL5oDzbA@130",
+"12-XS1-26C": "pY-LL5oDzbA@149",
+"12-XS1-27": "pY-LL5oDzbA@164",
+"12-XS1-28": "pY-LL5oDzbA@205",
+"12-XS1-29": "pY-LL5oDzbA@256",
+"12-XS1-30": "pY-LL5oDzbA@305",
+"12-XS1-30B": "pY-LL5oDzbA@349",
+"12-XS1-30C": "pY-LL5oDzbA@370",
+"12-XS1-30D": "pY-LL5oDzbA@386",
+"12-XS1-31": "pY-LL5oDzbA@401",
+"12-XS1-32": "pY-LL5oDzbA@472",
 "12-XS1-D1": {
 "ten": "Dạng 1: Tính xác suất có điều kiện bằng cách đếm trực tiếp",
 "ds": [
@@ -20359,6 +20372,43 @@
 [
 "Câu 24",
 "12-XS1-24"
+]
+]
+},
+"12-XS1-D4": {
+"ten": "Dạng 4: Xác suất có điều kiện từ bảng số liệu, tỉ lệ phần trăm",
+"ds": [
+[
+"Câu 25",
+"12-XS1-25"
+],
+[
+"Câu 26",
+"12-XS1-26"
+],
+[
+"Câu 27",
+"12-XS1-27"
+],
+[
+"Câu 28",
+"12-XS1-28"
+],
+[
+"Câu 29",
+"12-XS1-29"
+],
+[
+"Câu 30",
+"12-XS1-30"
+],
+[
+"Câu 31",
+"12-XS1-31"
+],
+[
+"Câu 32",
+"12-XS1-32"
 ]
 ]
 },
