@@ -2790,6 +2790,23 @@
 "10-BH1-08B": "vx6wuLo02BA@514",
 "10-BH1-08C": "vx6wuLo02BA@529",
 "10-BH1-08D": "vx6wuLo02BA@541",
+"10-BH1-09": "lWiopMBeqYI@24",
+"10-BH1-09B": "lWiopMBeqYI@172",
+"10-BH1-09C": "lWiopMBeqYI@188",
+"10-BH1-09D": "lWiopMBeqYI@208",
+"10-BH1-09E": "lWiopMBeqYI@229",
+"10-BH1-09F": "lWiopMBeqYI@248",
+"10-BH1-09G": "lWiopMBeqYI@269",
+"10-BH1-09H": "lWiopMBeqYI@291",
+"10-BH1-10": "lWiopMBeqYI@317",
+"10-BH1-11": "lWiopMBeqYI@344",
+"10-BH1-12": "lWiopMBeqYI@394",
+"10-BH1-13": "lWiopMBeqYI@455",
+"10-BH1-14": "lWiopMBeqYI@513",
+"10-BH1-15": "lWiopMBeqYI@560",
+"10-BH1-15B": "lWiopMBeqYI@587",
+"10-BH1-15C": "lWiopMBeqYI@602",
+"10-BH1-15D": "lWiopMBeqYI@616",
 "10-BH1-D1": {
 "ten": "Dạng 1: Sự biến thiên, đồ thị và giao điểm",
 "ds": [
@@ -2824,6 +2841,39 @@
 [
 "Câu 8",
 "10-BH1-08"
+]
+]
+},
+"10-BH1-D2": {
+"ten": "Dạng 2: Xác định hàm số bậc hai khi biết các điều kiện",
+"ds": [
+[
+"Câu 9",
+"10-BH1-09"
+],
+[
+"Câu 10",
+"10-BH1-10"
+],
+[
+"Câu 11",
+"10-BH1-11"
+],
+[
+"Câu 12",
+"10-BH1-12"
+],
+[
+"Câu 13",
+"10-BH1-13"
+],
+[
+"Câu 14",
+"10-BH1-14"
+],
+[
+"Câu 15",
+"10-BH1-15"
 ]
 ]
 },
