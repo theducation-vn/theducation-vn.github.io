@@ -20281,6 +20281,20 @@
 "12-XS1-38D": "7TO2taL1O2w@425",
 "12-XS1-39": "7TO2taL1O2w@439",
 "12-XS1-40": "7TO2taL1O2w@497",
+"12-XS1-41": "otMdFZN-3Ts@25",
+"12-XS1-41B": "otMdFZN-3Ts@91",
+"12-XS1-41C": "otMdFZN-3Ts@114",
+"12-XS1-42": "otMdFZN-3Ts@123",
+"12-XS1-42B": "otMdFZN-3Ts@188",
+"12-XS1-43": "otMdFZN-3Ts@241",
+"12-XS1-44": "otMdFZN-3Ts@289",
+"12-XS1-45": "otMdFZN-3Ts@342",
+"12-XS1-45B": "otMdFZN-3Ts@378",
+"12-XS1-45C": "otMdFZN-3Ts@394",
+"12-XS1-45D": "otMdFZN-3Ts@411",
+"12-XS1-46": "otMdFZN-3Ts@448",
+"12-XS1-47": "otMdFZN-3Ts@527",
+"12-XS1-48": "otMdFZN-3Ts@586",
 "12-XS1-D1": {
 "ten": "Dạng 1: Tính xác suất có điều kiện bằng cách đếm trực tiếp",
 "ds": [
@@ -20463,6 +20477,43 @@
 [
 "Câu 40",
 "12-XS1-40"
+]
+]
+},
+"12-XS1-D6": {
+"ten": "Dạng 6: Xác suất có điều kiện kết hợp tổ hợp, quy tắc đếm",
+"ds": [
+[
+"Câu 41",
+"12-XS1-41"
+],
+[
+"Câu 42",
+"12-XS1-42"
+],
+[
+"Câu 43",
+"12-XS1-43"
+],
+[
+"Câu 44",
+"12-XS1-44"
+],
+[
+"Câu 45",
+"12-XS1-45"
+],
+[
+"Câu 46",
+"12-XS1-46"
+],
+[
+"Câu 47",
+"12-XS1-47"
+],
+[
+"Câu 48",
+"12-XS1-48"
 ]
 ]
 },
