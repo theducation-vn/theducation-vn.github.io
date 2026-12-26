@@ -12345,6 +12345,24 @@
 "11-ML5-06D": "L6cHGxcUD3k@509",
 "11-ML5-07": "L6cHGxcUD3k@519",
 "11-ML5-08": "L6cHGxcUD3k@577",
+"11-ML5-09": "PDyWXFQz4ak@27",
+"11-ML5-09B": "PDyWXFQz4ak@84",
+"11-ML5-09C": "PDyWXFQz4ak@98",
+"11-ML5-09D": "PDyWXFQz4ak@125",
+"11-ML5-09E": "PDyWXFQz4ak@137",
+"11-ML5-09F": "PDyWXFQz4ak@152",
+"11-ML5-10": "PDyWXFQz4ak@200",
+"11-ML5-10B": "PDyWXFQz4ak@266",
+"11-ML5-10C": "PDyWXFQz4ak@289",
+"11-ML5-11": "PDyWXFQz4ak@321",
+"11-ML5-12": "PDyWXFQz4ak@364",
+"11-ML5-13": "PDyWXFQz4ak@409",
+"11-ML5-14": "PDyWXFQz4ak@461",
+"11-ML5-14B": "PDyWXFQz4ak@491",
+"11-ML5-14C": "PDyWXFQz4ak@516",
+"11-ML5-14D": "PDyWXFQz4ak@531",
+"11-ML5-15": "PDyWXFQz4ak@539",
+"11-ML5-16": "PDyWXFQz4ak@594",
 "11-ML5-D1": {
 "ten": "Dạng 1: Bất phương trình mũ cơ bản, đưa về cùng cơ số",
 "ds": [
@@ -12379,6 +12397,43 @@
 [
 "Câu 8",
 "11-ML5-08"
+]
+]
+},
+"11-ML5-D2": {
+"ten": "Dạng 2: Bất phương trình lôgarit cơ bản, đưa về cùng cơ số",
+"ds": [
+[
+"Câu 9",
+"11-ML5-09"
+],
+[
+"Câu 10",
+"11-ML5-10"
+],
+[
+"Câu 11",
+"11-ML5-11"
+],
+[
+"Câu 12",
+"11-ML5-12"
+],
+[
+"Câu 13",
+"11-ML5-13"
+],
+[
+"Câu 14",
+"11-ML5-14"
+],
+[
+"Câu 15",
+"11-ML5-15"
+],
+[
+"Câu 16",
+"11-ML5-16"
 ]
 ]
 },
