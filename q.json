@@ -3185,6 +3185,21 @@
 "10-BH3-08B": "mxaLrgd7ff0@421",
 "10-BH3-08C": "mxaLrgd7ff0@432",
 "10-BH3-08D": "mxaLrgd7ff0@449",
+"10-BH3-09": "kpj6w3I2FTw@24",
+"10-BH3-09B": "kpj6w3I2FTw@62",
+"10-BH3-09C": "kpj6w3I2FTw@113",
+"10-BH3-09D": "kpj6w3I2FTw@118",
+"10-BH3-09E": "kpj6w3I2FTw@159",
+"10-BH3-09F": "kpj6w3I2FTw@175",
+"10-BH3-10": "kpj6w3I2FTw@230",
+"10-BH3-11": "kpj6w3I2FTw@278",
+"10-BH3-12": "kpj6w3I2FTw@333",
+"10-BH3-13": "kpj6w3I2FTw@387",
+"10-BH3-14": "kpj6w3I2FTw@433",
+"10-BH3-14B": "kpj6w3I2FTw@460",
+"10-BH3-14C": "kpj6w3I2FTw@473",
+"10-BH3-14D": "kpj6w3I2FTw@494",
+"10-BH3-15": "kpj6w3I2FTw@505",
 "10-BH3-D1": {
 "ten": "Dạng 1: Xét dấu tam thức bậc hai",
 "ds": [
@@ -3219,6 +3234,39 @@
 [
 "Câu 8",
 "10-BH3-08"
+]
+]
+},
+"10-BH3-D2": {
+"ten": "Dạng 2: Xét dấu tích, thương của các biểu thức",
+"ds": [
+[
+"Câu 9",
+"10-BH3-09"
+],
+[
+"Câu 10",
+"10-BH3-10"
+],
+[
+"Câu 11",
+"10-BH3-11"
+],
+[
+"Câu 12",
+"10-BH3-12"
+],
+[
+"Câu 13",
+"10-BH3-13"
+],
+[
+"Câu 14",
+"10-BH3-14"
+],
+[
+"Câu 15",
+"10-BH3-15"
 ]
 ]
 },
