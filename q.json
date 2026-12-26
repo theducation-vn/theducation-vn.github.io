@@ -3577,6 +3577,18 @@
 "10-BH4-28B": "TqMC5d1cEgk@650",
 "10-BH4-28C": "TqMC5d1cEgk@666",
 "10-BH4-28D": "TqMC5d1cEgk@677",
+"10-BH4-29": "OIdCUi3XhLo@26",
+"10-BH4-29B": "OIdCUi3XhLo@130",
+"10-BH4-29C": "OIdCUi3XhLo@168",
+"10-BH4-30": "OIdCUi3XhLo@189",
+"10-BH4-31": "OIdCUi3XhLo@243",
+"10-BH4-32": "OIdCUi3XhLo@281",
+"10-BH4-33": "OIdCUi3XhLo@341",
+"10-BH4-34": "OIdCUi3XhLo@427",
+"10-BH4-35": "OIdCUi3XhLo@473",
+"10-BH4-35B": "OIdCUi3XhLo@508",
+"10-BH4-35C": "OIdCUi3XhLo@524",
+"10-BH4-35D": "OIdCUi3XhLo@537",
 "10-BH4-D1": {
 "ten": "Dạng 1: Phương trình dạng \\ √ax²+bx+c=√dx²+ex+f",
 "ds": [
@@ -3706,6 +3718,39 @@
 [
 "Câu 28",
 "10-BH4-28"
+]
+]
+},
+"10-BH4-D5": {
+"ten": "Dạng 5: Giải phương trình dựa vào đồ thị",
+"ds": [
+[
+"Câu 29",
+"10-BH4-29"
+],
+[
+"Câu 30",
+"10-BH4-30"
+],
+[
+"Câu 31",
+"10-BH4-31"
+],
+[
+"Câu 32",
+"10-BH4-32"
+],
+[
+"Câu 33",
+"10-BH4-33"
+],
+[
+"Câu 34",
+"10-BH4-34"
+],
+[
+"Câu 35",
+"10-BH4-35"
 ]
 ]
 },
