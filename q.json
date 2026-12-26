@@ -3547,6 +3547,21 @@
 "10-BH4-14B": "4WvfxSWk3eY@517",
 "10-BH4-14C": "4WvfxSWk3eY@534",
 "10-BH4-14D": "4WvfxSWk3eY@557",
+"10-BH4-15": "bZ3LLUNRGag@23",
+"10-BH4-15B": "bZ3LLUNRGag@76",
+"10-BH4-15C": "bZ3LLUNRGag@97",
+"10-BH4-15D": "bZ3LLUNRGag@154",
+"10-BH4-15E": "bZ3LLUNRGag@199",
+"10-BH4-15F": "bZ3LLUNRGag@225",
+"10-BH4-16": "bZ3LLUNRGag@271",
+"10-BH4-17": "bZ3LLUNRGag@312",
+"10-BH4-18": "bZ3LLUNRGag@358",
+"10-BH4-19": "bZ3LLUNRGag@421",
+"10-BH4-20": "bZ3LLUNRGag@492",
+"10-BH4-21": "bZ3LLUNRGag@580",
+"10-BH4-21B": "bZ3LLUNRGag@620",
+"10-BH4-21C": "bZ3LLUNRGag@630",
+"10-BH4-21D": "bZ3LLUNRGag@651",
 "10-BH4-D1": {
 "ten": "Dạng 1: Phương trình dạng \\ √ax²+bx+c=√dx²+ex+f",
 "ds": [
@@ -3610,6 +3625,39 @@
 [
 "Câu 14",
 "10-BH4-14"
+]
+]
+},
+"10-BH4-D3": {
+"ten": "Dạng 3: Phương trình tích có chứa căn thức",
+"ds": [
+[
+"Câu 15",
+"10-BH4-15"
+],
+[
+"Câu 16",
+"10-BH4-16"
+],
+[
+"Câu 17",
+"10-BH4-17"
+],
+[
+"Câu 18",
+"10-BH4-18"
+],
+[
+"Câu 19",
+"10-BH4-19"
+],
+[
+"Câu 20",
+"10-BH4-20"
+],
+[
+"Câu 21",
+"10-BH4-21"
 ]
 ]
 },
