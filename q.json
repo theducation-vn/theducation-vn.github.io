@@ -11312,6 +11312,26 @@
 "11-ML4-30C": "LXP38hkRBqk@513",
 "11-ML4-30D": "LXP38hkRBqk@533",
 "11-ML4-31": "LXP38hkRBqk@539",
+"11-ML4-32": "rihPmqsFdBk@25",
+"11-ML4-32B": "rihPmqsFdBk@78",
+"11-ML4-32C": "rihPmqsFdBk@95",
+"11-ML4-32D": "rihPmqsFdBk@141",
+"11-ML4-32E": "rihPmqsFdBk@160",
+"11-ML4-32F": "rihPmqsFdBk@183",
+"11-ML4-33": "rihPmqsFdBk@228",
+"11-ML4-33B": "rihPmqsFdBk@253",
+"11-ML4-33C": "rihPmqsFdBk@271",
+"11-ML4-33D": "rihPmqsFdBk@292",
+"11-ML4-33E": "rihPmqsFdBk@310",
+"11-ML4-34": "rihPmqsFdBk@341",
+"11-ML4-35": "rihPmqsFdBk@384",
+"11-ML4-35B": "rihPmqsFdBk@416",
+"11-ML4-35C": "rihPmqsFdBk@432",
+"11-ML4-35D": "rihPmqsFdBk@446",
+"11-ML4-36": "rihPmqsFdBk@457",
+"11-ML4-37": "rihPmqsFdBk@505",
+"11-ML4-38": "rihPmqsFdBk@548",
+"11-ML4-39": "rihPmqsFdBk@603",
 "11-ML4-D1": {
 "ten": "Dạng 1: Phương trình mũ, phương trình lôgarit cơ bản",
 "ds": [
@@ -11453,6 +11473,43 @@
 [
 "Câu 31",
 "11-ML4-31"
+]
+]
+},
+"11-ML4-D5": {
+"ten": "Dạng 5: Phương pháp lôgarit hóa, mũ hóa",
+"ds": [
+[
+"Câu 32",
+"11-ML4-32"
+],
+[
+"Câu 33",
+"11-ML4-33"
+],
+[
+"Câu 34",
+"11-ML4-34"
+],
+[
+"Câu 35",
+"11-ML4-35"
+],
+[
+"Câu 36",
+"11-ML4-36"
+],
+[
+"Câu 37",
+"11-ML4-37"
+],
+[
+"Câu 38",
+"11-ML4-38"
+],
+[
+"Câu 39",
+"11-ML4-39"
 ]
 ]
 },
