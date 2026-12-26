@@ -9937,6 +9937,32 @@
 "11-ML1-31": "vbdTlrm4IHE@703",
 "11-ML1-32": "vbdTlrm4IHE@765",
 "11-ML1-33": "vbdTlrm4IHE@828",
+"11-ML1-34": "LNWyxYi4a0E@25",
+"11-ML1-34B": "LNWyxYi4a0E@66",
+"11-ML1-34C": "LNWyxYi4a0E@81",
+"11-ML1-34D": "LNWyxYi4a0E@92",
+"11-ML1-34E": "LNWyxYi4a0E@103",
+"11-ML1-34F": "LNWyxYi4a0E@120",
+"11-ML1-34G": "LNWyxYi4a0E@138",
+"11-ML1-34H": "LNWyxYi4a0E@155",
+"11-ML1-34I": "LNWyxYi4a0E@166",
+"11-ML1-34K": "LNWyxYi4a0E@182",
+"11-ML1-35": "LNWyxYi4a0E@206",
+"11-ML1-36": "LNWyxYi4a0E@242",
+"11-ML1-37": "LNWyxYi4a0E@281",
+"11-ML1-38": "LNWyxYi4a0E@313",
+"11-ML1-39": "LNWyxYi4a0E@345",
+"11-ML1-40": "LNWyxYi4a0E@386",
+"11-ML1-41": "LNWyxYi4a0E@423",
+"11-ML1-42": "LNWyxYi4a0E@458",
+"11-ML1-43": "LNWyxYi4a0E@507",
+"11-ML1-44": "LNWyxYi4a0E@551",
+"11-ML1-45": "LNWyxYi4a0E@593",
+"11-ML1-46": "LNWyxYi4a0E@650",
+"11-ML1-47": "LNWyxYi4a0E@684",
+"11-ML1-48": "LNWyxYi4a0E@716",
+"11-ML1-49": "LNWyxYi4a0E@740",
+"11-ML1-50": "LNWyxYi4a0E@772",
 "11-ML1-D1": {
 "ten": "Dạng 1: Rút gọn và tính giá trị của biểu thức",
 "ds": [
@@ -10076,6 +10102,79 @@
 [
 "Câu 33",
 "11-ML1-33"
+]
+]
+},
+"11-ML1-D3": {
+"ten": "Dạng 3: Điều kiện cho các biểu thức chứa lũy thừa",
+"ds": [
+[
+"Câu 34",
+"11-ML1-34"
+],
+[
+"Câu 35",
+"11-ML1-35"
+],
+[
+"Câu 36",
+"11-ML1-36"
+],
+[
+"Câu 37",
+"11-ML1-37"
+],
+[
+"Câu 38",
+"11-ML1-38"
+],
+[
+"Câu 39",
+"11-ML1-39"
+],
+[
+"Câu 40",
+"11-ML1-40"
+],
+[
+"Câu 41",
+"11-ML1-41"
+],
+[
+"Câu 42",
+"11-ML1-42"
+],
+[
+"Câu 43",
+"11-ML1-43"
+],
+[
+"Câu 44",
+"11-ML1-44"
+],
+[
+"Câu 45",
+"11-ML1-45"
+],
+[
+"Câu 46",
+"11-ML1-46"
+],
+[
+"Câu 47",
+"11-ML1-47"
+],
+[
+"Câu 48",
+"11-ML1-48"
+],
+[
+"Câu 49",
+"11-ML1-49"
+],
+[
+"Câu 50",
+"11-ML1-50"
 ]
 ]
 },
