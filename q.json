@@ -11264,6 +11264,24 @@
 "11-ML4-06": "GaBbD9bGtwc@480",
 "11-ML4-07": "GaBbD9bGtwc@515",
 "11-ML4-08": "GaBbD9bGtwc@547",
+"11-ML4-09": "KoVCKfX5hJ8@23",
+"11-ML4-09B": "KoVCKfX5hJ8@70",
+"11-ML4-09C": "KoVCKfX5hJ8@87",
+"11-ML4-09D": "KoVCKfX5hJ8@121",
+"11-ML4-10": "KoVCKfX5hJ8@168",
+"11-ML4-10B": "KoVCKfX5hJ8@197",
+"11-ML4-10C": "KoVCKfX5hJ8@217",
+"11-ML4-10D": "KoVCKfX5hJ8@241",
+"11-ML4-10E": "KoVCKfX5hJ8@258",
+"11-ML4-11": "KoVCKfX5hJ8@287",
+"11-ML4-12": "KoVCKfX5hJ8@326",
+"11-ML4-13": "KoVCKfX5hJ8@359",
+"11-ML4-14": "KoVCKfX5hJ8@397",
+"11-ML4-14B": "KoVCKfX5hJ8@429",
+"11-ML4-14C": "KoVCKfX5hJ8@443",
+"11-ML4-14D": "KoVCKfX5hJ8@455",
+"11-ML4-15": "KoVCKfX5hJ8@473",
+"11-ML4-16": "KoVCKfX5hJ8@521",
 "11-ML4-D1": {
 "ten": "Dạng 1: Phương trình mũ, phương trình lôgarit cơ bản",
 "ds": [
@@ -11298,6 +11316,43 @@
 [
 "Câu 8",
 "11-ML4-08"
+]
+]
+},
+"11-ML4-D2": {
+"ten": "Dạng 2: Phương pháp đưa về cùng cơ số",
+"ds": [
+[
+"Câu 9",
+"11-ML4-09"
+],
+[
+"Câu 10",
+"11-ML4-10"
+],
+[
+"Câu 11",
+"11-ML4-11"
+],
+[
+"Câu 12",
+"11-ML4-12"
+],
+[
+"Câu 13",
+"11-ML4-13"
+],
+[
+"Câu 14",
+"11-ML4-14"
+],
+[
+"Câu 15",
+"11-ML4-15"
+],
+[
+"Câu 16",
+"11-ML4-16"
 ]
 ]
 },
