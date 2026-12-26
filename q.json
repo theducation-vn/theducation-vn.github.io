@@ -10944,6 +10944,74 @@
 ]
 ]
 },
+"11-ML3-01": "Qg5hYMHPyTo@23",
+"11-ML3-01B": "Qg5hYMHPyTo@72",
+"11-ML3-01C": "Qg5hYMHPyTo@85",
+"11-ML3-01D": "Qg5hYMHPyTo@90",
+"11-ML3-01E": "Qg5hYMHPyTo@108",
+"11-ML3-01F": "Qg5hYMHPyTo@128",
+"11-ML3-02": "Qg5hYMHPyTo@144",
+"11-ML3-02B": "Qg5hYMHPyTo@167",
+"11-ML3-02C": "Qg5hYMHPyTo@180",
+"11-ML3-02D": "Qg5hYMHPyTo@191",
+"11-ML3-02E": "Qg5hYMHPyTo@203",
+"11-ML3-02F": "Qg5hYMHPyTo@221",
+"11-ML3-02G": "Qg5hYMHPyTo@239",
+"11-ML3-02H": "Qg5hYMHPyTo@258",
+"11-ML3-03": "Qg5hYMHPyTo@283",
+"11-ML3-03B": "Qg5hYMHPyTo@315",
+"11-ML3-03C": "Qg5hYMHPyTo@327",
+"11-ML3-03D": "Qg5hYMHPyTo@347",
+"11-ML3-04": "Qg5hYMHPyTo@368",
+"11-ML3-05": "Qg5hYMHPyTo@412",
+"11-ML3-06": "Qg5hYMHPyTo@464",
+"11-ML3-07": "Qg5hYMHPyTo@505",
+"11-ML3-08": "Qg5hYMHPyTo@571",
+"11-ML3-08B": "Qg5hYMHPyTo@597",
+"11-ML3-08C": "Qg5hYMHPyTo@608",
+"11-ML3-08D": "Qg5hYMHPyTo@626",
+"11-ML3-09": "Qg5hYMHPyTo@655",
+"11-ML3-D1": {
+"ten": "Dạng 1: Tìm tập xác định của hàm số",
+"ds": [
+[
+"Câu 1",
+"11-ML3-01"
+],
+[
+"Câu 2",
+"11-ML3-02"
+],
+[
+"Câu 3",
+"11-ML3-03"
+],
+[
+"Câu 4",
+"11-ML3-04"
+],
+[
+"Câu 5",
+"11-ML3-05"
+],
+[
+"Câu 6",
+"11-ML3-06"
+],
+[
+"Câu 7",
+"11-ML3-07"
+],
+[
+"Câu 8",
+"11-ML3-08"
+],
+[
+"Câu 9",
+"11-ML3-09"
+]
+]
+},
 "11H-01-01": "x8xHxt4WaVc@34",
 "11H-01-01B": "x8xHxt4WaVc@157",
 "11H-01-02": "x8xHxt4WaVc@198",
