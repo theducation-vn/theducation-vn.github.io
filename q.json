@@ -3170,6 +3170,58 @@
 ]
 ]
 },
+"10-BH3-01": "mxaLrgd7ff0@22",
+"10-BH3-01B": "mxaLrgd7ff0@69",
+"10-BH3-01C": "mxaLrgd7ff0@86",
+"10-BH3-01D": "mxaLrgd7ff0@107",
+"10-BH3-01E": "mxaLrgd7ff0@131",
+"10-BH3-02": "mxaLrgd7ff0@143",
+"10-BH3-03": "mxaLrgd7ff0@197",
+"10-BH3-04": "mxaLrgd7ff0@234",
+"10-BH3-05": "mxaLrgd7ff0@268",
+"10-BH3-06": "mxaLrgd7ff0@307",
+"10-BH3-07": "mxaLrgd7ff0@343",
+"10-BH3-08": "mxaLrgd7ff0@393",
+"10-BH3-08B": "mxaLrgd7ff0@421",
+"10-BH3-08C": "mxaLrgd7ff0@432",
+"10-BH3-08D": "mxaLrgd7ff0@449",
+"10-BH3-D1": {
+"ten": "Dạng 1: Xét dấu tam thức bậc hai",
+"ds": [
+[
+"Câu 1",
+"10-BH3-01"
+],
+[
+"Câu 2",
+"10-BH3-02"
+],
+[
+"Câu 3",
+"10-BH3-03"
+],
+[
+"Câu 4",
+"10-BH3-04"
+],
+[
+"Câu 5",
+"10-BH3-05"
+],
+[
+"Câu 6",
+"10-BH3-06"
+],
+[
+"Câu 7",
+"10-BH3-07"
+],
+[
+"Câu 8",
+"10-BH3-08"
+]
+]
+},
 "10-D11": {
 "ten": "Đề ôn tập HK1 - Đề số 1",
 "ds": [
