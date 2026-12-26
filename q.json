@@ -3562,6 +3562,21 @@
 "10-BH4-21B": "bZ3LLUNRGag@620",
 "10-BH4-21C": "bZ3LLUNRGag@630",
 "10-BH4-21D": "bZ3LLUNRGag@651",
+"10-BH4-22": "TqMC5d1cEgk@24",
+"10-BH4-22B": "TqMC5d1cEgk@95",
+"10-BH4-22C": "TqMC5d1cEgk@138",
+"10-BH4-22D": "TqMC5d1cEgk@175",
+"10-BH4-22E": "TqMC5d1cEgk@214",
+"10-BH4-22F": "TqMC5d1cEgk@261",
+"10-BH4-23": "TqMC5d1cEgk@311",
+"10-BH4-24": "TqMC5d1cEgk@364",
+"10-BH4-25": "TqMC5d1cEgk@429",
+"10-BH4-26": "TqMC5d1cEgk@486",
+"10-BH4-27": "TqMC5d1cEgk@542",
+"10-BH4-28": "TqMC5d1cEgk@609",
+"10-BH4-28B": "TqMC5d1cEgk@650",
+"10-BH4-28C": "TqMC5d1cEgk@666",
+"10-BH4-28D": "TqMC5d1cEgk@677",
 "10-BH4-D1": {
 "ten": "Dạng 1: Phương trình dạng \\ √ax²+bx+c=√dx²+ex+f",
 "ds": [
@@ -3658,6 +3673,39 @@
 [
 "Câu 21",
 "10-BH4-21"
+]
+]
+},
+"10-BH4-D4": {
+"ten": "Dạng 4: Đặt ẩn phụ, phương trình chứa hai căn thức",
+"ds": [
+[
+"Câu 22",
+"10-BH4-22"
+],
+[
+"Câu 23",
+"10-BH4-23"
+],
+[
+"Câu 24",
+"10-BH4-24"
+],
+[
+"Câu 25",
+"10-BH4-25"
+],
+[
+"Câu 26",
+"10-BH4-26"
+],
+[
+"Câu 27",
+"10-BH4-27"
+],
+[
+"Câu 28",
+"10-BH4-28"
 ]
 ]
 },
