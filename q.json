@@ -10121,6 +10121,25 @@
 "11-ML2-23": "3oPhEw_QCv8@1478",
 "11-ML2-24": "3oPhEw_QCv8@1538",
 "11-ML2-25": "3oPhEw_QCv8@1621",
+"11-ML2-26": "bDk4ksXLEKs@21",
+"11-ML2-26B": "bDk4ksXLEKs@58",
+"11-ML2-26C": "bDk4ksXLEKs@69",
+"11-ML2-26D": "bDk4ksXLEKs@81",
+"11-ML2-26E": "bDk4ksXLEKs@123",
+"11-ML2-26F": "bDk4ksXLEKs@144",
+"11-ML2-26G": "bDk4ksXLEKs@176",
+"11-ML2-26H": "bDk4ksXLEKs@189",
+"11-ML2-27": "bDk4ksXLEKs@210",
+"11-ML2-27B": "bDk4ksXLEKs@244",
+"11-ML2-27C": "bDk4ksXLEKs@272",
+"11-ML2-27D": "bDk4ksXLEKs@302",
+"11-ML2-27E": "bDk4ksXLEKs@324",
+"11-ML2-27F": "bDk4ksXLEKs@402",
+"11-ML2-27G": "bDk4ksXLEKs@442",
+"11-ML2-28": "bDk4ksXLEKs@506",
+"11-ML2-29": "bDk4ksXLEKs@550",
+"11-ML2-30": "bDk4ksXLEKs@613",
+"11-ML2-31": "bDk4ksXLEKs@674",
 "11-ML2-D1": {
 "ten": "Dạng 1: Rút gọn và tính giá trị của biểu thức",
 "ds": [
@@ -10223,6 +10242,35 @@
 [
 "Câu 25",
 "11-ML2-25"
+]
+]
+},
+"11-ML2-D2": {
+"ten": "Dạng 2: So sánh lôgarit",
+"ds": [
+[
+"Câu 26",
+"11-ML2-26"
+],
+[
+"Câu 27",
+"11-ML2-27"
+],
+[
+"Câu 28",
+"11-ML2-28"
+],
+[
+"Câu 29",
+"11-ML2-29"
+],
+[
+"Câu 30",
+"11-ML2-30"
+],
+[
+"Câu 31",
+"11-ML2-31"
 ]
 ]
 },
