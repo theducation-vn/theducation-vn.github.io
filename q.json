@@ -5260,6 +5260,18 @@
 "10-TH1-37B": "FHRPAtr9atk@478",
 "10-TH1-37C": "FHRPAtr9atk@498",
 "10-TH1-37D": "FHRPAtr9atk@514",
+"10-TH1-38": "jRTO7U8jeKo@32",
+"10-TH1-38B": "jRTO7U8jeKo@132",
+"10-TH1-38C": "jRTO7U8jeKo@180",
+"10-TH1-39": "jRTO7U8jeKo@222",
+"10-TH1-40": "jRTO7U8jeKo@284",
+"10-TH1-41": "jRTO7U8jeKo@338",
+"10-TH1-42": "jRTO7U8jeKo@391",
+"10-TH1-43": "jRTO7U8jeKo@444",
+"10-TH1-43B": "jRTO7U8jeKo@478",
+"10-TH1-43C": "jRTO7U8jeKo@493",
+"10-TH1-43D": "jRTO7U8jeKo@516",
+"10-TH1-44": "jRTO7U8jeKo@537",
 "10-TH1-D1": {
 "ten": "Dạng 1: Quy tắc cộng",
 "ds": [
@@ -5397,6 +5409,39 @@
 [
 "Câu 37",
 "10-TH1-37"
+]
+]
+},
+"10-TH1-D6": {
+"ten": "Dạng 6: Đếm số tự nhiên chia hết, so sánh với một số, có chữ số ở vị trí đặc biệt",
+"ds": [
+[
+"Câu 38",
+"10-TH1-38"
+],
+[
+"Câu 39",
+"10-TH1-39"
+],
+[
+"Câu 40",
+"10-TH1-40"
+],
+[
+"Câu 41",
+"10-TH1-41"
+],
+[
+"Câu 42",
+"10-TH1-42"
+],
+[
+"Câu 43",
+"10-TH1-43"
+],
+[
+"Câu 44",
+"10-TH1-44"
 ]
 ]
 },
