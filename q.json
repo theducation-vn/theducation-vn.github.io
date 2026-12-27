@@ -12991,6 +12991,17 @@
 "11-ML6-12B": "ItGX-NmRYiM@506",
 "11-ML6-12C": "ItGX-NmRYiM@520",
 "11-ML6-12D": "ItGX-NmRYiM@535",
+"11-ML6-13": "vrgyA9Sm2Z0@33",
+"11-ML6-13B": "vrgyA9Sm2Z0@111",
+"11-ML6-13C": "vrgyA9Sm2Z0@142",
+"11-ML6-14": "vrgyA9Sm2Z0@162",
+"11-ML6-15": "vrgyA9Sm2Z0@221",
+"11-ML6-16": "vrgyA9Sm2Z0@287",
+"11-ML6-17": "vrgyA9Sm2Z0@358",
+"11-ML6-18": "vrgyA9Sm2Z0@411",
+"11-ML6-18B": "vrgyA9Sm2Z0@448",
+"11-ML6-18C": "vrgyA9Sm2Z0@463",
+"11-ML6-18D": "vrgyA9Sm2Z0@480",
 "11-ML6-D1": {
 "ten": "Dạng 1: Bài toán lãi đơn",
 "ds": [
@@ -13046,6 +13057,35 @@
 [
 "Câu 12",
 "11-ML6-12"
+]
+]
+},
+"11-ML6-D3": {
+"ten": "Dạng 3: Lãi kép theo kì hạn, lãi suất thay đổi, lãi kép liên tục",
+"ds": [
+[
+"Câu 13",
+"11-ML6-13"
+],
+[
+"Câu 14",
+"11-ML6-14"
+],
+[
+"Câu 15",
+"11-ML6-15"
+],
+[
+"Câu 16",
+"11-ML6-16"
+],
+[
+"Câu 17",
+"11-ML6-17"
+],
+[
+"Câu 18",
+"11-ML6-18"
 ]
 ]
 },
