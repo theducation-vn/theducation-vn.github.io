@@ -21157,6 +21157,56 @@
 ]
 ]
 },
+"12-XS2-01": "WMaWiDiEJWg@26",
+"12-XS2-01B": "WMaWiDiEJWg@118",
+"12-XS2-02": "WMaWiDiEJWg@144",
+"12-XS2-02B": "WMaWiDiEJWg@234",
+"12-XS2-03": "WMaWiDiEJWg@272",
+"12-XS2-04": "WMaWiDiEJWg@339",
+"12-XS2-05": "WMaWiDiEJWg@384",
+"12-XS2-06": "WMaWiDiEJWg@431",
+"12-XS2-07": "WMaWiDiEJWg@489",
+"12-XS2-08": "WMaWiDiEJWg@540",
+"12-XS2-08B": "WMaWiDiEJWg@581",
+"12-XS2-08C": "WMaWiDiEJWg@596",
+"12-XS2-08D": "WMaWiDiEJWg@612",
+"12-XS2-D1": {
+"ten": "Dạng 1: Tính xác suất bằng công thức xác suất toàn phần",
+"ds": [
+[
+"Câu 1",
+"12-XS2-01"
+],
+[
+"Câu 2",
+"12-XS2-02"
+],
+[
+"Câu 3",
+"12-XS2-03"
+],
+[
+"Câu 4",
+"12-XS2-04"
+],
+[
+"Câu 5",
+"12-XS2-05"
+],
+[
+"Câu 6",
+"12-XS2-06"
+],
+[
+"Câu 7",
+"12-XS2-07"
+],
+[
+"Câu 8",
+"12-XS2-08"
+]
+]
+},
 "12H-01-01": "t-RqPj3gUj4@34",
 "12H-01-01B": "t-RqPj3gUj4@145",
 "12H-01-01C": "t-RqPj3gUj4@175",
