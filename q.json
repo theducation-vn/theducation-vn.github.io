@@ -12409,6 +12409,19 @@
 "11-ML5-37": "co_ez874pmo@505",
 "11-ML5-38": "co_ez874pmo@598",
 "11-ML5-39": "co_ez874pmo@653",
+"11-ML5-47": "UYgHEDSP57M@23",
+"11-ML5-47B": "UYgHEDSP57M@169",
+"11-ML5-47C": "UYgHEDSP57M@197",
+"11-ML5-48": "UYgHEDSP57M@284",
+"11-ML5-48B": "UYgHEDSP57M@403",
+"11-ML5-49": "UYgHEDSP57M@469",
+"11-ML5-50": "UYgHEDSP57M@538",
+"11-ML5-50B": "UYgHEDSP57M@579",
+"11-ML5-50C": "UYgHEDSP57M@600",
+"11-ML5-50D": "UYgHEDSP57M@619",
+"11-ML5-51": "UYgHEDSP57M@645",
+"11-ML5-52": "UYgHEDSP57M@738",
+"11-ML5-53": "UYgHEDSP57M@825",
 "11-ML5-D1": {
 "ten": "Dạng 1: Bất phương trình mũ cơ bản, đưa về cùng cơ số",
 "ds": [
@@ -12587,6 +12600,39 @@
 [
 "Câu 39",
 "11-ML5-39"
+]
+]
+},
+"11-ML5-D7": {
+"ten": "Dạng 7: Bất phương trình chứa tham số",
+"ds": [
+[
+"Câu 47",
+"11-ML5-47"
+],
+[
+"Câu 48",
+"11-ML5-48"
+],
+[
+"Câu 49",
+"11-ML5-49"
+],
+[
+"Câu 50",
+"11-ML5-50"
+],
+[
+"Câu 51",
+"11-ML5-51"
+],
+[
+"Câu 52",
+"11-ML5-52"
+],
+[
+"Câu 53",
+"11-ML5-53"
 ]
 ]
 },
