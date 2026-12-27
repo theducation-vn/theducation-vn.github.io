@@ -21198,6 +21198,18 @@
 "12-XS2-24B": "lGhWrSIgJ0w@590",
 "12-XS2-24C": "lGhWrSIgJ0w@604",
 "12-XS2-24D": "lGhWrSIgJ0w@623",
+"12-XS2-25": "ivEI-Sf6KN8@26",
+"12-XS2-25B": "ivEI-Sf6KN8@120",
+"12-XS2-26": "ivEI-Sf6KN8@142",
+"12-XS2-27": "ivEI-Sf6KN8@232",
+"12-XS2-28": "ivEI-Sf6KN8@276",
+"12-XS2-29": "ivEI-Sf6KN8@328",
+"12-XS2-30": "ivEI-Sf6KN8@410",
+"12-XS2-30B": "ivEI-Sf6KN8@455",
+"12-XS2-30C": "ivEI-Sf6KN8@465",
+"12-XS2-30D": "ivEI-Sf6KN8@485",
+"12-XS2-31": "ivEI-Sf6KN8@519",
+"12-XS2-32": "ivEI-Sf6KN8@592",
 "12-XS2-D1": {
 "ten": "Dạng 1: Tính xác suất bằng công thức xác suất toàn phần",
 "ds": [
@@ -21306,6 +21318,43 @@
 [
 "Câu 24",
 "12-XS2-24"
+]
+]
+},
+"12-XS2-D4": {
+"ten": "Dạng 4: Công thức Bayes trong bài toán chọn hộp, chuyển đồ vật",
+"ds": [
+[
+"Câu 25",
+"12-XS2-25"
+],
+[
+"Câu 26",
+"12-XS2-26"
+],
+[
+"Câu 27",
+"12-XS2-27"
+],
+[
+"Câu 28",
+"12-XS2-28"
+],
+[
+"Câu 29",
+"12-XS2-29"
+],
+[
+"Câu 30",
+"12-XS2-30"
+],
+[
+"Câu 31",
+"12-XS2-31"
+],
+[
+"Câu 32",
+"12-XS2-32"
 ]
 ]
 },
