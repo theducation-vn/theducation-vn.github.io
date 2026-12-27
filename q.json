@@ -21183,6 +21183,21 @@
 "12-XS2-14D": "NSWpsPHggVk@509",
 "12-XS2-15": "NSWpsPHggVk@532",
 "12-XS2-16": "NSWpsPHggVk@624",
+"12-XS2-17": "lGhWrSIgJ0w@25",
+"12-XS2-17B": "lGhWrSIgJ0w@121",
+"12-XS2-17C": "lGhWrSIgJ0w@135",
+"12-XS2-17D": "lGhWrSIgJ0w@157",
+"12-XS2-18": "lGhWrSIgJ0w@170",
+"12-XS2-18B": "lGhWrSIgJ0w@228",
+"12-XS2-19": "lGhWrSIgJ0w@248",
+"12-XS2-20": "lGhWrSIgJ0w@299",
+"12-XS2-21": "lGhWrSIgJ0w@357",
+"12-XS2-22": "lGhWrSIgJ0w@417",
+"12-XS2-23": "lGhWrSIgJ0w@482",
+"12-XS2-24": "lGhWrSIgJ0w@541",
+"12-XS2-24B": "lGhWrSIgJ0w@590",
+"12-XS2-24C": "lGhWrSIgJ0w@604",
+"12-XS2-24D": "lGhWrSIgJ0w@623",
 "12-XS2-D1": {
 "ten": "Dạng 1: Tính xác suất bằng công thức xác suất toàn phần",
 "ds": [
@@ -21254,6 +21269,43 @@
 [
 "Câu 16",
 "12-XS2-16"
+]
+]
+},
+"12-XS2-D3": {
+"ten": "Dạng 3: Tính xác suất bằng công thức Bayes",
+"ds": [
+[
+"Câu 17",
+"12-XS2-17"
+],
+[
+"Câu 18",
+"12-XS2-18"
+],
+[
+"Câu 19",
+"12-XS2-19"
+],
+[
+"Câu 20",
+"12-XS2-20"
+],
+[
+"Câu 21",
+"12-XS2-21"
+],
+[
+"Câu 22",
+"12-XS2-22"
+],
+[
+"Câu 23",
+"12-XS2-23"
+],
+[
+"Câu 24",
+"12-XS2-24"
 ]
 ]
 },
