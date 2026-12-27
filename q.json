@@ -5539,6 +5539,54 @@
 ]
 ]
 },
+"10-TH2-01": "8otiyR_ENsE@29",
+"10-TH2-01B": "8otiyR_ENsE@95",
+"10-TH2-01C": "8otiyR_ENsE@109",
+"10-TH2-01D": "8otiyR_ENsE@120",
+"10-TH2-02": "8otiyR_ENsE@134",
+"10-TH2-02B": "8otiyR_ENsE@188",
+"10-TH2-02C": "8otiyR_ENsE@238",
+"10-TH2-03": "8otiyR_ENsE@258",
+"10-TH2-04": "8otiyR_ENsE@319",
+"10-TH2-05": "8otiyR_ENsE@356",
+"10-TH2-06": "8otiyR_ENsE@406",
+"10-TH2-07": "8otiyR_ENsE@453",
+"10-TH2-07B": "8otiyR_ENsE@487",
+"10-TH2-07C": "8otiyR_ENsE@500",
+"10-TH2-07D": "8otiyR_ENsE@513",
+"10-TH2-D1": {
+"ten": "Dạng 1: Tính toán với số hoán vị, số chỉnh hợp, số tổ hợp",
+"ds": [
+[
+"Câu 1",
+"10-TH2-01"
+],
+[
+"Câu 2",
+"10-TH2-02"
+],
+[
+"Câu 3",
+"10-TH2-03"
+],
+[
+"Câu 4",
+"10-TH2-04"
+],
+[
+"Câu 5",
+"10-TH2-05"
+],
+[
+"Câu 6",
+"10-TH2-06"
+],
+[
+"Câu 7",
+"10-TH2-07"
+]
+]
+},
 "10H-01-01": "OkLu_Z3mfEw@37",
 "10H-01-01B": "OkLu_Z3mfEw@149",
 "10H-01-01C": "OkLu_Z3mfEw@184",
