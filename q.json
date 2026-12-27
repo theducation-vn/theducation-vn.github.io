@@ -13015,6 +13015,19 @@
 "11-ML6-25B": "-JJIi7FG2vg@750",
 "11-ML6-25C": "-JJIi7FG2vg@769",
 "11-ML6-25D": "-JJIi7FG2vg@796",
+"11-ML6-26": "IUStSadaZnc@21",
+"11-ML6-26B": "IUStSadaZnc@158",
+"11-ML6-26C": "IUStSadaZnc@197",
+"11-ML6-27": "IUStSadaZnc@225",
+"11-ML6-27B": "IUStSadaZnc@304",
+"11-ML6-28": "IUStSadaZnc@338",
+"11-ML6-29": "IUStSadaZnc@422",
+"11-ML6-30": "IUStSadaZnc@503",
+"11-ML6-31": "IUStSadaZnc@570",
+"11-ML6-32": "IUStSadaZnc@676",
+"11-ML6-32B": "IUStSadaZnc@725",
+"11-ML6-32C": "IUStSadaZnc@743",
+"11-ML6-32D": "IUStSadaZnc@789",
 "11-ML6-D1": {
 "ten": "Dạng 1: Bài toán lãi đơn",
 "ds": [
@@ -13132,6 +13145,39 @@
 [
 "Câu 25",
 "11-ML6-25"
+]
+]
+},
+"11-ML6-D5": {
+"ten": "Dạng 5: Vay trả góp",
+"ds": [
+[
+"Câu 26",
+"11-ML6-26"
+],
+[
+"Câu 27",
+"11-ML6-27"
+],
+[
+"Câu 28",
+"11-ML6-28"
+],
+[
+"Câu 29",
+"11-ML6-29"
+],
+[
+"Câu 30",
+"11-ML6-30"
+],
+[
+"Câu 31",
+"11-ML6-31"
+],
+[
+"Câu 32",
+"11-ML6-32"
 ]
 ]
 },
