@@ -5285,6 +5285,17 @@
 "10-TH1-51C": "hClITvTp2Zw@460",
 "10-TH1-51D": "hClITvTp2Zw@483",
 "10-TH1-52": "hClITvTp2Zw@524",
+"10-TH1-53": "qnvxvthnCmE@22",
+"10-TH1-53B": "qnvxvthnCmE@124",
+"10-TH1-54": "qnvxvthnCmE@145",
+"10-TH1-55": "qnvxvthnCmE@199",
+"10-TH1-56": "qnvxvthnCmE@251",
+"10-TH1-57": "qnvxvthnCmE@317",
+"10-TH1-58": "qnvxvthnCmE@372",
+"10-TH1-58B": "qnvxvthnCmE@407",
+"10-TH1-58C": "qnvxvthnCmE@423",
+"10-TH1-58D": "qnvxvthnCmE@439",
+"10-TH1-59": "qnvxvthnCmE@457",
 "10-TH1-D1": {
 "ten": "Dạng 1: Quy tắc cộng",
 "ds": [
@@ -5492,6 +5503,39 @@
 [
 "Câu 52",
 "10-TH1-52"
+]
+]
+},
+"10-TH1-D8": {
+"ten": "Dạng 8: Đếm bằng phần bù",
+"ds": [
+[
+"Câu 53",
+"10-TH1-53"
+],
+[
+"Câu 54",
+"10-TH1-54"
+],
+[
+"Câu 55",
+"10-TH1-55"
+],
+[
+"Câu 56",
+"10-TH1-56"
+],
+[
+"Câu 57",
+"10-TH1-57"
+],
+[
+"Câu 58",
+"10-TH1-58"
+],
+[
+"Câu 59",
+"10-TH1-59"
 ]
 ]
 },
