@@ -21222,6 +21222,18 @@
 "12-XS2-40B": "3pNJ0IO_60E@509",
 "12-XS2-40C": "3pNJ0IO_60E@520",
 "12-XS2-40D": "3pNJ0IO_60E@552",
+"12-XS2-41": "TgLEy5RQ2Ao@28",
+"12-XS2-41B": "TgLEy5RQ2Ao@162",
+"12-XS2-42": "TgLEy5RQ2Ao@182",
+"12-XS2-43": "TgLEy5RQ2Ao@277",
+"12-XS2-44": "TgLEy5RQ2Ao@326",
+"12-XS2-44B": "TgLEy5RQ2Ao@374",
+"12-XS2-44C": "TgLEy5RQ2Ao@389",
+"12-XS2-44D": "TgLEy5RQ2Ao@406",
+"12-XS2-45": "TgLEy5RQ2Ao@437",
+"12-XS2-46": "TgLEy5RQ2Ao@524",
+"12-XS2-47": "TgLEy5RQ2Ao@589",
+"12-XS2-48": "TgLEy5RQ2Ao@673",
 "12-XS2-D1": {
 "ten": "Dạng 1: Tính xác suất bằng công thức xác suất toàn phần",
 "ds": [
@@ -21404,6 +21416,43 @@
 [
 "Câu 40",
 "12-XS2-40"
+]
+]
+},
+"12-XS2-D6": {
+"ten": "Dạng 6: Bài toán có từ ba trường hợp và bài toán thực tế tổng hợp",
+"ds": [
+[
+"Câu 41",
+"12-XS2-41"
+],
+[
+"Câu 42",
+"12-XS2-42"
+],
+[
+"Câu 43",
+"12-XS2-43"
+],
+[
+"Câu 44",
+"12-XS2-44"
+],
+[
+"Câu 45",
+"12-XS2-45"
+],
+[
+"Câu 46",
+"12-XS2-46"
+],
+[
+"Câu 47",
+"12-XS2-47"
+],
+[
+"Câu 48",
+"12-XS2-48"
 ]
 ]
 },
