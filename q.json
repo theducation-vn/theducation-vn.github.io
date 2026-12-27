@@ -5246,6 +5246,20 @@
 "10-TH1-28C": "EqF6rO0lbJI@422",
 "10-TH1-28D": "EqF6rO0lbJI@437",
 "10-TH1-29": "EqF6rO0lbJI@458",
+"10-TH1-30": "FHRPAtr9atk@27",
+"10-TH1-30B": "FHRPAtr9atk@95",
+"10-TH1-31": "FHRPAtr9atk@106",
+"10-TH1-31B": "FHRPAtr9atk@164",
+"10-TH1-31C": "FHRPAtr9atk@183",
+"10-TH1-32": "FHRPAtr9atk@219",
+"10-TH1-33": "FHRPAtr9atk@258",
+"10-TH1-34": "FHRPAtr9atk@300",
+"10-TH1-35": "FHRPAtr9atk@344",
+"10-TH1-36": "FHRPAtr9atk@387",
+"10-TH1-37": "FHRPAtr9atk@444",
+"10-TH1-37B": "FHRPAtr9atk@478",
+"10-TH1-37C": "FHRPAtr9atk@498",
+"10-TH1-37D": "FHRPAtr9atk@514",
 "10-TH1-D1": {
 "ten": "Dạng 1: Quy tắc cộng",
 "ds": [
@@ -5346,6 +5360,43 @@
 [
 "Câu 29",
 "10-TH1-29"
+]
+]
+},
+"10-TH1-D5": {
+"ten": "Dạng 5: Đếm số tự nhiên, số chẵn, số lẻ",
+"ds": [
+[
+"Câu 30",
+"10-TH1-30"
+],
+[
+"Câu 31",
+"10-TH1-31"
+],
+[
+"Câu 32",
+"10-TH1-32"
+],
+[
+"Câu 33",
+"10-TH1-33"
+],
+[
+"Câu 34",
+"10-TH1-34"
+],
+[
+"Câu 35",
+"10-TH1-35"
+],
+[
+"Câu 36",
+"10-TH1-36"
+],
+[
+"Câu 37",
+"10-TH1-37"
 ]
 ]
 },
