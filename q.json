@@ -12979,6 +12979,18 @@
 "11-ML6-06B": "a2et55mF7w8@448",
 "11-ML6-06C": "a2et55mF7w8@464",
 "11-ML6-06D": "a2et55mF7w8@477",
+"11-ML6-07": "ItGX-NmRYiM@23",
+"11-ML6-07B": "ItGX-NmRYiM@124",
+"11-ML6-07C": "ItGX-NmRYiM@165",
+"11-ML6-07D": "ItGX-NmRYiM@186",
+"11-ML6-08": "ItGX-NmRYiM@209",
+"11-ML6-09": "ItGX-NmRYiM@260",
+"11-ML6-10": "ItGX-NmRYiM@316",
+"11-ML6-11": "ItGX-NmRYiM@374",
+"11-ML6-12": "ItGX-NmRYiM@464",
+"11-ML6-12B": "ItGX-NmRYiM@506",
+"11-ML6-12C": "ItGX-NmRYiM@520",
+"11-ML6-12D": "ItGX-NmRYiM@535",
 "11-ML6-D1": {
 "ten": "Dạng 1: Bài toán lãi đơn",
 "ds": [
@@ -13005,6 +13017,35 @@
 [
 "Câu 6",
 "11-ML6-06"
+]
+]
+},
+"11-ML6-D2": {
+"ten": "Dạng 2: Lãi kép, gửi tiền một lần",
+"ds": [
+[
+"Câu 7",
+"11-ML6-07"
+],
+[
+"Câu 8",
+"11-ML6-08"
+],
+[
+"Câu 9",
+"11-ML6-09"
+],
+[
+"Câu 10",
+"11-ML6-10"
+],
+[
+"Câu 11",
+"11-ML6-11"
+],
+[
+"Câu 12",
+"11-ML6-12"
 ]
 ]
 },
