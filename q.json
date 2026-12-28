@@ -5554,6 +5554,21 @@
 "10-TH2-07B": "8otiyR_ENsE@484",
 "10-TH2-07C": "8otiyR_ENsE@497",
 "10-TH2-07D": "8otiyR_ENsE@510",
+"10-TH2-45": "Q4zByyBQzGE@28",
+"10-TH2-45B": "Q4zByyBQzGE@95",
+"10-TH2-45C": "Q4zByyBQzGE@105",
+"10-TH2-45D": "Q4zByyBQzGE@112",
+"10-TH2-46": "Q4zByyBQzGE@137",
+"10-TH2-46B": "Q4zByyBQzGE@180",
+"10-TH2-46C": "Q4zByyBQzGE@207",
+"10-TH2-47": "Q4zByyBQzGE@239",
+"10-TH2-48": "Q4zByyBQzGE@296",
+"10-TH2-49": "Q4zByyBQzGE@347",
+"10-TH2-49B": "Q4zByyBQzGE@379",
+"10-TH2-49C": "Q4zByyBQzGE@392",
+"10-TH2-49D": "Q4zByyBQzGE@417",
+"10-TH2-50": "Q4zByyBQzGE@440",
+"10-TH2-51": "Q4zByyBQzGE@512",
 "10-TH2-D1": {
 "ten": "Dạng 1: Tính toán với số hoán vị, số chỉnh hợp, số tổ hợp",
 "ds": [
@@ -5584,6 +5599,39 @@
 [
 "Câu 7",
 "10-TH2-07"
+]
+]
+},
+"10-TH2-D7": {
+"ten": "Dạng 7: Bài toán hình học (đoạn thẳng, vectơ, tam giác, đường chéo, giao điểm)",
+"ds": [
+[
+"Câu 45",
+"10-TH2-45"
+],
+[
+"Câu 46",
+"10-TH2-46"
+],
+[
+"Câu 47",
+"10-TH2-47"
+],
+[
+"Câu 48",
+"10-TH2-48"
+],
+[
+"Câu 49",
+"10-TH2-49"
+],
+[
+"Câu 50",
+"10-TH2-50"
+],
+[
+"Câu 51",
+"10-TH2-51"
 ]
 ]
 },
