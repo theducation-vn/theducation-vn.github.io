@@ -11266,6 +11266,52 @@
 ]
 ]
 },
+"11-GT1-01": "pHqoGhHkJzM@21",
+"11-GT1-01B": "pHqoGhHkJzM@101",
+"11-GT1-01C": "pHqoGhHkJzM@148",
+"11-GT1-01D": "pHqoGhHkJzM@177",
+"11-GT1-02": "pHqoGhHkJzM@231",
+"11-GT1-03": "pHqoGhHkJzM@325",
+"11-GT1-04": "pHqoGhHkJzM@399",
+"11-GT1-05": "pHqoGhHkJzM@459",
+"11-GT1-06": "pHqoGhHkJzM@548",
+"11-GT1-06B": "pHqoGhHkJzM@596",
+"11-GT1-06C": "pHqoGhHkJzM@610",
+"11-GT1-06D": "pHqoGhHkJzM@649",
+"11-GT1-07": "pHqoGhHkJzM@672",
+"11-GT1-D1": {
+"ten": "Chứng minh phương trình có nghiệm",
+"ds": [
+[
+"Câu 1",
+"11-GT1-01"
+],
+[
+"Câu 2",
+"11-GT1-02"
+],
+[
+"Câu 3",
+"11-GT1-03"
+],
+[
+"Câu 4",
+"11-GT1-04"
+],
+[
+"Câu 5",
+"11-GT1-05"
+],
+[
+"Câu 6",
+"11-GT1-06"
+],
+[
+"Câu 7",
+"11-GT1-07"
+]
+]
+},
 "11-HH20-C22": "x1ph0IPTz1o@17",
 "11-HH20-C22B": "x1ph0IPTz1o@56",
 "11-HH20-C22C": "x1ph0IPTz1o@86",
