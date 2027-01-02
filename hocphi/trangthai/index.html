@@ -14,7 +14,7 @@ button,input,select{font-family:inherit;color:inherit}
 .top{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#fff;border-bottom:4px solid var(--gold);padding-top:env(safe-area-inset-top)}
 .in{max-width:620px;margin:0 auto;padding:12px 14px}
 .br{display:flex;align-items:center;gap:11px}.br svg{width:44px;height:44px;flex:none}
-h1{font-size:19px;margin:0;font-weight:800;line-height:1.2}.br p{margin:2px 0 0;font-size:13px;color:var(--gold3)}
+h1{font-size:19px;margin:0;font-weight:800;line-height:1.2}.br p{margin:2px 0 0;font-size:13px;color:var(--gold3)}#db{color:#c9d6ee;font-size:12.5px;min-height:18px}
 .loc{position:sticky;top:0;z-index:5;background:var(--cream);border-bottom:1px solid var(--line)}
 .loc .in{display:flex;gap:8px;padding:10px 14px}
 select,input{flex:1 1 0;min-width:0;height:48px;font-size:16px;border:1.5px solid #c9d1df;border-radius:12px;background:#fff;padding:0 11px;outline:none}
@@ -40,7 +40,7 @@ h2{font-size:15px;color:var(--navy);margin:14px 0 7px;font-weight:800}
 .hai .k{flex:1;background:#eceff5;color:var(--navy)}.hai .o{flex:1.7;background:var(--navy);color:#fff}.hai button:disabled{opacity:.45}
 .tb{position:fixed;left:14px;right:14px;top:calc(10px + env(safe-area-inset-top));max-width:592px;margin:0 auto;background:#12315f;color:#fff;border-radius:14px;padding:14px 16px;font-weight:600;font-size:15px;z-index:30;box-shadow:0 8px 26px rgba(10,20,40,.35)}.tb.x{background:#9b1c1c}
 </style></head><body>
-<div class="top"><div class="in br"><svg viewBox="0 0 120 120" aria-hidden="true"><rect x="1.5" y="1.5" width="117" height="117" rx="27" fill="#10264a" stroke="#f2b33d" stroke-width="3"/><rect x="20" y="74" width="22" height="24" rx="4" fill="#f7d58a"/><rect x="49" y="58" width="22" height="40" rx="4" fill="#f4c25e"/><rect x="78" y="42" width="22" height="56" rx="4" fill="#f2b33d"/><path d="M89 8 C90.8 18.2 92.8 20.2 103 22 C92.8 23.8 90.8 25.8 89 36 C87.2 25.8 85.2 23.8 75 22 C85.2 20.2 87.2 18.2 89 8 Z" fill="#ffffff"/><circle cx="72" cy="16" r="2.4" fill="#f7d58a"/><circle cx="106" cy="38" r="2" fill="#f7d58a"/></svg><div><h1>Báo học sinh nghỉ</h1><p id="ai">TH Education</p></div></div></div>
+<div class="top"><div class="in br"><svg viewBox="0 0 120 120" aria-hidden="true"><rect x="1.5" y="1.5" width="117" height="117" rx="27" fill="#10264a" stroke="#f2b33d" stroke-width="3"/><rect x="20" y="74" width="22" height="24" rx="4" fill="#f7d58a"/><rect x="49" y="58" width="22" height="40" rx="4" fill="#f4c25e"/><rect x="78" y="42" width="22" height="56" rx="4" fill="#f2b33d"/><path d="M89 8 C90.8 18.2 92.8 20.2 103 22 C92.8 23.8 90.8 25.8 89 36 C87.2 25.8 85.2 23.8 75 22 C85.2 20.2 87.2 18.2 89 8 Z" fill="#ffffff"/><circle cx="72" cy="16" r="2.4" fill="#f7d58a"/><circle cx="106" cy="38" r="2" fill="#f7d58a"/></svg><div><h1>Báo học sinh nghỉ</h1><p id="ai">TH Education</p><p id="db"></p></div></div></div>
 <div class="loc" id="loc" hidden><div class="in"><select id="lop" aria-label="Chọn lớp"></select><input id="tim" type="search" placeholder="Tìm tên học sinh" autocomplete="off" aria-label="Tìm tên học sinh"></div></div>
 <div class="in" id="ds"><div class="cho">Đang mở danh sách…</div></div>
 <div class="nen" id="nen" hidden><div class="bang" role="dialog" aria-modal="true" aria-labelledby="bt"><h3 id="bt"></h3><p id="bp"></p><div id="bc"></div>
@@ -48,13 +48,13 @@ h2{font-size:15px;color:var(--navy);margin:14px 0 7px;font-weight:800}
 <div class="hai"><button class="k" id="huy">Để sau</button><button class="o" id="ghi" disabled>Xác nhận</button></div></div></div>
 <div class="tb" id="tb" role="status" hidden></div>
 <script>
-var API='https://script.google.com/macros/s/AKfycbyNskQAQNkakyvFx1AVCwwidWsRONwOr_wSYKeXIpX9qb1Vsr7vaZAd2IHU7q5KvERY/exec',D=null,CHON=null,SANG='',BAN=0,LUC=0,Q=new URLSearchParams(location.hash.slice(1)),K=Q.get('b')||'',TT=['Đang học','Nghỉ lớp này','Nghỉ hẳn'];
+var API='https://script.google.com/macros/s/AKfycbyNskQAQNkakyvFx1AVCwwidWsRONwOr_wSYKeXIpX9qb1Vsr7vaZAd2IHU7q5KvERY/exec',D=null,CHON=null,SANG='',BAN=0,LUC=0,DB=0,CAN=0,PHIEN=0,Q=new URLSearchParams(location.hash.slice(1)),K=Q.get('b')||'',TT=['Đang học','Nghỉ lớp này','Nghỉ hẳn'];
 var MAU={'Chưa đóng':'#c5221f','Đóng chưa đủ':'#b45f06','Đang đối chiếu':'#1155cc','Đã đóng':'#188038'};
 function $(i){return document.getElementById(i)}
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function bd(s){return String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase().trim()}
-function goi(fn,args,ok,hong){
-  var c=window.AbortController?new AbortController():null,h=setTimeout(function(){c&&c.abort()},60000);
+function goi(fn,args,ok,hong,lau){
+  var c=window.AbortController?new AbortController():null,h=setTimeout(function(){c&&c.abort()},lau||60000);
   fetch(API,{method:'POST',body:JSON.stringify({fn:fn,args:args}),signal:c?c.signal:undefined}).then(function(r){return r.json()}).then(function(x){clearTimeout(h);if(!x||x.loi_he_thong)hong();else ok(x)},function(){clearTimeout(h);hong()})}
 var hTb=0;function bao(s,xau){var t=$('tb');t.textContent=s;t.className='tb'+(xau?' x':'');t.hidden=false;clearTimeout(hTb);hTb=setTimeout(function(){t.hidden=true},xau?8000:4500)}
 function loi(s,nut){$('loc').hidden=true;$('ds').innerHTML='<div class="err">'+esc(s)+'</div>'+(nut?'<button class="lai" onclick="tai()">Tải lại</button>':'')}
@@ -62,7 +62,12 @@ function nhan(x){D=x;LUC=Date.now();$('ai').textContent=x.ten+' · cập nhật 
   var s=$('lop'),cu=s.value||Q.get('l')||'';try{cu=cu||localStorage.getItem('tt_lop')||''}catch(e){}
   s.innerHTML=x.lop.map(function(l){return '<option>'+esc(l.lop)+'</option>'}).join('');if(x.lop.some(function(l){return l.lop===cu}))s.value=cu;$('loc').hidden=!x.lop.length;ve()}
 function tai(im){if(!im)$('ds').innerHTML='<div class="cho">Đang mở danh sách…</div>';
-  goi('xemTrangThai',[K],function(x){if(x.ok)nhan(x);else loi(x.loi||'Chưa mở được danh sách.')},function(){if(!im)loi('Chưa mở được danh sách. Kiểm tra mạng rồi bấm Tải lại.',1)})}
+  goi('xemTrangThai',[K],function(x){if(x.ok){if(!BAN&&$('nen').hidden)nhan(x);dongBo(1)}else loi(x.loi||'Chưa mở được danh sách.')},function(){if(!im)loi('Chưa mở được danh sách. Kiểm tra mạng rồi bấm Tải lại.',1)})}
+// Sau khi mở trang và sau mỗi lần đổi: báo máy chủ viết lại các bảng Google cho khớp. Không bắt người bấm phải đợi.
+function dongBo(mo,lan){if(DB&&!lan){CAN=1;return}DB=1;var p=PHIEN;$('db').textContent=mo?'Đang so lại với các bảng…':'Đang đưa ra các bảng…';
+  var thoi=function(){DB=0;$('db').textContent='Các bảng sẽ tự cập nhật trong 5 phút';if(CAN){CAN=0;dongBo(0)}};
+  goi('dongBoBang',[K,mo?1:0],function(x){if(x.ban&&(lan||0)<20){setTimeout(function(){dongBo(mo,(lan||0)+1)},10000);return}if(!x.ok)return thoi();
+    DB=0;LUC=Date.now();if(p===PHIEN&&!BAN&&$('nen').hidden)nhan(x);if(CAN){CAN=0;return dongBo(0)}$('db').textContent='Mọi bảng đã khớp lúc '+x.luc.slice(11)},thoi,330000)}
 function dong(l,e){var ng=e[4]!==TT[0],kh=!e[5],p=ng?['Đã nghỉ']:['<i style="color:'+(MAU[e[2]]||'#5a6680')+'">'+esc(e[2])+'</i>'];if(!ng&&e[3])p.push(esc(e[3]));if(e[6])p.push(esc(e[6]));
   return '<button class="e'+(ng?' ng':'')+(kh?' kh':'')+'" data-l="'+esc(l.lop)+'" data-m="'+esc(e[0])+'"><span class="t"><b>'+esc(e[1])+'</b><small>'+p.join(' · ')+'</small></span><span class="n">'+(kh?'Đã khóa':esc(e[4]))+'</span></button>'}
 function ve(){if(!D)return;var q=bd($('tim').value),h='',n=0;
@@ -77,11 +82,12 @@ $('ds').onclick=function(ev){var b=ev.target.closest&&ev.target.closest('.e');if
   $('bc').innerHTML=TT.map(function(t,i){return t===e[4]?'':'<button class="c" data-t="'+t+'"><span><b>'+t+'</b><small>'+esc(g[i])+'</small></span></button>'}).join('');$('ghi').disabled=true;$('ghi').textContent='Xác nhận';$('nen').hidden=false};
 $('bc').onclick=function(ev){var b=ev.target.closest('.c');if(!b||BAN)return;SANG=b.dataset.t;[].forEach.call(this.children,function(x){x.classList.toggle('on',x===b)});$('ghi').disabled=false;$('ghi').textContent='Xác nhận: '+SANG};
 function dongBang(){if(!BAN)$('nen').hidden=true}$('huy').onclick=dongBang;$('nen').onclick=function(ev){if(ev.target===this)dongBang()};
-$('ghi').onclick=function(){if(BAN||!SANG)return;BAN=1;var c=CHON,t=SANG;this.disabled=$('huy').disabled=true;this.textContent='Đang ghi…';
+$('ghi').onclick=function(){if(BAN||!SANG)return;BAN=1;PHIEN++;var c=CHON,t=SANG;this.disabled=$('huy').disabled=true;this.textContent='Đang ghi…';
   var xong=function(){BAN=0;$('huy').disabled=false;$('nen').hidden=true};
-  goi('doiTrangThai',[K,c.e[0],c.l.lop,t],function(x){xong();if(x.ok)nhan(x);if(x.loi)bao(x.loi,1);else bao('Đã ghi: '+c.e[1]+' – '+t)},
+  goi('doiTrangThai',[K,c.e[0],c.l.lop,t],function(x){xong();if(x.ok){nhan(x);dongBo(0)}if(x.loi)bao(x.loi,1);else bao('Đã ghi: '+c.e[1]+' – '+t)},
     function(){BAN=0;$('huy').disabled=$('ghi').disabled=false;$('ghi').textContent='Thử lại: '+t;bao('Chưa chắc đã ghi được. Kiểm tra mạng rồi bấm Thử lại.',1)})};
-document.addEventListener('visibilitychange',function(){if(!document.hidden&&D&&!BAN&&$('nen').hidden&&Date.now()-LUC>120000)tai(1)});
+document.addEventListener('visibilitychange',function(){if(!document.hidden&&D&&!BAN&&$('nen').hidden&&Date.now()-LUC>60000)tai(1)});
+setInterval(function(){if(!document.hidden&&D&&!BAN&&!DB&&$('nen').hidden&&Date.now()-LUC>120000)dongBo(1)},20000);
 window.addEventListener('hashchange',function(){location.reload()});
 if(K)tai();else loi('Mở trang này từ dòng “DÙNG ĐIỆN THOẠI” trong bảng học phí của mình.');
 </script></body></html>
